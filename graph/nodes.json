@@ -420,6 +420,48 @@
       "title": "日志与抓取统计对不上被误判为数据损坏",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "keyword-page-map",
+      "type": "knowledge",
+      "title": "关键词调研与页面规划",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "acquisition-system-sop",
+      "type": "knowledge",
+      "title": "获客系统素材库与标准流程",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "borrowed-authority-distribution",
+      "type": "knowledge",
+      "title": "借力平台分发与原创归属",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-keyword-cannibalization",
+      "type": "problem",
+      "title": "关键词规划导致页面互相抢位",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bulk-account-acquisition",
+      "type": "problem",
+      "title": "多账号批量复制获客",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-syndication-outranks-original",
+      "type": "problem",
+      "title": "外部转载压过官网原文",
+      "status": "active",
+      "version": 1
     }
   ]
 }

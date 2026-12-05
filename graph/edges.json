@@ -505,6 +505,46 @@
       "from": "problem-log-stats-mismatch",
       "to": "problem-crawl-drop-host-availability",
       "relation": "causes"
+    },
+    {
+      "from": "keyword-page-map",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-map",
+      "to": "content-clusters",
+      "relation": "supports"
+    },
+    {
+      "from": "acquisition-system-sop",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "borrowed-authority-distribution",
+      "to": "external-signals",
+      "relation": "supports"
+    },
+    {
+      "from": "borrowed-authority-distribution",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-keyword-cannibalization",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bulk-account-acquisition",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-syndication-outranks-original",
+      "to": "layer-clicks",
+      "relation": "blocks"
     }
   ]
 }
