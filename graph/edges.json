@@ -1590,6 +1590,71 @@
       "from": "problem-non-html-files-indexed",
       "to": "problem-images-not-discovered",
       "relation": "causes"
+    },
+    {
+      "from": "site-rectification-five-points",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "site-rectification-five-points",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "site-rectification-five-points",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-site-rectification-slogan",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "ai-followup-questions-content",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "ai-followup-questions-content",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-ai-followup-questions-overtrusted",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "keyword-research-detailed-decomposition",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-research-detailed-decomposition",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-research-detailed-decomposition",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-research-detailed-decomposition",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-keyword-research-shallow",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-keyword-research-shallow",
+      "to": "problem-thin-duplicate-pages",
+      "relation": "causes"
     }
   ]
 }

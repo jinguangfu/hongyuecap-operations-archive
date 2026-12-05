@@ -1022,6 +1022,48 @@
       "title": "非网页文件被收录或治理误伤落地页与图片",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "site-rectification-five-points",
+      "type": "knowledge",
+      "title": "独立站整改五点",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-site-rectification-slogan",
+      "type": "problem",
+      "title": "独立站整改只按口号打勾",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ai-followup-questions-content",
+      "type": "knowledge",
+      "title": "人工智能自动追问的内容选题校准",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-ai-followup-questions-overtrusted",
+      "type": "problem",
+      "title": "人工智能追问被当成真实需求",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "keyword-research-detailed-decomposition",
+      "type": "knowledge",
+      "title": "关键词调研的详细拆解",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-keyword-research-shallow",
+      "type": "problem",
+      "title": "关键词调研只剩工具四列",
+      "status": "active",
+      "version": 1
     }
   ]
 }

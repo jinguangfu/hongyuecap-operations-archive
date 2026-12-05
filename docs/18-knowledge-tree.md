@@ -50,6 +50,7 @@
 - 非网页文件的收录处置：`docs/71-non-html-files-indexing.md`
 - 工厂独立站内链的分类、锚文字与维护校准：`docs/65-factory-internal-link-maintenance.md`
 - 新站收录三步的校准：`docs/68-new-site-indexing-three-steps-calibration.md`
+- 独立站整改五点：`docs/71-site-rectification-five-points.md`
 - 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、浏览器正常但渲染后内容缺失、抓取规则误屏蔽重要页或渲染资源、产品图片未被发现、快速收录误区、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长、页面已删除却成软错误页或重要页被误判删除、服务器错误持续未修或临时不可用信号用错、访问被拒绝或连接失败导致页面进不了索引、证书无效导致加密页无法被抓取或被选为规范网址、加密页加载未加密资源导致代表网址被选成未加密版本或页面功能缺失、重要页没有站内链接或链接指向非代表网址导致走不到、分页链断裂或加载更多按钮导致深层条目走不到、站内搜索结果页与参数页被收录或治理误伤维护页、标签页与自动归档页被收录或维护分类页被误关、新站卡顿只补内容不查发现与选词、附件页与功能页被收录或治理误伤图片与询价页、非网页文件被收录或治理误伤落地页与图片、内链过多但重点和指向不清楚、新站三步收录被当成保证。
 
 ## 分支三：内容运营
@@ -66,6 +67,7 @@
 - 新站卡顿中的选词与差异化证据：`docs/60-new-site-stall-four-step-diagnosis.md`（主枝在分支二，本枝承接长尾问题、标题表达与独有证据）
 - 人工智能曝光的企业画像、解决能力与问答证据：`docs/62-ai-exposure-entity-solution-evidence.md`
 - 获取大客户五步法中的原创素材与痛点拆解：`docs/64-big-client-five-step-calibration.md`（主枝在分支四，本枝承接素材包与原创边界）
+- 人工智能自动追问的内容选题校准：`docs/72-ai-followup-questions-content.md`
 - 页面可读、可用与真实性检查：`docs/50-page-readability-usability-integrity.md`
 - 一键翻译插件风险：`docs/34-translation-plugin-risk.md`
 - 多语种安全运营：`docs/25-multilingual-safe-operations.md`
@@ -89,6 +91,7 @@
 - 人工智能曝光的海外入口承接：`docs/62-ai-exposure-entity-solution-evidence.md`（主枝在分支三，本枝承接曝光入口与落地页对位）
 - 同行差距复盘：品牌一致、问答、产品展示与案例证据：`docs/66-peer-gap-brand-faq-product-case.md`
 - 外链资源筛选、锚文字分配与月度计划校准：`docs/67-backlink-screening-anchor-plan.md`
+- 关键词调研的详细拆解：`docs/73-keyword-research-detailed-decomposition.md`
 - 相关问题卡：社媒无线索、未准备好就投放、外链看起来很多但没有有效曝光、多账号批量复制获客、外部转载压过官网原文、平台足迹样本偏差、海关数据被误当买家名单、短视频有播放无询盘、竞品工具估算被误当真实流量。
 
 ## 分支五：询盘成交
