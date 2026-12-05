@@ -47,7 +47,7 @@
 - 标签页与自动归档页的收录处置：`docs/59-tag-archive-pages-indexing.md`
 - 新站卡顿的四步诊断与九十天复盘校准：`docs/60-new-site-stall-four-step-diagnosis.md`
 - 附件页与功能页的收录处置：`docs/61-attachment-functional-pages-indexing.md`
-- 非网页文件的收录处置：`docs/71-non-html-files-indexing.md`
+- 非网页文件的收录处置：`docs/74-non-html-files-indexing.md`
 - 工厂独立站内链的分类、锚文字与维护校准：`docs/65-factory-internal-link-maintenance.md`
 - 新站收录三步的校准：`docs/68-new-site-indexing-three-steps-calibration.md`
 - 独立站整改五点：`docs/71-site-rectification-five-points.md`
@@ -128,7 +128,7 @@
 - 标签与自动归档页复查：`docs/59-tag-archive-pages-indexing.md`（主枝在分支二，本枝只承接归档分组判定、合并归位与维护枢纽误关确认）
 - 新站卡顿九十天复盘：`docs/60-new-site-stall-four-step-diagnosis.md`（主枝在分支二，本枝只承接三十天、六十天、九十天四层判定与换法）
 - 附件页与功能页复查：`docs/61-attachment-functional-pages-indexing.md`（主枝在分支二，本枝只承接附件页跳转实测、功能页标记排除与询价页误伤确认）
-- 非网页文件复查：`docs/71-non-html-files-indexing.md`（主枝在分支二，本枝只承接文件实际响应核对、重新抓取后分组判定与图片类数据分开确认）
+- 非网页文件复查：`docs/74-non-html-files-indexing.md`（主枝在分支二，本枝只承接文件实际响应核对、重新抓取后分组判定与图片类数据分开确认）
 - 页面索引报告状态分流复查：`docs/23-page-indexing-report-triage.md`（主枝在分支二，本枝只承接分组判定与数据未更新判断）
 - 竞品工具估算复核：`docs/47-competitor-tool-triangulation.md`（主枝在分支四，本枝只承接估算交叉验证与停用判定）
 - 知识图谱：`graph/knowledge-graph.md`

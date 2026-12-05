@@ -18,7 +18,7 @@
 ## 验收证据
 文件处置表齐全且每个文件有用途分类与处置方式；独立资料类型声明正确、文字可提取且有维护页链接；重复文件响应带规范标记指向代表版本且不在站点地图；公开下载文件带禁止收录标记、抓取许可为允许、报告中按标记排除且下载正常；私密文件退出登录被要求登录；图片一支分开核对且上传目录未被整段挡住；验收记录来自实际响应；重新抓取后的复查结果已记录，未生效项列明等待项。
 
-详细流程见 `docs/71-non-html-files-indexing.md`，禁止收录标记见 `docs/37-noindex-effectiveness-review.md`，重复页与规范网址见 `docs/21-canonical-consistency.md`，抓取规则见 `docs/36-robots-txt-writing-resource-allow.md`，图片发现见 `docs/16-image-discovery-landing.md`，附件页与功能页见 `docs/61-attachment-functional-pages-indexing.md`，站点地图见 `docs/22-sitemap-canonical-lastmod.md`。
+详细流程见 `docs/74-non-html-files-indexing.md`，禁止收录标记见 `docs/37-noindex-effectiveness-review.md`，重复页与规范网址见 `docs/21-canonical-consistency.md`，抓取规则见 `docs/36-robots-txt-writing-resource-allow.md`，图片发现见 `docs/16-image-discovery-landing.md`，附件页与功能页见 `docs/61-attachment-functional-pages-indexing.md`，站点地图见 `docs/22-sitemap-canonical-lastmod.md`。
 
 ## 升级记录
 2026-12-05：新增本卡。旧口径在禁止收录文档中处置标记生效、在规范网址文档中处置重复页、在附件页文档中处置附件页与媒体文件两个网址，没有把文件网址自身的类型判定、用途分类与响应头处置拆开；新口径先按用途分四类，文件信号写在文件自己的响应里，验收看最终送达的响应。替换原因：把文件网址当页面网址治理，会同时放行旧版文件竞争并误伤本该被找到的资料与图片发现。
