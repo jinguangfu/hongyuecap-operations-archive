@@ -370,6 +370,46 @@
       "from": "problem-sitemap-untrusted",
       "to": "problem-discovered-not-indexed",
       "relation": "causes"
+    },
+    {
+      "from": "page-indexing-report-triage",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "page-indexing-report-triage",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "page-indexing-report-triage",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "page-indexing-report-triage",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "page-indexing-report-triage",
+      "to": "sitemap-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-index-report-misjudged",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-index-report-misjudged",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-index-report-misjudged",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

@@ -336,6 +336,20 @@
       "title": "站点地图条目与页面状态对不上",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "page-indexing-report-triage",
+      "type": "knowledge",
+      "title": "站长后台页面索引报告状态分流与处理顺序",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-index-report-misjudged",
+      "type": "problem",
+      "title": "页面索引报告状态被误判为全是故障",
+      "status": "active",
+      "version": 1
     }
   ]
 }

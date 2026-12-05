@@ -91,5 +91,13 @@
 - 第三方站点地图失真分析：https://www.allanninal.dev/seo/sitemap-lists-urls-that-must-not-be-indexed/（候选：清单生成器与页面禁止收录、跳转决策脱节的成因分析；效果说法不采用，逐条筛查以官方规范网址与清单规则为准）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
 
+## 持续研究第七批来源（2026-12-05）
+- 官方页面索引报告：https://support.google.com/webmasters/answer/7440203（采用：报告覆盖已知网址、示例列表上限与不保证完整、未收录可为正常排除、来源与验证状态优先口径、警告不阻止收录、各未收录原因定义、验证须先修全部实例且通常约两周、已收录不保证出现）
+- 官方单网址检查：https://support.google.com/webmasters/answer/9012289?authuser=1&hl=ro（采用：索引版本反映上次抓取、实时测试不测重复与规范选择且通过不保证收录、抓取许可与收录许可及系统选定规范网址的核对字段）
+- 中文站长后台排查文章：https://www.ud.hk/zh-CN/resources/ai/search-console-indexing-troubleshooting-steps-2026-12-01（候选核对：先分抓取、收录、展示阶段，再用单网址检查与全站报告分工；结论已回官方说明核对，效果与时间说法不直接采用）
+- 英文经验文章：https://dev.to/usamaejaz/search-consoles-why-pages-arent-indexed-on-a-blog-which-rows-actually-need-work-3cih（候选：先判断网址是否应收录、再看原因的顺序；博客场景例子不直接套用到 B2B 站点，处理顺序已回官方规则核对）
+- 中文抓取日志经验文章：https://news.xiaohang.site/zh/seo/google-search-console-discovered-not-indexed/（候选：服务器日志可辅助区分普通爬虫与检查工具访问；其样本时效不采用为通用等待标准，不能替代站长后台上次抓取记录）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。
