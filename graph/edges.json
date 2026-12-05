@@ -1655,6 +1655,46 @@
       "from": "problem-keyword-research-shallow",
       "to": "problem-thin-duplicate-pages",
       "relation": "causes"
+    },
+    {
+      "from": "video-files-watch-pages-indexing",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "video-files-watch-pages-indexing",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "video-files-watch-pages-indexing",
+      "to": "non-html-files-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "video-files-watch-pages-indexing",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "video-files-watch-pages-indexing",
+      "to": "image-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-video-not-indexed-watch-page",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-video-not-indexed-watch-page",
+      "to": "problem-images-not-discovered",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-video-not-indexed-watch-page",
+      "to": "problem-structured-data-ineligible",
+      "relation": "causes"
     }
   ]
 }

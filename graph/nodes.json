@@ -1064,6 +1064,20 @@
       "title": "关键词调研只剩工具四列",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "video-files-watch-pages-indexing",
+      "type": "knowledge",
+      "title": "视频文件与视频落地页的收录处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-video-not-indexed-watch-page",
+      "type": "problem",
+      "title": "视频在页面上能播但没有视频收录资格",
+      "status": "active",
+      "version": 1
     }
   ]
 }

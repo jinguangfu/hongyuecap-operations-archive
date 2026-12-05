@@ -168,6 +168,14 @@ graph TD
   PFILE[非网页文件被收录或治理误伤落地页与图片] -.阻断.-> I
   PFILE -.造成.-> P15
   PFILE -.造成.-> P6
+  VID[视频文件与视频落地页的收录处置] --> I
+  VID --> S
+  VID --> FILE
+  VID --> SD
+  VID --> IMG
+  PVID[视频在页面上能播但没有视频收录资格] -.阻断.-> I
+  PVID -.造成.-> P6
+  PVID -.造成.-> P8
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
