@@ -560,6 +560,34 @@
       "title": "禁止收录标记未生效或误伤重要页",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "ranking-factors-focus",
+      "type": "knowledge",
+      "title": "排名因素清单与专注原则",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ai-assisted-seo-workflow",
+      "type": "knowledge",
+      "title": "人工智能辅助搜索优化三步流程",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-ranking-factor-checklist-misuse",
+      "type": "problem",
+      "title": "排名因素清单误用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-ai-copy-competitor-content",
+      "type": "problem",
+      "title": "人工智能照抄竞品或补造参数",
+      "status": "active",
+      "version": 1
     }
   ]
 }

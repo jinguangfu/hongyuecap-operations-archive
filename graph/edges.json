@@ -685,6 +685,31 @@
       "from": "problem-robots-txt-misblock",
       "to": "problem-noindex-not-effective",
       "relation": "causes"
+    },
+    {
+      "from": "ranking-factors-focus",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "ranking-factors-focus",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "ai-assisted-seo-workflow",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-ranking-factor-checklist-misuse",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-ai-copy-competitor-content",
+      "to": "layer-clicks",
+      "relation": "blocks"
     }
   ]
 }
