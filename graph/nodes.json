@@ -378,6 +378,20 @@
       "title": "多语种批量上线风险",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "platform-template-selection",
+      "type": "knowledge",
+      "title": "平台与模板选择",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-platform-template-mismatch",
+      "type": "problem",
+      "title": "平台或模板与业务模型不匹配",
+      "status": "active",
+      "version": 1
     }
   ]
 }

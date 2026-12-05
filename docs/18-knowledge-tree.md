@@ -12,6 +12,7 @@
 ## 分支一：建站装修承接
 作用：让页面能被找到、能被看懂、能承接询盘。
 - 建站基础、安全与速度：`docs/10-site-foundation-security-speed.md`
+- 平台与模板选择：`docs/26-platform-template-selection.md`
 - 装修实操：`docs/06-b2b-site-renovation-playbook.md`
 - 八个方面中的架构与产品内容：`docs/14-eight-aspect-b2b-site-build-operations.md`
 - 图片被发现与落地承接：`docs/16-image-discovery-landing.md`

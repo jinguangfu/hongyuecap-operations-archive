@@ -440,6 +440,21 @@
       "from": "problem-multilingual-batch-risk",
       "to": "layer-indexed",
       "relation": "blocks"
+    },
+    {
+      "from": "platform-template-selection",
+      "to": "site-foundation-security",
+      "relation": "supports"
+    },
+    {
+      "from": "platform-template-selection",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-platform-template-mismatch",
+      "to": "layer-inquiries",
+      "relation": "blocks"
     }
   ]
 }
