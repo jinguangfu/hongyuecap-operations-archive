@@ -232,6 +232,13 @@ graph TD
   RELURL --> UINFO
   PRELURL[相对网址解析到错误地址或基址标记让整页链接漂移] -.阻断.-> I
   PRELURL -.造成.-> P9
+  UCHAR[链接地址中的空格、控制字符与非网址字符处置] --> I
+  UCHAR --> S
+  UCHAR --> CAN
+  UCHAR --> RELURL
+  UCHAR --> PNORM
+  PUCHAR[链接地址带空格、控制字符或非网址字符导致解析不一致或失败] -.阻断.-> I
+  PUCHAR -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

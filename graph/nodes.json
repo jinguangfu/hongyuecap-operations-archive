@@ -1190,6 +1190,20 @@
       "title": "相对网址解析到错误地址或基址标记让整页链接漂移",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "url-space-control-invalid-characters",
+      "type": "knowledge",
+      "title": "链接地址中的空格、控制字符与非网址字符处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-url-space-control-invalid-characters",
+      "type": "problem",
+      "title": "链接地址带空格、控制字符或非网址字符导致解析不一致或失败",
+      "status": "active",
+      "version": 1
     }
   ]
 }
