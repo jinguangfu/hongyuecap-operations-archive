@@ -854,6 +854,20 @@
       "title": "标签页与自动归档页被收录或维护分类页被误关",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "new-site-stall-four-step-diagnosis",
+      "type": "knowledge",
+      "title": "新站卡顿的四步诊断与九十天复盘校准",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-new-site-stall-misdiagnosed",
+      "type": "problem",
+      "title": "新站卡顿只补内容不查发现与选词",
+      "status": "active",
+      "version": 1
     }
   ]
 }

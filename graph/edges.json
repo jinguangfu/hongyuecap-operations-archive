@@ -1240,6 +1240,61 @@
       "from": "problem-tag-archive-pages-indexed",
       "to": "problem-thin-duplicate-pages",
       "relation": "causes"
+    },
+    {
+      "from": "new-site-stall-four-step-diagnosis",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "new-site-stall-four-step-diagnosis",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "new-site-stall-four-step-diagnosis",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "new-site-stall-four-step-diagnosis",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "new-site-stall-four-step-diagnosis",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "new-site-stall-four-step-diagnosis",
+      "to": "thin-content-demand-coverage",
+      "relation": "supports"
+    },
+    {
+      "from": "new-site-stall-four-step-diagnosis",
+      "to": "ninety-day-launch-gates",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-new-site-stall-misdiagnosed",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-new-site-stall-misdiagnosed",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-new-site-stall-misdiagnosed",
+      "to": "problem-indexed-no-impressions",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-new-site-stall-misdiagnosed",
+      "to": "problem-thin-duplicate-pages",
+      "relation": "causes"
     }
   ]
 }
