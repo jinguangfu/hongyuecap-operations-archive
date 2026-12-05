@@ -441,3 +441,14 @@
 - 英文校验报错文章：https://rocketvalidator.com/html-validation/bad-value-x-for-attribute-href-on-element-a-illegal-character-in-scheme-data-space-is-not-allowed?tag=space%20not%20allowed（候选核对：原始空格按位置处置、生成端编码而非依赖浏览器修复的顺序；其工具与效果说法不采用，结论已回网址标准与通用语法核对）
 - 英文链接空白检查文章：https://neova.app/checks/links/has-link-with-whitespace-in-href（候选核对：原始源码扫描、粘贴与模板拼接来源的顺序；其抓取工具说法不采用，字符去向结论已回网址标准核对）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。搜索引擎对单个原始字符的内部处理没有公开逐项口径，本批不声称必然丢弃或必然修复。
+
+## 持续研究第四十五批来源（2026-12-05）
+- 网页标准语法：https://html.spec.whatwg.org/dev/syntax.html（采用：属性值是文本与字符引用的混合且不能含含糊与符号，未加引号值不能含空白、双引号、单引号、等号、尖括号与反引号且不能为空，单引号值不能含字面单引号、双引号值不能含字面双引号，字符引用有命名、十进制与十六进制三种形式且数字引用须以分号结束，含糊与符号的定义，自闭合斜杠紧贴未加引号值时成为值的一部分）
+- 网页标准解析规则：https://html.spec.whatwg.org/multipage/parsing.html#attribute-value-(double-quoted)-state（采用：双引号状态下双引号结束值且与符号进入字符引用处理，未加引号状态下空白结束值、大于号结束标签、引号与小于号与等号与反引号是解析错误但仍并入值，属性内无分号命名引用后紧跟等号或字母数字时按历史原因原样保留、否则按缺分号错误解码，重复属性后到者被移除）
+- 网页标准引言：https://html.spec.whatwg.org/dev/introduction.html（采用：无分号命名引用在值尾仍会被解码的脆弱语法例子，命名引用须以分号结束）
+- 网址标准原文：https://datatracker.ietf.org/doc/rfc3986/（采用：与符号是副分隔符，数据与分隔作用冲突时须百分号编码）
+- 官方网址结构要求：https://developers.google.com/search/docs/crawling-indexing/url-structure（采用：参数用等号分键值、与符号加参数，保留字符须百分号编码）
+- 官方链接规则：https://developers.google.com/search/docs/crawling-indexing/links-crawlable（采用：链接地址须能解析成爬虫可请求的真实网址）
+- 英文两层转义实操文章：https://www.universal-encoder-decoder.com/html-entities-vs-url-encoding.php（候选核对：实体转义与百分号编码两层分工、属性内无分号引用的历史例外、双重转义定位的顺序；结论已回网页标准与通用网址语法核对）
+- 英文含糊与符号文章：https://mathiasbynens.be/notes/ambiguous-ampersands（候选核对：含糊与符号定义沿革与无分号引用风险的顺序；其旧定义说法不采用，现行口径以网页标准为准）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方标准和可打开的公开页面；未核实平台不写成没有内容。搜索引擎对原始与符号的内部处理没有公开逐项口径，本批不声称必然改写或必然保留。

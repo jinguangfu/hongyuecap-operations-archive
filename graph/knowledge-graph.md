@@ -239,6 +239,13 @@ graph TD
   UCHAR --> PNORM
   PUCHAR[链接地址带空格、控制字符或非网址字符导致解析不一致或失败] -.阻断.-> I
   PUCHAR -.造成.-> P9
+  UQUOTE[链接地址中的引号与实体转义处置] --> I
+  UQUOTE --> S
+  UQUOTE --> CAN
+  UQUOTE --> UCHAR
+  UQUOTE --> PNORM
+  PUQUOTE[链接地址引号定界或实体转义错误导致地址被截断或参数被改写] -.阻断.-> I
+  PUQUOTE -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

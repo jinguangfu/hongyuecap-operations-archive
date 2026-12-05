@@ -2035,6 +2035,46 @@
       "from": "problem-url-space-control-invalid-characters",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "url-quotes-entity-escaping",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "url-quotes-entity-escaping",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "url-quotes-entity-escaping",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "url-quotes-entity-escaping",
+      "to": "url-space-control-invalid-characters",
+      "relation": "supports"
+    },
+    {
+      "from": "url-quotes-entity-escaping",
+      "to": "percent-encoding-dot-segment-slash-normalization",
+      "relation": "supports"
+    },
+    {
+      "from": "url-quotes-entity-escaping",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-url-quotes-entity-escaping",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-url-quotes-entity-escaping",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

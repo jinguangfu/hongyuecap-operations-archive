@@ -1204,6 +1204,20 @@
       "title": "链接地址带空格、控制字符或非网址字符导致解析不一致或失败",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "url-quotes-entity-escaping",
+      "type": "knowledge",
+      "title": "链接地址中的引号与实体转义处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-url-quotes-entity-escaping",
+      "type": "problem",
+      "title": "链接地址引号定界或实体转义错误导致地址被截断或参数被改写",
+      "status": "active",
+      "version": 1
     }
   ]
 }
