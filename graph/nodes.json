@@ -350,6 +350,34 @@
       "title": "页面索引报告状态被误判为全是故障",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "search-console-routine",
+      "type": "knowledge",
+      "title": "站长后台运营",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "multilingual-safe-operations",
+      "type": "knowledge",
+      "title": "多语种安全运营",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-search-console-misread",
+      "type": "problem",
+      "title": "站长后台数据被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-multilingual-batch-risk",
+      "type": "problem",
+      "title": "多语种批量上线风险",
+      "status": "active",
+      "version": 1
     }
   ]
 }

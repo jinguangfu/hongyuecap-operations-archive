@@ -410,6 +410,36 @@
       "from": "problem-index-report-misjudged",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "search-console-routine",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-routine",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "multilingual-safe-operations",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "multilingual-safe-operations",
+      "to": "content-clusters",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-search-console-misread",
+      "to": "analytics-review",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-multilingual-batch-risk",
+      "to": "layer-indexed",
+      "relation": "blocks"
     }
   ]
 }

@@ -34,8 +34,9 @@
 - 资料分析与方法比较：`docs/04-github-b2b-site-research.md`
 - 实现记录：`docs/05-implementation-playbook.md`
 - 多语言与人工智能搜索资格：`docs/11-localization-ai-search-eligibility.md`
+- 多语种安全运营：`docs/25-multilingual-safe-operations.md`
 - 八个方面中的产品内容与本地化：`docs/14-eight-aspect-b2b-site-build-operations.md`
-- 相关问题卡：批量内容低信任、语言版本错误。
+- 相关问题卡：批量内容低信任、语言版本错误、多语种批量上线风险。
 
 ## 分支四：获客渠道
 作用：把买家需求带到对应页面，不用无承接的流量。
@@ -57,6 +58,7 @@
 - 四维诊断：`docs/13-no-inquiry-four-dimension-diagnosis.md`
 - 标题与点击诊断：`docs/15-title-description-ctr-diagnosis.md`
 - 测量可信度：`docs/17-measurement-integrity-key-events.md`
+- 站长后台运营：`docs/24-search-console-operating-routine.md`
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 相关问题卡：数据不变、关键事件数据不可信、页面索引报告状态被误判为全是故障。
