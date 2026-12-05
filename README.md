@@ -15,6 +15,10 @@
 - 装修实操：`docs/06-b2b-site-renovation-playbook.md`
 - 搜索运营：`docs/07-seo-operations-sop.md`
 - 获客转化：`docs/08-acquisition-and-conversion-sop.md`
+- 持续研究地图：`docs/09-continuous-research-map.md`
+- 建站基础：`docs/10-site-foundation-security-speed.md`
+- 多语言与人工智能搜索：`docs/11-localization-ai-search-eligibility.md`
+- 询盘成交：`docs/12-inquiry-to-order-sop.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 问题解决卡：`cards/problem-solution/`
 - 来源登记：`sources/source-registry.md`

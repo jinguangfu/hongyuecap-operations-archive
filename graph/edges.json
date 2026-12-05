@@ -130,6 +130,36 @@
       "from": "lead-qualification",
       "to": "layer-inquiries",
       "relation": "supports"
+    },
+    {
+      "from": "site-foundation-security",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "localization-eligibility",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "inquiry-to-order",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-slow-mobile-pages",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-wrong-language-version",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-inquiry-stalled",
+      "to": "layer-inquiries",
+      "relation": "blocks"
     }
   ]
 }

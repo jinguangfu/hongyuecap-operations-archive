@@ -175,6 +175,48 @@
       "title": "询盘筛选与报价准备",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "site-foundation-security",
+      "type": "knowledge",
+      "title": "建站基础安全与速度",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "localization-eligibility",
+      "type": "knowledge",
+      "title": "多语言与人工智能搜索资格",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "inquiry-to-order",
+      "type": "knowledge",
+      "title": "询盘到成交推进",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-slow-mobile-pages",
+      "type": "problem",
+      "title": "移动端慢或版面跳动",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-wrong-language-version",
+      "type": "problem",
+      "title": "买家看到错误语言版本",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-inquiry-stalled",
+      "type": "problem",
+      "title": "询盘停在第一封邮件",
+      "status": "active",
+      "version": 1
     }
   ]
 }

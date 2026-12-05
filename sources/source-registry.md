@@ -26,5 +26,15 @@
 - 哔哩哔哩上线验收参考：https://www.bilibili.com/video/BV1MSJX6EE4Z/?spm_id_from=333.788.recommend_more_video.14&trackid=web_related_0.router-related-2479604-pxdwc.1793943434537.698
 - 抖音获客渠道协同参考：https://www.douyin.com/video/7606608339351148721
 
+## 持续研究第一批来源（2026-12-05）
+- 官方核心网页指标：https://developers.google.cn/search/docs/appearance/core-web-vitals?hl=en&authuser=1（采用：加载、响应、视觉稳定三类体验指标；不把分数当结果）
+- 官方结构化数据规则：https://developers.google.cn/search/docs/appearance/structured-data/sd-policies?hl=en&authuser=3（采用：只标可见内容，资格不等于必展示）
+- 官方多语言版本规则：https://developers.google.com/search/docs/specialty/international/localized-versions?ref=library.linkbot.com（采用：独立网址、互指完整）
+- 官方多区域管理：https://developers.google.cn/search/docs/specialty/international/managing-multi-regional-sites?hl=en（采用：主体语言单一、不自动跳转）
+- 人工智能搜索官方口径转述：https://www.semrush.com/blog/google-publishes-generative-ai-search-guide/（候选核对：仍以普通搜索基础为主，不依赖特殊文件）
+- 程序安全清单转述：https://arsalanmasood.com/wordpress-security-checklist/（候选核对：更新、权限、双重验证、站外备份）
+- 成交推进结构参考：https://www.wondersaas.com/cross-border.html（候选：询盘分级、报价准备、样品节点；服务承诺不吸收）
+- GitHub 营销技能结构参考：https://github.com/SalvatoreApicella0/marketingskills（仅登记：技能分类结构，不直接采用增长说法）
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。
