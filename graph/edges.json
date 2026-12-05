@@ -1960,6 +1960,41 @@
       "from": "problem-url-userinfo-authority-delimiter-confusion",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "relative-url-base-resolution",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "relative-url-base-resolution",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "relative-url-base-resolution",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "relative-url-base-resolution",
+      "to": "url-userinfo-authority-delimiters",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-relative-url-base-resolution",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-relative-url-base-resolution",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "relative-url-base-resolution",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
     }
   ]
 }

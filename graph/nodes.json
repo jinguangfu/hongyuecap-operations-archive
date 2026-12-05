@@ -1176,6 +1176,20 @@
       "title": "网址带凭据或分隔符写法混淆导致主机误判与信号污染",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "relative-url-base-resolution",
+      "type": "knowledge",
+      "title": "相对网址与基址解析的收录处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-relative-url-base-resolution",
+      "type": "problem",
+      "title": "相对网址解析到错误地址或基址标记让整页链接漂移",
+      "status": "active",
+      "version": 1
     }
   ]
 }

@@ -226,6 +226,12 @@ graph TD
   UINFO --> UFORM
   PUINFO[网址带凭据或分隔符写法混淆导致主机误判与信号污染] -.阻断.-> I
   PUINFO -.造成.-> P9
+  RELURL[相对网址与基址解析的收录处置] --> I
+  RELURL --> S
+  RELURL --> CAN
+  RELURL --> UINFO
+  PRELURL[相对网址解析到错误地址或基址标记让整页链接漂移] -.阻断.-> I
+  PRELURL -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
