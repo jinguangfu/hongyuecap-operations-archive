@@ -1500,6 +1500,56 @@
       "from": "problem-quick-indexing-guarantee-myth",
       "to": "problem-discovered-not-indexed",
       "relation": "causes"
+    },
+    {
+      "from": "factory-precise-inquiries-system",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "factory-precise-inquiries-system",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "factory-precise-inquiries-system",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "factory-precise-inquiries-system",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-factory-inquiries-unqualified",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-factory-inquiries-unqualified",
+      "to": "problem-traffic-no-inquiries",
+      "relation": "causes"
+    },
+    {
+      "from": "trust-evidence-four-points",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "trust-evidence-four-points",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-trust-evidence-overclaimed",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-trust-evidence-overclaimed",
+      "to": "problem-traffic-no-inquiries",
+      "relation": "causes"
     }
   ]
 }

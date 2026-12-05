@@ -980,6 +980,34 @@
       "title": "新站三步收录被当成保证",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "factory-precise-inquiries-system",
+      "type": "knowledge",
+      "title": "外贸工厂精准询盘系统",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-factory-inquiries-unqualified",
+      "type": "problem",
+      "title": "工厂询盘多但不精准",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "trust-evidence-four-points",
+      "type": "knowledge",
+      "title": "独立站信任证据四点",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-trust-evidence-overclaimed",
+      "type": "problem",
+      "title": "信任证据被过度宣称",
+      "status": "active",
+      "version": 1
     }
   ]
 }

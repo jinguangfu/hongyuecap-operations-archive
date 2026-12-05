@@ -97,7 +97,9 @@
 - 真实采购客户筛选页：`docs/38-buyer-qualification-pages.md`
 - 测量可信度与关键事件：`docs/17-measurement-integrity-key-events.md`
 - 有流量没询盘的七点承接排查：`docs/63-traffic-no-inquiries-seven-checks.md`
-- 相关问题卡：有点击无询盘、询盘停滞、关键事件数据不可信、没有询盘四维诊断、询盘不合格、有流量没询盘但承接链路未验通。
+- 外贸工厂精准询盘系统：`docs/69-factory-precise-inquiries-system.md`
+- 独立站信任证据四点：`docs/70-trust-evidence-four-points.md`
+- 相关问题卡：有点击无询盘、询盘停滞、关键事件数据不可信、没有询盘四维诊断、询盘不合格、有流量没询盘但承接链路未验通、工厂询盘多但不精准、信任证据被过度宣称。
 
 ## 分支六：数据复盘
 作用：判断哪一层成立、哪一层未成立，并决定停掉什么、换成什么。
