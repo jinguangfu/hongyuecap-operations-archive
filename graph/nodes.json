@@ -868,6 +868,20 @@
       "title": "新站卡顿只补内容不查发现与选词",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "attachment-functional-pages-indexing",
+      "type": "knowledge",
+      "title": "附件页与功能页的收录处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-attachment-functional-pages-indexed",
+      "type": "problem",
+      "title": "附件页与功能页被收录或治理误伤图片与询价页",
+      "status": "active",
+      "version": 1
     }
   ]
 }

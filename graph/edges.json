@@ -1295,6 +1295,41 @@
       "from": "problem-new-site-stall-misdiagnosed",
       "to": "problem-thin-duplicate-pages",
       "relation": "causes"
+    },
+    {
+      "from": "attachment-functional-pages-indexing",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "attachment-functional-pages-indexing",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "attachment-functional-pages-indexing",
+      "to": "noindex-effectiveness",
+      "relation": "supports"
+    },
+    {
+      "from": "attachment-functional-pages-indexing",
+      "to": "image-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-attachment-functional-pages-indexed",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-attachment-functional-pages-indexed",
+      "to": "problem-thin-duplicate-pages",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-attachment-functional-pages-indexed",
+      "to": "problem-images-not-discovered",
+      "relation": "causes"
     }
   ]
 }
