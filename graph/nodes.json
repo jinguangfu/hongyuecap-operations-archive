@@ -1092,6 +1092,20 @@
       "title": "多个域名或子域名都能打开同一套页面导致收录分散",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "url-form-variants-indexing",
+      "type": "knowledge",
+      "title": "网址形态变体的重复处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-url-form-variants-duplicates",
+      "type": "problem",
+      "title": "同一页面有大小写、尾斜杠或默认首页写法导致收录分散",
+      "status": "active",
+      "version": 1
     }
   ]
 }

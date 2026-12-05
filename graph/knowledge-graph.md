@@ -181,6 +181,12 @@ graph TD
   HOST --> ML
   PHOST2[多个域名或子域名都能打开同一套页面导致收录分散] -.阻断.-> I
   PHOST2 -.造成.-> P9
+  UFORM[网址形态变体的重复处置] --> I
+  UFORM --> S
+  UFORM --> CAN
+  UFORM --> RED
+  PFORM[同一页面有大小写、尾斜杠或默认首页写法导致收录分散] -.阻断.-> I
+  PFORM -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

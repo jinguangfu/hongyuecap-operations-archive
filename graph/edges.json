@@ -1730,6 +1730,41 @@
       "from": "problem-duplicate-hostnames-index-split",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "url-form-variants-indexing",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "url-form-variants-indexing",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "url-form-variants-indexing",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "url-form-variants-indexing",
+      "to": "redirect-status-chains",
+      "relation": "supports"
+    },
+    {
+      "from": "url-form-variants-indexing",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-url-form-variants-duplicates",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-url-form-variants-duplicates",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }
