@@ -1134,6 +1134,20 @@
       "title": "显式默认端口、末尾问号或片段写法导致信号不一致或误治理",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "hostname-trailing-dot-idn-ip-literal-equivalence",
+      "type": "knowledge",
+      "title": "主机名尾点、国际化域名编码与地址字面量写法的等价边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-hostname-trailing-dot-idn-ip-literal-variants",
+      "type": "problem",
+      "title": "主机名尾点、编码域名或数字地址写法导致信号分散或误判等价",
+      "status": "active",
+      "version": 1
     }
   ]
 }

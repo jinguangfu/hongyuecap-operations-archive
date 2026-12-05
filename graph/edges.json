@@ -1850,6 +1850,46 @@
       "from": "problem-default-port-empty-query-fragment-variants",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "hostname-trailing-dot-idn-ip-literal-equivalence",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-trailing-dot-idn-ip-literal-equivalence",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-trailing-dot-idn-ip-literal-equivalence",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-trailing-dot-idn-ip-literal-equivalence",
+      "to": "multi-domain-subdomain-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-trailing-dot-idn-ip-literal-equivalence",
+      "to": "url-form-variants-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-trailing-dot-idn-ip-literal-equivalence",
+      "to": "redirect-status-chains",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-hostname-trailing-dot-idn-ip-literal-variants",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-hostname-trailing-dot-idn-ip-literal-variants",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

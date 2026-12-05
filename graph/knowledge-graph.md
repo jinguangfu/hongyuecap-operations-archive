@@ -204,6 +204,14 @@ graph TD
   PORTQ --> HOST
   PPORTQ[显式默认端口、末尾问号或片段写法导致信号不一致或误治理] -.阻断.-> I
   PPORTQ -.造成.-> P9
+  HOSTN[主机名尾点、国际化域名编码与地址字面量写法的等价边界] --> I
+  HOSTN --> S
+  HOSTN --> CAN
+  HOSTN --> HOST
+  HOSTN --> UFORM
+  HOSTN --> RED
+  PHOSTN[主机名尾点、编码域名或数字地址写法导致信号分散或误判等价] -.阻断.-> I
+  PHOSTN -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
