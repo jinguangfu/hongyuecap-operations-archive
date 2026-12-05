@@ -67,6 +67,7 @@
 - 抓取统计与主机状态：`docs/35-crawl-stats-host-status.md`
 - 日志与抓取统计对账：`docs/27-log-crawl-reconciliation.md`
 - 渲染与资源加载失败：`docs/32-rendering-resource-load-failure.md`
+- 抓取规则文件写作与资源放行：`docs/36-robots-txt-writing-resource-allow.md`
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 相关问题卡：数据不变、关键事件数据不可信、页面索引报告状态被误判为全是故障。
