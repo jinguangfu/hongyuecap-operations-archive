@@ -742,6 +742,34 @@
       "title": "服务器错误持续未修或临时不可用信号用错",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "knowledge-application-loop",
+      "type": "knowledge",
+      "title": "知识库应用闭环",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-knowledge-not-applied",
+      "type": "problem",
+      "title": "知识库只存不用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "access-denied-connection-failure",
+      "type": "knowledge",
+      "title": "访问拒绝与连接失败的收录处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-access-denied-connection-failure",
+      "type": "problem",
+      "title": "访问被拒绝或连接失败导致页面进不了索引",
+      "status": "active",
+      "version": 1
     }
   ]
 }

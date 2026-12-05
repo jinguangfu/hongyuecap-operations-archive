@@ -905,6 +905,61 @@
       "from": "problem-server-error-temporary-unavailable",
       "to": "problem-crawl-drop-host-availability",
       "relation": "causes"
+    },
+    {
+      "from": "knowledge-application-loop",
+      "to": "knowledge-tree",
+      "relation": "supports"
+    },
+    {
+      "from": "knowledge-application-loop",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "knowledge-application-loop",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-knowledge-not-applied",
+      "to": "knowledge-tree",
+      "relation": "blocks"
+    },
+    {
+      "from": "access-denied-connection-failure",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "access-denied-connection-failure",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "access-denied-connection-failure",
+      "to": "server-error-rate-limit",
+      "relation": "supports"
+    },
+    {
+      "from": "access-denied-connection-failure",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-access-denied-connection-failure",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-access-denied-connection-failure",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-access-denied-connection-failure",
+      "to": "problem-crawl-drop-host-availability",
+      "relation": "causes"
     }
   ]
 }
