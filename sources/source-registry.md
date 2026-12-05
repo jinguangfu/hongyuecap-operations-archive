@@ -135,5 +135,14 @@
 - 英文脚本标记报道：https://www.searchenginejournal.com/google-warns-noindex-can-block-javascript-from-running/563333/（候选核对：初始标记可能让爬虫跳过脚本执行；已回官方标记规格核对，报道中的推测不采用）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
 
+## 持续研究第十三批来源（2026-12-05）
+- 官方重定向规则：https://developers.google.com/search/docs/crawling-indexing/301-redirects?hl=en&visit_id=639276822393796690-1733553915&rd=1（采用：永久重定向让目标成为规范信号并展示新网址、临时重定向保留源页展示、服务器端优先、页面即时刷新按永久与延时刷新按临时、脚本跳转在渲染后执行、旧网址偶尔展示属正常）
+- 官方状态码处理：https://developers.google.com/crawling/docs/troubleshooting/http-status-codes?hl=en&visit_id=637998015984207814-2797007498&rd=1（采用：默认最多跟随十跳且不同产品上限可不同、源页内容被忽略只处理最终目标、301 强信号、302 弱信号、307 等同 302、308 等同 301）
+- 官方站点迁移：https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes（采用：直接跳最终目标、无法直达时理想不超过三跳且少于五跳、重定向一般至少保留一年、站内链接与站点地图改到新网址、删除无替代返回 404 或 410、跳到不存在网址是常见错误、搬迁按网址逐个完成）
+- 官方页面索引报告：https://support.google.com/webmasters/answer/7440203（采用：重定向错误只有链太长、成环、网址过长、坏或空网址四类成因，带重定向的页面不收录属预期）
+- 中文重定向经验文章：https://tapcub.com/zh/blog/301-vs-302-redirect（候选核对：先分永久与临时、逐跳测试的顺序；其统计参数、浏览器缓存时长和服务器写法细节不采用为收录结论，结论已回官方规则核对）
+- 英文跳转链经验文章：https://keylogs.io/blog/redirect-chains（候选核对：逐跳记录状态码、改一跳直达、同步站内指向的顺序；其工具推荐不采用，跳数口径已回官方规则核对）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。
