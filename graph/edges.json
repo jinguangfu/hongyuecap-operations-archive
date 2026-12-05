@@ -555,6 +555,31 @@
       "from": "problem-fast-indexing-myths",
       "to": "layer-indexed",
       "relation": "blocks"
+    },
+    {
+      "from": "rendering-resource-integrity",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "rendering-resource-integrity",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "rendering-resource-integrity",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-rendered-content-missing",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-rendered-content-missing",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
     }
   ]
 }

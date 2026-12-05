@@ -110,5 +110,12 @@
 - 第三方日志对账实操：https://missiongrowth.io/blog/log-file-analysis（候选核对：日志层级与时区先行、验证后按板块与状态分组、差异按抓取规则文件可用性与跳数与资源顺序解释、原始日志含访问者地址须过滤后分享；工具价格与比例基准不采用，结论已回官方口径核对）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
 
+## 持续研究第十批来源（2026-12-05）
+- 官方脚本处理基础：https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics（采用：抓取、渲染、收录三段与渲染排队无固定时长、被阻止文件和页面不渲染、返回正常状态的页面进入渲染队列、渲染后页面用于收录与链接发现、脚本改动标记以渲染结果为准、缓存旧资源用文件名指纹避免、完整内容直接输出更稳）
+- 官方脚本问题修复：https://developers.google.com/search/docs/crawling-indexing/javascript/fix-search-javascript（采用：用实时测试看已加载资源、脚本报错和渲染结果、无关请求会被跳过、授权请求会被拒绝、保存状态不保留、长连接不支持须给普通请求后备路径、修复后复测）
+- 官方单网址检查：https://support.google.com/webmasters/answer/9012289?authuser=6（采用：索引版本与实时测试分工、实时测试可看渲染截图与资源信息、截图差异可能来自资源被阻止、实时测试通过不等于已收录）
+- 中文渲染排查文章：https://www.guangsuan.com/post/js-rendered-product-pages-indexing-diagnosis/（候选核对：先查初始返回、再查渲染结果、最后查链接的顺序；结论已回官方规则核对，渲染方案取舍不直接采用）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。

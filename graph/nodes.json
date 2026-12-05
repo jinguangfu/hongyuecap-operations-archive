@@ -476,6 +476,20 @@
       "title": "快速收录误区",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "rendering-resource-integrity",
+      "type": "knowledge",
+      "title": "渲染与资源加载完整性",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-rendered-content-missing",
+      "type": "problem",
+      "title": "浏览器正常但渲染后内容缺失",
+      "status": "active",
+      "version": 1
     }
   ]
 }
