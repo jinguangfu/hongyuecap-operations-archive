@@ -7,9 +7,12 @@
 
 ## 入口
 - 总览：`docs/00-overview.md`
+- 知识点清单：`docs/01-knowledge-points.md`
+- 怎么使用：`docs/02-how-to-use.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 问题解决卡：`cards/problem-solution/`
 - 来源登记：`sources/source-registry.md`
+- 入库规则：`update/INTAKE_PROTOCOL.md`
 - 更新规则：`update/UPDATE_PROTOCOL.md`
 
 ## 公开边界

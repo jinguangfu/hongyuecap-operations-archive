@@ -126,6 +126,20 @@
       "title": "批量内容低信任",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "intake-verification",
+      "type": "knowledge",
+      "title": "内容入库与搜索核实",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "upgrade-review",
+      "type": "knowledge",
+      "title": "升级复盘与停用旧法",
+      "status": "active",
+      "version": 1
     }
   ]
 }

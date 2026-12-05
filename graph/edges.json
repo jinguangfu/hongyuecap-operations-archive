@@ -85,6 +85,21 @@
       "from": "problem-ai-content-low-trust",
       "to": "problem-discovered-not-indexed",
       "relation": "causes"
+    },
+    {
+      "from": "intake-verification",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "upgrade-review",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "intake-verification",
+      "to": "upgrade-review",
+      "relation": "enables"
     }
   ]
 }
