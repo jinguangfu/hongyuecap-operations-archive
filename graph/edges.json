@@ -2115,6 +2115,56 @@
       "from": "problem-duplicate-attributes-missing-values",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "multiple-signal-elements",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "multiple-signal-elements",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "multiple-signal-elements",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "multiple-signal-elements",
+      "to": "noindex-effectiveness",
+      "relation": "supports"
+    },
+    {
+      "from": "multiple-signal-elements",
+      "to": "multilingual-safe-operations",
+      "relation": "supports"
+    },
+    {
+      "from": "multiple-signal-elements",
+      "to": "duplicate-attributes-missing-values",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-multiple-signal-elements-conflict",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-multiple-signal-elements-conflict",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-multiple-signal-elements-conflict",
+      "to": "problem-noindex-not-effective",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-multiple-signal-elements-conflict",
+      "to": "problem-wrong-language-version",
+      "relation": "causes"
     }
   ]
 }

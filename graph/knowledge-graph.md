@@ -253,6 +253,14 @@ graph TD
   UDUP --> RELURL
   PDUP[重复属性后写的值被丢弃或空地址被当占位导致链接与信号落点错误] -.阻断.-> I
   PDUP -.造成.-> P9
+  MSIG[多个同名信号元素的处置] --> I
+  MSIG --> S
+  MSIG --> CAN
+  MSIG --> NOI
+  MSIG --> ML
+  MSIG --> UDUP
+  PMSIG[多条规范标记、多条禁止收录标记或多条多语言互指并存导致信号被忽略或取更限制者] -.阻断.-> I
+  PMSIG -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
