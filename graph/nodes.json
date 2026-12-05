@@ -462,6 +462,20 @@
       "title": "外部转载压过官网原文",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "fast-indexing-reality",
+      "type": "knowledge",
+      "title": "快速收录真实顺序",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-fast-indexing-myths",
+      "type": "problem",
+      "title": "快速收录误区",
+      "status": "active",
+      "version": 1
     }
   ]
 }

@@ -545,6 +545,16 @@
       "from": "problem-syndication-outranks-original",
       "to": "layer-clicks",
       "relation": "blocks"
+    },
+    {
+      "from": "fast-indexing-reality",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-fast-indexing-myths",
+      "to": "layer-indexed",
+      "relation": "blocks"
     }
   ]
 }
