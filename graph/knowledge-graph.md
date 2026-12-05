@@ -160,6 +160,14 @@ graph TD
   P27[附件页与功能页被收录或治理误伤图片与询价页] -.阻断.-> I
   P27 -.造成.-> P9
   P27 -.造成.-> P6
+  FILE[非网页文件的收录处置] --> I
+  FILE --> S
+  FILE --> NOI
+  FILE --> CAN
+  FILE --> IMG
+  PFILE[非网页文件被收录或治理误伤落地页与图片] -.阻断.-> I
+  PFILE -.造成.-> P15
+  PFILE -.造成.-> P6
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

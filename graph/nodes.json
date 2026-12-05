@@ -1008,6 +1008,20 @@
       "title": "信任证据被过度宣称",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "non-html-files-indexing",
+      "type": "knowledge",
+      "title": "非网页文件的收录处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-non-html-files-indexed",
+      "type": "problem",
+      "title": "非网页文件被收录或治理误伤落地页与图片",
+      "status": "active",
+      "version": 1
     }
   ]
 }

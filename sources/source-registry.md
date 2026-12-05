@@ -234,5 +234,15 @@
 ## 用户种子拆解第三十二至三十三批来源（2026-12-05）
 - 工厂精准询盘与信任证据经验框架（候选核对：结论已回本库承接排查、采购筛选、案例脱敏、人工智能搜索和询盘成交口径核对；标签接口、免费样品、客户标志好评和统一订单话术已校准为条件项）
 
+## 持续研究第三十四批来源（2026-12-05）
+- 官方可收录文件类型：https://developers.google.com/search/docs/crawling-indexing/indexable-file-types（采用：多数文本类文件与部分编码文档格式可被收录，编码文档靠解析提取可读文字，图片与视频格式也可被收录；文件类型由抓取时返回的类型声明决定，声明缺失或错误时才可能改看扩展名或换解析方式）
+- 官方标记规格：https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag（采用：非网页文件用响应头标记控制收录，页面级设置只有在爬虫能取到该网址时才能被读到；响应头可带与页面标记相同的规则，可针对单个爬虫，多条规则按更限制的组合执行）
+- 官方规范网址指定方法：https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls?hl=en&visit_id=639277805887431907-2535940649&rd=1（采用：规范标记可用响应头形式适用于文档等非网页文件，官方口径只确认其对网页搜索结果有效；规范标记是强信号不是命令，用完整绝对地址；官方不推荐用禁止收录标记在站内选代表；被抓取规则挡住的网址仍可能被收录但没有内容）
+- 官方图片规则：https://developers.google.com/search/docs/appearance/google-images?visit_id=639273778032676327-1261954941&rd=1（采用：图片靠标准图片元素与图片站点地图被发现，落地页内容影响图片的理解与展示，同一图片在站内多处引用时保持同一网址）
+- 官方抓取规则示例：https://developers.google.com/crawling/docs/robots-txt/useful-robots-txt-rules（采用：图片与视频不被抓取就不能被收录，可按单个图片或文件类型挡抓取；未被抓取的网址在某些情况下仍可能被收录）
+- 官方页面级标记说明：https://developers.google.com/search/blog/2025/03/robots-refresher-page-level（采用：响应头标记适用于文档、图片等没有页面标记机制的文件，标记随网址一起送达、爬虫未被挡抓取时才能纳入判断，可在浏览器开发工具里核对实际响应头）
+- 英文响应头标记经验文章：https://patrickstox.com/technical-seo/on-page/meta-tags/x-robots-tag/（候选核对：核对实际送达的响应头、按文件类型整类规则先盘点范围的顺序；其工具与效果说法不采用，结论已回官方规则核对）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。

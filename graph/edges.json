@@ -1550,6 +1550,46 @@
       "from": "problem-trust-evidence-overclaimed",
       "to": "problem-traffic-no-inquiries",
       "relation": "causes"
+    },
+    {
+      "from": "non-html-files-indexing",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "non-html-files-indexing",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "non-html-files-indexing",
+      "to": "noindex-effectiveness",
+      "relation": "supports"
+    },
+    {
+      "from": "non-html-files-indexing",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "non-html-files-indexing",
+      "to": "image-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-non-html-files-indexed",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-non-html-files-indexed",
+      "to": "problem-noindex-not-effective",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-non-html-files-indexed",
+      "to": "problem-images-not-discovered",
+      "relation": "causes"
     }
   ]
 }
