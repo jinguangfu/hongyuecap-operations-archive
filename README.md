@@ -19,6 +19,7 @@
 - 建站基础：`docs/10-site-foundation-security-speed.md`
 - 多语言与人工智能搜索：`docs/11-localization-ai-search-eligibility.md`
 - 询盘成交：`docs/12-inquiry-to-order-sop.md`
+- 测量可信度：`docs/17-measurement-integrity-key-events.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 问题解决卡：`cards/problem-solution/`
 - 来源登记：`sources/source-registry.md`
