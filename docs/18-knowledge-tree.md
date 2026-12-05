@@ -1,0 +1,67 @@
+# 知识树总入口
+
+本库不是散文件集合。所有内容挂在同一棵树上：树根是目标，四层结果是主干，业务分支是枝干，文档和问题卡是叶子。新内容入库时必须先挂到分支，再补问题点、解决方法、证据和验收；没有挂到树上的文档不算完成入库。
+
+## 树根与主干
+客户主动发现网站
+- 被收录：页面能被抓取和收录。
+- 被展示：非品牌查询能看到页面。
+- 被点击：展示能变成访问。
+- 被询盘进入报价：访问能补齐报价信息。
+
+## 分支一：建站装修承接
+作用：让页面能被找到、能被看懂、能承接询盘。
+- 建站基础、安全与速度：`docs/10-site-foundation-security-speed.md`
+- 装修实操：`docs/06-b2b-site-renovation-playbook.md`
+- 八个方面中的架构与产品内容：`docs/14-eight-aspect-b2b-site-build-operations.md`
+- 图片被发现与落地承接：`docs/16-image-discovery-landing.md`
+- 相关问题卡：慢速移动页、询价流程损坏、产品图片未被发现。
+
+## 分支二：收录展示
+作用：解决页面进不了索引、已收录无展示、有展示无点击。
+- 搜索运营：`docs/07-seo-operations-sop.md`
+- 没有询盘四维诊断中的收录与排名：`docs/13-no-inquiry-four-dimension-diagnosis.md`
+- 标题、描述与点击低：`docs/15-title-description-ctr-diagnosis.md`
+- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页。
+
+## 分支三：内容运营
+作用：用真实素材形成可信内容，不用批量空壳内容。
+- 知识点清单：`docs/01-knowledge-points.md`
+- 资料分析与方法比较：`docs/04-github-b2b-site-research.md`
+- 实现记录：`docs/05-implementation-playbook.md`
+- 多语言与人工智能搜索资格：`docs/11-localization-ai-search-eligibility.md`
+- 八个方面中的产品内容与本地化：`docs/14-eight-aspect-b2b-site-build-operations.md`
+- 相关问题卡：批量内容低信任、语言版本错误。
+
+## 分支四：获客渠道
+作用：把买家需求带到对应页面，不用无承接的流量。
+- 获客转化：`docs/08-acquisition-and-conversion-sop.md`
+- 持续研究地图：`docs/09-continuous-research-map.md`
+- 八个方面中的竞品、关键词与策略：`docs/14-eight-aspect-b2b-site-build-operations.md`
+- 相关问题卡：社媒无线索、未准备好就投放。
+
+## 分支五：询盘成交
+作用：把点击变成可报价询盘，再推进到订单。
+- 询盘成交：`docs/12-inquiry-to-order-sop.md`
+- 没有询盘四维诊断中的页面设计：`docs/13-no-inquiry-four-dimension-diagnosis.md`
+- 测量可信度与关键事件：`docs/17-measurement-integrity-key-events.md`
+- 相关问题卡：有点击无询盘、询盘停滞、关键事件数据不可信、没有询盘四维诊断。
+
+## 分支六：数据复盘
+作用：判断哪一层成立、哪一层未成立，并决定停掉什么、换成什么。
+- 四维诊断：`docs/13-no-inquiry-four-dimension-diagnosis.md`
+- 标题与点击诊断：`docs/15-title-description-ctr-diagnosis.md`
+- 测量可信度：`docs/17-measurement-integrity-key-events.md`
+- 知识图谱：`graph/knowledge-graph.md`
+- 相关问题卡：数据不变、关键事件数据不可信。
+
+## 分支七：入库升级
+作用：让新知识进入同一棵树，并能被替换、停用和升级。
+- 怎么使用：`docs/02-how-to-use.md`
+- 归类地图：`docs/03-classification-map.md`
+- 入库规则：`update/INTAKE_PROTOCOL.md`
+- 更新规则：`update/UPDATE_PROTOCOL.md`
+- 来源登记：`sources/source-registry.md`
+
+## 入库规则
+每条新知识必须写清：挂在哪条分支、影响哪一层、对应哪个问题点、解决方法是什么、证据在哪里、验收怎么看、什么情况下停用。只新增一个孤立文档，不更新本树和图谱，不算完成。

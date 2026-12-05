@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:53:52+00:00",
+  "generated_at": "2026-12-05T03:55:00+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -243,6 +243,41 @@
       "id": "problem-images-not-discovered",
       "type": "problem",
       "title": "产品图片未被发现",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "knowledge-tree",
+      "type": "knowledge",
+      "title": "知识树总入口",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "eight-aspect-build-ops",
+      "type": "knowledge",
+      "title": "八个方面建站运营框架",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "no-inquiry-four-dimensions",
+      "type": "knowledge",
+      "title": "没有询盘四维诊断",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "title-description-ctr",
+      "type": "knowledge",
+      "title": "标题描述与点击率诊断",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-inquiries",
+      "type": "problem",
+      "title": "没有询盘",
       "status": "active",
       "version": 1
     }

@@ -6,6 +6,7 @@
 让客户主动发现网站，并把发现推进到询盘和报价准备。结果只看四层：被收录、被展示、被点击、被询盘进入报价。
 
 ## 入口
+- 知识树总入口：`docs/18-knowledge-tree.md`
 - 总览：`docs/00-overview.md`
 - 知识点清单：`docs/01-knowledge-points.md`
 - 怎么使用：`docs/02-how-to-use.md`
@@ -19,6 +20,10 @@
 - 建站基础：`docs/10-site-foundation-security-speed.md`
 - 多语言与人工智能搜索：`docs/11-localization-ai-search-eligibility.md`
 - 询盘成交：`docs/12-inquiry-to-order-sop.md`
+- 没有询盘四维诊断：`docs/13-no-inquiry-four-dimension-diagnosis.md`
+- 八个方面框架：`docs/14-eight-aspect-b2b-site-build-operations.md`
+- 标题描述与点击低：`docs/15-title-description-ctr-diagnosis.md`
+- 图片发现与落地：`docs/16-image-discovery-landing.md`
 - 测量可信度：`docs/17-measurement-integrity-key-events.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 问题解决卡：`cards/problem-solution/`

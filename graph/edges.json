@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:53:52+00:00",
+  "generated_at": "2026-12-05T03:55:00+00:00",
   "edges": [
     {
       "from": "goal-discovery",
@@ -214,6 +214,56 @@
     {
       "from": "problem-images-not-discovered",
       "to": "problem-indexed-no-impressions",
+      "relation": "causes"
+    },
+    {
+      "from": "knowledge-tree",
+      "to": "goal-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "eight-aspect-build-ops",
+      "to": "b2b-page-architecture",
+      "relation": "supports"
+    },
+    {
+      "from": "eight-aspect-build-ops",
+      "to": "content-clusters",
+      "relation": "supports"
+    },
+    {
+      "from": "eight-aspect-build-ops",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "no-inquiry-four-dimensions",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "no-inquiry-four-dimensions",
+      "to": "rfq-flow",
+      "relation": "supports"
+    },
+    {
+      "from": "title-description-ctr",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-no-inquiries",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-impressions-no-clicks",
+      "to": "problem-no-inquiries",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-clicks-no-inquiries",
+      "to": "problem-no-inquiries",
       "relation": "causes"
     }
   ]
