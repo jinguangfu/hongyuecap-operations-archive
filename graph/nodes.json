@@ -1148,6 +1148,20 @@
       "title": "主机名尾点、编码域名或数字地址写法导致信号分散或误判等价",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "hostname-label-validity-boundaries",
+      "type": "knowledge",
+      "title": "主机名标签合法性边界（下划线、空标签与长度超限）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-hostname-label-invalid",
+      "type": "problem",
+      "title": "主机名标签不合法导致解析、证书或收录处置误判",
+      "status": "active",
+      "version": 1
     }
   ]
 }

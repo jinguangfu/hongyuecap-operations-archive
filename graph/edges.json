@@ -1890,6 +1890,41 @@
       "from": "problem-hostname-trailing-dot-idn-ip-literal-variants",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "hostname-label-validity-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-label-validity-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-label-validity-boundaries",
+      "to": "hostname-trailing-dot-idn-ip-literal-equivalence",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-label-validity-boundaries",
+      "to": "multi-domain-subdomain-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "hostname-label-validity-boundaries",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-hostname-label-invalid",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-hostname-label-invalid",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

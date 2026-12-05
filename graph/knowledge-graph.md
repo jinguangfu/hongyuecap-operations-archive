@@ -212,6 +212,13 @@ graph TD
   HOSTN --> RED
   PHOSTN[主机名尾点、编码域名或数字地址写法导致信号分散或误判等价] -.阻断.-> I
   PHOSTN -.造成.-> P9
+  HOSTL[主机名标签合法性边界（下划线、空标签与长度超限）] --> I
+  HOSTL --> S
+  HOSTL --> HOSTN
+  HOSTL --> HOST
+  HOSTL --> CAN
+  PHOSTL[主机名标签不合法导致解析、证书或收录处置误判] -.阻断.-> I
+  PHOSTL -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
