@@ -35,9 +35,11 @@
 - 资料分析与方法比较：`docs/04-github-b2b-site-research.md`
 - 实现记录：`docs/05-implementation-playbook.md`
 - 多语言与人工智能搜索资格：`docs/11-localization-ai-search-eligibility.md`
+- 搜索优化、人工智能搜索与地域定位：`docs/33-seo-ai-search-geographic-targeting.md`
+- 一键翻译插件风险：`docs/34-translation-plugin-risk.md`
 - 多语种安全运营：`docs/25-multilingual-safe-operations.md`
 - 八个方面中的产品内容与本地化：`docs/14-eight-aspect-b2b-site-build-operations.md`
-- 相关问题卡：批量内容低信任、语言版本错误、多语种批量上线风险。
+- 相关问题卡：批量内容低信任、语言版本错误、多语种批量上线风险、地域定位与人工智能搜索混淆、一键翻译被当成多语种搜索方案。
 
 ## 分支四：获客渠道
 作用：把买家需求带到对应页面，不用无承接的流量。

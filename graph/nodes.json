@@ -490,6 +490,34 @@
       "title": "浏览器正常但渲染后内容缺失",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "seo-ai-search-geo-targeting",
+      "type": "knowledge",
+      "title": "搜索优化人工智能搜索与地域定位",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "translation-plugin-risk",
+      "type": "knowledge",
+      "title": "一键翻译插件风险",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-geo-term-confusion",
+      "type": "problem",
+      "title": "地域定位与人工智能搜索混淆",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-one-click-translation-seo",
+      "type": "problem",
+      "title": "一键翻译被当成多语种搜索方案",
+      "status": "active",
+      "version": 1
     }
   ]
 }

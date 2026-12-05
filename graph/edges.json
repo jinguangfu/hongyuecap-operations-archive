@@ -580,6 +580,31 @@
       "from": "problem-rendered-content-missing",
       "to": "problem-discovered-not-indexed",
       "relation": "causes"
+    },
+    {
+      "from": "seo-ai-search-geo-targeting",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "seo-ai-search-geo-targeting",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "translation-plugin-risk",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-geo-term-confusion",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-one-click-translation-seo",
+      "to": "layer-indexed",
+      "relation": "blocks"
     }
   ]
 }
