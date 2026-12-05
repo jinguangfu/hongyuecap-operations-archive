@@ -785,6 +785,21 @@
       "from": "problem-video-views-no-inquiries",
       "to": "layer-inquiries",
       "relation": "blocks"
+    },
+    {
+      "from": "organic-traffic-execution-order",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "organic-traffic-execution-order",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-organic-traffic-no-inquiries",
+      "to": "layer-inquiries",
+      "relation": "blocks"
     }
   ]
 }

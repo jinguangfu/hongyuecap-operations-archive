@@ -658,6 +658,20 @@
       "title": "短视频播放高但没有询盘",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "organic-traffic-execution-order",
+      "type": "knowledge",
+      "title": "自然流量获客执行顺序",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-organic-traffic-no-inquiries",
+      "type": "problem",
+      "title": "有自然流量但没有合格询盘",
+      "status": "active",
+      "version": 1
     }
   ]
 }
