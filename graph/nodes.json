@@ -1162,6 +1162,20 @@
       "title": "主机名标签不合法导致解析、证书或收录处置误判",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "url-userinfo-authority-delimiters",
+      "type": "knowledge",
+      "title": "网址凭据部分与主机分隔符变体的收录处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-url-userinfo-authority-delimiter-confusion",
+      "type": "problem",
+      "title": "网址带凭据或分隔符写法混淆导致主机误判与信号污染",
+      "status": "active",
+      "version": 1
     }
   ]
 }

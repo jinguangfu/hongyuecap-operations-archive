@@ -1925,6 +1925,41 @@
       "from": "problem-hostname-label-invalid",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "url-userinfo-authority-delimiters",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "url-userinfo-authority-delimiters",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "url-userinfo-authority-delimiters",
+      "to": "hostname-label-validity-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "url-userinfo-authority-delimiters",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "url-userinfo-authority-delimiters",
+      "to": "url-form-variants-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-url-userinfo-authority-delimiter-confusion",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-url-userinfo-authority-delimiter-confusion",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

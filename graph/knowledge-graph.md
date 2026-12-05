@@ -219,6 +219,13 @@ graph TD
   HOSTL --> CAN
   PHOSTL[主机名标签不合法导致解析、证书或收录处置误判] -.阻断.-> I
   PHOSTL -.造成.-> P9
+  UINFO[网址凭据部分与主机分隔符变体的收录处置] --> I
+  UINFO --> S
+  UINFO --> HOSTL
+  UINFO --> CAN
+  UINFO --> UFORM
+  PUINFO[网址带凭据或分隔符写法混淆导致主机误判与信号污染] -.阻断.-> I
+  PUINFO -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
