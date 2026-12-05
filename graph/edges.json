@@ -870,6 +870,41 @@
       "from": "problem-page-unreadable-unusable-deceptive",
       "to": "layer-indexed",
       "relation": "blocks"
+    },
+    {
+      "from": "server-error-rate-limit",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "server-error-rate-limit",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "server-error-rate-limit",
+      "to": "crawl-stats-host-status",
+      "relation": "supports"
+    },
+    {
+      "from": "server-error-rate-limit",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-server-error-temporary-unavailable",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-server-error-temporary-unavailable",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-server-error-temporary-unavailable",
+      "to": "problem-crawl-drop-host-availability",
+      "relation": "causes"
     }
   ]
 }

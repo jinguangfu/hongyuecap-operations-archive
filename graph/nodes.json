@@ -728,6 +728,20 @@
       "title": "页面读不到看不成或不真实",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "server-error-rate-limit",
+      "type": "knowledge",
+      "title": "服务器错误与限流状态码对收录的影响",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-server-error-temporary-unavailable",
+      "type": "problem",
+      "title": "服务器错误持续未修或临时不可用信号用错",
+      "status": "active",
+      "version": 1
     }
   ]
 }
