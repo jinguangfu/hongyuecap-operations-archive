@@ -18,7 +18,8 @@
 - 装修实操：`docs/06-b2b-site-renovation-playbook.md`
 - 八个方面中的架构与产品内容：`docs/14-eight-aspect-b2b-site-build-operations.md`
 - 图片被发现与落地承接：`docs/16-image-discovery-landing.md`
-- 相关问题卡：慢速移动页、询价流程损坏、产品图片未被发现。
+- 页面可读、可用与真实性检查：`docs/50-page-readability-usability-integrity.md`（主枝在分支三，本枝承接移动端可用与入口承接）
+- 相关问题卡：慢速移动页、询价流程损坏、产品图片未被发现、页面读不到看不成或不真实。
 
 ## 分支二：收录展示
 作用：解决页面进不了索引、已收录无展示、有展示无点击。
@@ -29,6 +30,9 @@
 - 规范网址一致性：`docs/21-canonical-consistency.md`
 - 站点地图真实性：`docs/22-sitemap-canonical-lastmod.md`
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
+- 渲染与资源加载失败对收录判断的影响：`docs/32-rendering-resource-load-failure.md`
+- 抓取规则文件写作与资源放行边界：`docs/36-robots-txt-writing-resource-allow.md`
+- 图片被发现与图片落地页承接：`docs/16-image-discovery-landing.md`（主枝在分支一，本枝承接图片抓取、理解与展示）
 - 快速收录的真实顺序：`docs/31-fast-indexing-reality-check.md`
 - 禁止收录标记的生效条件与复查顺序：`docs/37-noindex-effectiveness-review.md`
 - 重定向状态码与跳转链对收录的影响：`docs/41-redirect-status-chains.md`
@@ -38,7 +42,7 @@
 - 加密连接证书错误对抓取的影响：`docs/54-https-certificate-crawl-errors.md`
 - 混合内容与不安全依赖对加密版本规范选择和页面承接的影响：`docs/55-mixed-content-insecure-dependencies.md`
 - 站内链接指向代表网址与孤立重要页发现：`docs/56-internal-links-canonical-orphan-discovery.md`
-- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、快速收录误区、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长、页面已删除却成软错误页或重要页被误判删除、服务器错误持续未修或临时不可用信号用错、访问被拒绝或连接失败导致页面进不了索引、证书无效导致加密页无法被抓取或被选为规范网址、加密页加载未加密资源导致代表网址被选成未加密版本或页面功能缺失、重要页没有站内链接或链接指向非代表网址导致走不到。
+- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、浏览器正常但渲染后内容缺失、抓取规则误屏蔽重要页或渲染资源、产品图片未被发现、快速收录误区、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长、页面已删除却成软错误页或重要页被误判删除、服务器错误持续未修或临时不可用信号用错、访问被拒绝或连接失败导致页面进不了索引、证书无效导致加密页无法被抓取或被选为规范网址、加密页加载未加密资源导致代表网址被选成未加密版本或页面功能缺失、重要页没有站内链接或链接指向非代表网址导致走不到。
 
 ## 分支三：内容运营
 作用：用真实素材形成可信内容，不用批量空壳内容。
@@ -88,8 +92,8 @@
 - 站长后台运营：`docs/24-search-console-operating-routine.md`
 - 抓取统计与主机状态：`docs/35-crawl-stats-host-status.md`
 - 日志与抓取统计对账：`docs/27-log-crawl-reconciliation.md`
-- 渲染与资源加载失败：`docs/32-rendering-resource-load-failure.md`
-- 抓取规则文件写作与资源放行：`docs/36-robots-txt-writing-resource-allow.md`
+- 渲染与资源加载失败复查：`docs/32-rendering-resource-load-failure.md`（主枝在分支二，本枝只承接渲染后内容复测与分组判定）
+- 抓取规则文件写作与资源放行复查：`docs/36-robots-txt-writing-resource-allow.md`（主枝在分支二，本枝只承接逐网址验证与分组判定）
 - 禁止收录标记复查：`docs/37-noindex-effectiveness-review.md`（主枝在分支二，本枝只承接复查与分组判定）
 - 重定向与跳转链复查：`docs/41-redirect-status-chains.md`（主枝在分支二，本枝只承接逐跳复查与分组判定）
 - 页面删除与不存在页复查：`docs/48-page-deletion-404-soft404.md`（主枝在分支二，本枝只承接状态码复测与分组判定）
@@ -98,7 +102,7 @@
 - 加密连接证书错误复查：`docs/54-https-certificate-crawl-errors.md`（主枝在分支二，本枝只承接主机名实测、重新抓取与代表网址确认）
 - 混合内容与不安全依赖复查：`docs/55-mixed-content-insecure-dependencies.md`（主枝在分支二，本枝只承接控制台与渲染后请求复测、功能实测与代表网址确认）
 - 站内链接与孤立重要页复查：`docs/56-internal-links-canonical-orphan-discovery.md`（主枝在分支二，本枝只承接链接图复抓、清单交叉与索引状态确认）
-- 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
+- 页面索引报告状态分流复查：`docs/23-page-indexing-report-triage.md`（主枝在分支二，本枝只承接分组判定与数据未更新判断）
 - 竞品工具估算复核：`docs/47-competitor-tool-triangulation.md`（主枝在分支四，本枝只承接估算交叉验证与停用判定）
 - 知识图谱：`graph/knowledge-graph.md`
 - 相关问题卡：数据不变、关键事件数据不可信、页面索引报告状态被误判为全是故障。
@@ -107,6 +111,8 @@
 作用：让新知识进入同一棵树，并能被替换、停用和升级。
 - 怎么使用：`docs/02-how-to-use.md`
 - 归类地图：`docs/03-classification-map.md`
+- 实现记录：`docs/05-implementation-playbook.md`（主枝在分支三，本枝承接没有实现记录不算已采用的入库门槛）
+- 持续研究地图：`docs/09-continuous-research-map.md`（主枝在分支四，本枝承接持续搜索、核实、归类和升级顺序）
 - 入库规则：`update/INTAKE_PROTOCOL.md`
 - 更新规则：`update/UPDATE_PROTOCOL.md`
 - 来源登记：`sources/source-registry.md`
