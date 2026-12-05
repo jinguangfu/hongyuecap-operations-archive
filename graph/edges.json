@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:34:10.859495+00:00",
+  "generated_at": "2026-12-05T04:48:16.802799+00:00",
   "edges": [
     {
       "from": "goal-discovery",
@@ -639,6 +639,51 @@
     {
       "from": "problem-robots-txt-misblock",
       "to": "problem-rendered-content-missing",
+      "relation": "causes"
+    },
+    {
+      "from": "buyer-qualification-pages",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-unqualified-inquiries",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "noindex-effectiveness",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "noindex-effectiveness",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "noindex-effectiveness",
+      "to": "robots-txt-writing",
+      "relation": "supports"
+    },
+    {
+      "from": "noindex-effectiveness",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-noindex-not-effective",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-noindex-not-effective",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-robots-txt-misblock",
+      "to": "problem-noindex-not-effective",
       "relation": "causes"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:34:10.859495+00:00",
+  "generated_at": "2026-12-05T04:48:16.801162+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -530,6 +530,34 @@
       "id": "problem-robots-txt-misblock",
       "type": "problem",
       "title": "抓取规则误屏蔽重要页或渲染资源",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "buyer-qualification-pages",
+      "type": "knowledge",
+      "title": "真实采购客户筛选页",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-unqualified-inquiries",
+      "type": "problem",
+      "title": "询盘很多但不能报价",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "noindex-effectiveness",
+      "type": "knowledge",
+      "title": "禁止收录标记的生效条件与复查顺序",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-noindex-not-effective",
+      "type": "problem",
+      "title": "禁止收录标记未生效或误伤重要页",
       "status": "active",
       "version": 1
     }

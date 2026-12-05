@@ -27,7 +27,8 @@
 - 规范网址一致性：`docs/21-canonical-consistency.md`
 - 站点地图真实性：`docs/22-sitemap-canonical-lastmod.md`
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
-- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障。
+- 禁止收录标记的生效条件与复查顺序：`docs/37-noindex-effectiveness-review.md`
+- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、禁止收录标记未生效或误伤重要页。
 
 ## 分支三：内容运营
 作用：用真实素材形成可信内容，不用批量空壳内容。
@@ -68,6 +69,7 @@
 - 日志与抓取统计对账：`docs/27-log-crawl-reconciliation.md`
 - 渲染与资源加载失败：`docs/32-rendering-resource-load-failure.md`
 - 抓取规则文件写作与资源放行：`docs/36-robots-txt-writing-resource-allow.md`
+- 禁止收录标记复查：`docs/37-noindex-effectiveness-review.md`（主枝在分支二，本枝只承接复查与分组判定）
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 相关问题卡：数据不变、关键事件数据不可信、页面索引报告状态被误判为全是故障。
