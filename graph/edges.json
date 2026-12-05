@@ -2075,6 +2075,46 @@
       "from": "problem-url-quotes-entity-escaping",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "duplicate-attributes-missing-values",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "duplicate-attributes-missing-values",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "duplicate-attributes-missing-values",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "duplicate-attributes-missing-values",
+      "to": "url-quotes-entity-escaping",
+      "relation": "supports"
+    },
+    {
+      "from": "duplicate-attributes-missing-values",
+      "to": "relative-url-base-resolution",
+      "relation": "supports"
+    },
+    {
+      "from": "duplicate-attributes-missing-values",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-duplicate-attributes-missing-values",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-duplicate-attributes-missing-values",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

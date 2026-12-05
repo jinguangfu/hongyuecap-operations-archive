@@ -1218,6 +1218,20 @@
       "title": "链接地址引号定界或实体转义错误导致地址被截断或参数被改写",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "duplicate-attributes-missing-values",
+      "type": "knowledge",
+      "title": "重复属性与缺失属性值的处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-duplicate-attributes-missing-values",
+      "type": "problem",
+      "title": "重复属性后写的值被丢弃或空地址被当占位导致链接与信号落点错误",
+      "status": "active",
+      "version": 1
     }
   ]
 }

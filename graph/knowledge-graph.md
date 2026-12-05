@@ -246,6 +246,13 @@ graph TD
   UQUOTE --> PNORM
   PUQUOTE[链接地址引号定界或实体转义错误导致地址被截断或参数被改写] -.阻断.-> I
   PUQUOTE -.造成.-> P9
+  UDUP[重复属性与缺失属性值的处置] --> I
+  UDUP --> S
+  UDUP --> CAN
+  UDUP --> UQUOTE
+  UDUP --> RELURL
+  PDUP[重复属性后写的值被丢弃或空地址被当占位导致链接与信号落点错误] -.阻断.-> I
+  PDUP -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

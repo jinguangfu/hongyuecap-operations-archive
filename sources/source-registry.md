@@ -461,3 +461,14 @@
 - 英文两层转义实操文章：https://www.universal-encoder-decoder.com/html-entities-vs-url-encoding.php（候选核对：实体转义与百分号编码两层分工、属性内无分号引用的历史例外、双重转义定位的顺序；结论已回网页标准与通用网址语法核对）
 - 英文含糊与符号文章：https://mathiasbynens.be/notes/ambiguous-ampersands（候选核对：含糊与符号定义沿革与无分号引用风险的顺序；其旧定义说法不采用，现行口径以网页标准为准）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方标准和可打开的公开页面；未核实平台不写成没有内容。搜索引擎对原始与符号的内部处理没有公开逐项口径，本批不声称必然改写或必然保留。
+
+## 持续研究第四十六批来源（2026-12-05）
+- 网页标准语法：https://html.spec.whatwg.org/dev/syntax.html（采用：同一开始标签不得有两个名称大小写不敏感比对相同的属性，只写名字的空属性写法值为空字符串，未加引号值不能为空，属性名可大小写混写）
+- 网页标准解析规则：https://html.spec.whatwg.org/multipage/parsing.html#attribute-value-(double-quoted)-state（采用：读完属性名即与同标签已有属性比对，同名记重复属性解析错误并移除新属性且其值之后不再使用；属性名大写字母转小写；等号后空白被跳过继续等值，等号后遇标签结束符记缺失值解析错误按空值处理）
+- 网页标准布尔属性：https://html.spec.whatwg.org/dev/common-microsyntaxes.html（采用：布尔属性以存在表示真、缺失表示假，存在时值只能是空字符串或与属性名大小写不敏感相同）
+- 网页标准链接元素：https://html.spec.whatwg.org/dev/text-level-semantics.html（采用：链接元素有地址属性时表示超链接，无地址属性时只是占位，无地址属性时其余链接相关属性须省略）
+- 属性读取接口文档：https://developer.mozilla.org/en-US/docs/Web/API/Element/getAttribute（采用：缺失属性返回空缺标记，存在属性返回其字符串值，字符引用在解析时已解码，属性名在网页文档中归一为小写）
+- 官方链接规则：https://developers.google.com/search/docs/crawling-indexing/links-crawlable（采用：可抓取链接须是带地址属性的链接元素，地址须能解析成爬虫可请求的真实网址，无地址属性的链接元素不能可靠提取网址）
+- 英文重复属性校验文章：https://rocketvalidator.com/html-validation/duplicate-attribute-x（候选核对：解析器只保留先出现属性、后到值被静默丢弃的顺序；其工具与修复建议只作候选，结论已回网页标准核对）
+- 英文空地址校验文章：https://rocketvalidator.com/html-validation/attribute-href-without-an-explicit-value-seen-the-attribute-may-be-dropped-by-ie7?tag=Cache-Control（候选核对：空字符串地址按相对引用解析到当前页、无值属性与空值属性分开处置的顺序；其旧浏览器说法不采用，结论已回网页标准与相对网址口径核对）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方标准和可打开的公开页面；未核实平台不写成没有内容。搜索引擎对空信号元素的内部处理没有公开逐项口径，本批按无信号处置并以信号回读证明。
