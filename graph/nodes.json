@@ -798,6 +798,20 @@
       "title": "加密页加载未加密资源导致代表网址被选成未加密版本或页面功能缺失",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "internal-links-canonical-orphan-discovery",
+      "type": "knowledge",
+      "title": "站内链接指向代表网址与孤立重要页发现",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-orphan-important-page-undiscovered",
+      "type": "problem",
+      "title": "重要页没有站内链接或链接指向非代表网址导致走不到",
+      "status": "active",
+      "version": 1
     }
   ]
 }

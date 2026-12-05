@@ -1045,6 +1045,56 @@
       "from": "problem-mixed-content-insecure-dependencies",
       "to": "problem-discovered-not-indexed",
       "relation": "causes"
+    },
+    {
+      "from": "internal-links-canonical-orphan-discovery",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-links-canonical-orphan-discovery",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-links-canonical-orphan-discovery",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-links-canonical-orphan-discovery",
+      "to": "sitemap-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-links-canonical-orphan-discovery",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-links-canonical-orphan-discovery",
+      "to": "rendering-resource-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-orphan-important-page-undiscovered",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-orphan-important-page-undiscovered",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-orphan-important-page-undiscovered",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-orphan-important-page-undiscovered",
+      "to": "problem-sitemap-untrusted",
+      "relation": "causes"
     }
   ]
 }

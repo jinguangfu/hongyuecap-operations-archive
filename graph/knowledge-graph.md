@@ -106,6 +106,16 @@ graph TD
   P21 -.造成.-> P9
   P21 -.造成.-> P13
   P21 -.造成.-> P1
+  ILINK[站内链接指向代表网址与孤立重要页发现] --> I
+  ILINK --> T
+  ILINK --> CAN
+  ILINK --> SM
+  ILINK --> PIR
+  ILINK --> REN
+  P22[重要页没有站内链接或链接指向非代表网址导致走不到] -.阻断.-> I
+  P22 -.造成.-> P1
+  P22 -.造成.-> P9
+  P22 -.造成.-> P10
   CS --> T
   CS --> D
   CS --> PIR
