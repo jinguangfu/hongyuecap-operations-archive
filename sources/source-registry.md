@@ -6,6 +6,14 @@
 3. 视频平台实操：用于补充操作顺序和案例观察，必须回官方文档或本站数据验证。
 4. 个人经验帖：只作候选线索，不直接进入结论。
 
+## 来源渠道范围与采用边界
+- 官方文档：可信度最高，可定义规则和指标；仍要看更新日期和适用范围。
+- GitHub/Gitee 公开仓库：可看结构、检查顺序和实现方式；增长承诺、工具推荐和平台玩法只作候选。
+- Google/Bing/百度搜索结果：用于发现来源和买家问法；搜索摘要不能替代原文核对。
+- 微信视频号、微信公众号、小红书、知乎、抖音、快手、哔哩哔哩、YouTube、TikTok、Instagram、Facebook、LinkedIn、Reddit、Quora：用于发现买家问题、操作顺序和案例观察；社媒和视频说法只作候选，必须回官方规则或本站数据核对。
+- Medium/Substack/博客、播客、论坛和真实页面：用于比较方法和失败经验；个人经验不直接进入结论，案例数字无可复查证据时只登记。
+- 无法进入、登录受限或只能看到搜索摘要的平台：标为未核实或仅登记，不写成没有内容；后续能进入原文后再升级证据等级。
+
 ## 本轮来源
 - Google 搜索与独立站指南：https://www.waimaodulizhan.com/en/google-seo-guide/
 - B2B 网站改进方法：https://artiweave.ai/b2b-website-seo/
@@ -35,6 +43,10 @@
 - 程序安全清单转述：https://arsalanmasood.com/wordpress-security-checklist/（候选核对：更新、权限、双重验证、站外备份）
 - 成交推进结构参考：https://www.wondersaas.com/cross-border.html（候选：询盘分级、报价准备、样品节点；服务承诺不吸收）
 - GitHub 营销技能结构参考：https://github.com/SalvatoreApicella0/marketingskills（仅登记：技能分类结构，不直接采用增长说法）
+- 社区渠道结构参考：https://www.cnabke.com/en/blogs/12-free-b2b-lead-channels.html（候选：渠道分工和跟进节奏；效果数字不吸收）
+- 问答社区参考：https://www.ftaglobal.com/post/why-reddit-quora-are-becoming-the-seo-channel-for-b2b-brands-in-2026（候选：买家问题挖掘和异议记录；平台结论需本站验证）
+- 微信公众号转述页面：https://www.jiadingqiangblog.com/32734.html（候选：六类页面任务和页面串联；服务说法不吸收）
+- 小红书/知乎等平台：本批只看到搜索摘要，未进入原文核对，标为未核实，不写成没有内容。
 
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。
