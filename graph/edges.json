@@ -1095,6 +1095,51 @@
       "from": "problem-orphan-important-page-undiscovered",
       "to": "problem-sitemap-untrusted",
       "relation": "causes"
+    },
+    {
+      "from": "pagination-incremental-loading-discovery",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "pagination-incremental-loading-discovery",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "pagination-incremental-loading-discovery",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "pagination-incremental-loading-discovery",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "pagination-incremental-loading-discovery",
+      "to": "rendering-resource-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-pagination-load-more-undiscovered",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-pagination-load-more-undiscovered",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-pagination-load-more-undiscovered",
+      "to": "problem-orphan-important-page-undiscovered",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-pagination-load-more-undiscovered",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

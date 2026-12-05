@@ -195,5 +195,13 @@
 - 英文孤立页经验文章：https://patrickstox.com/technical-seo/website-structure/internal-links/orphan-pages/（候选核对：从首页出发的抓取找不到孤立页、须与全量清单交叉、重要页补上下文链接而有意隔离页单独处置的顺序；其比例数据与层数说法不采用）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
 
+## 持续研究第二十批来源（2026-12-05）
+- 官方分页与增量加载规则：https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading（采用：分页、“加载更多”与无限滚动三种形态及取舍、爬虫一般抓取锚元素地址属性里的网址且不点击按钮也不一般触发需要用户动作的脚本、逐页用带地址的锚元素链到下一页、各页可链回第一页作落地提示、每页独立网址、不用第一页作整个序列的规范网址、不用网址片段作页码、筛选与排序变体用禁止收录标记或抓取规则避免收录、站点地图作发现兜底）
+- 官方延迟加载规则：https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading（采用：内容应在进入可见区域时加载且方法不依赖滚动或点击、搜索不与页面交互、首屏立即可见内容不延迟加载、无限滚动须支持分页式加载且每块有持久独立网址与稳定内容与绝对页码与顺序互链与地址栏网址更新、用单网址检查看渲染后代码验收）
+- 官方标记支持清单：https://developers.google.com/search/docs/crawling-indexing/special-tags?hl=en&visit_id=639318572881913996-1446492362&rd=1（采用：上下页标记不再被使用、对收录没有作用，不能替代真实链接）
+- 官方早期无限滚动建议：https://developers.google.com/search/blog/2014/02/infinite-scroll-search-friendly（候选核对：组件页在禁用脚本时也可访问、条目不重叠、超范围页码返回找不到的顺序；已回现行官方文档核对，早期说法不单独作结论）
+- 英文分页经验文章：https://patrickstox.com/technical-seo/website-structure/pagination/（候选核对：逐页跟链、深层条目入口核对的顺序；其效果说法不采用，结论已回官方规则核对）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。

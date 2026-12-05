@@ -812,6 +812,20 @@
       "title": "重要页没有站内链接或链接指向非代表网址导致走不到",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "pagination-incremental-loading-discovery",
+      "type": "knowledge",
+      "title": "分页与增量加载的链接发现",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-pagination-load-more-undiscovered",
+      "type": "problem",
+      "title": "分页链断裂或加载更多按钮导致深层条目走不到",
+      "status": "active",
+      "version": 1
     }
   ]
 }
