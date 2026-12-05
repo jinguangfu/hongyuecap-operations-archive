@@ -280,6 +280,20 @@
       "title": "没有询盘",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "structured-data-eligibility",
+      "type": "knowledge",
+      "title": "结构化数据资格与可见内容一致性",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-structured-data-ineligible",
+      "type": "problem",
+      "title": "结构化数据已加但没有展示资格",
+      "status": "active",
+      "version": 1
     }
   ]
 }

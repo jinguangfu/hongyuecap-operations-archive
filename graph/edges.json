@@ -265,6 +265,31 @@
       "from": "problem-clicks-no-inquiries",
       "to": "problem-no-inquiries",
       "relation": "causes"
+    },
+    {
+      "from": "structured-data-eligibility",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "structured-data-eligibility",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "structured-data-eligibility",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-structured-data-ineligible",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-structured-data-ineligible",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
     }
   ]
 }

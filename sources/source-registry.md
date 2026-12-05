@@ -64,5 +64,17 @@
 - 中文图片优化经验文章：https://www.nnps.cn/news/212.html（候选：文件名、替代文字、体积尺寸和可抓取性四项检查；只作检查顺序参考，不直接进入结论）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
 
+## 持续研究第四批来源（2026-12-05）
+- 官方结构化数据总规则：https://developers.google.com/search/docs/guides/sd-policies（采用：只标记可见内容、必填项决定资格、标记位置与类型贴合、图片可抓取、多项标记完整性、人工处置后果）
+- 官方支持清单：https://developers.google.com/search/docs/appearance/structured-data/search-gallery（采用：先核对展示形式是否仍受支持，再决定标记投入；清单未列的旧形式不再以展示为目标）
+- 官方产品标记总览：https://developers.google.com/search/docs/appearance/structured-data/product?hl（采用：产品摘要与商家展示两种口径按能否直接购买区分）
+- 官方商家展示规则：https://developers.google.com/search/docs/appearance/structured-data/merchant-listing（采用：产品名、图片和销售信息为必填，价格须为有效正价并带币种）
+- 官方产品摘要规则：https://developers.google.com/search/docs/appearance/structured-data/product-snippet（采用：产品名加评价、汇总评分或销售信息至少一项）
+- 官方评价标记规则：https://developers.google.com/search/docs/appearance/structured-data/review-snippet（采用：评价须在页面上容易看到、对象须具体、不编造不汇总他站评价、企业自评不具备星级资格）
+- 官方面包屑规则：https://developers.google.com/search/docs/appearance/structured-data/breadcrumb（采用：面包屑代表真实访问路径，不硬套网址结构）
+- 官方企业信息规则：https://developers.google.com/search/docs/appearance/structured-data/organization（采用：无必填项，只加适用的真实信息，放在首页或介绍页）
+- 第三方结构化数据策略文章：https://skyfielddigital.com/schema-markup-strategies-that-increase-rich-results-and-ai-visibility/（候选：先查资格再查语法的顺序；效果说法不采用，须回官方规则核对）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。
