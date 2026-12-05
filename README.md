@@ -11,6 +11,7 @@
 - 怎么使用：`docs/02-how-to-use.md`
 - 归类地图：`docs/03-classification-map.md`
 - GitHub 资料分析：`docs/04-github-b2b-site-research.md`
+- 实现记录：`docs/05-implementation-playbook.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 问题解决卡：`cards/problem-solution/`
 - 来源登记：`sources/source-registry.md`
