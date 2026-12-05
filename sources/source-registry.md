@@ -84,5 +84,12 @@
 - 第三方后台状态分流文章：https://www.mayabmedia.com/education/fix-duplicate-without-user-selected-canonical（候选：三种规范相关后台状态先分流再动手的顺序；效果说法不采用，后台状态名称以站长后台实际显示为准）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
 
+## 持续研究第六批来源（2026-12-05）
+- 官方站点地图总览：https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview（采用：站点地图提供页面与更新时间信息；页面互链完整时系统通常能自行发现，站点地图主要改善大型、复杂或外链少的站点的抓取）
+- 官方站点地图构建与提交：https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap（采用：只放希望展示的规范网址、完整绝对地址、双版本只指向一个、更新时间须持续可核实、优先级与更新频率不被使用、文件上限与编码与位置规则、提交只是提示不保证抓取收录、站长后台与抓取规则文件两条提交路径）
+- 官方更新时间与推送接口说明：https://developers.google.com/search/blog/2023/06/sitemaps-lastmod-ping?ref=alexanderchukovski.com（采用：更新时间用于已发现网址的重新抓取调度、须与真实修改一致、反映重要修改、无法判断的聚合页可不写时间、未验证推送接口已停用）
+- 第三方站点地图失真分析：https://www.allanninal.dev/seo/sitemap-lists-urls-that-must-not-be-indexed/（候选：清单生成器与页面禁止收录、跳转决策脱节的成因分析；效果说法不采用，逐条筛查以官方规范网址与清单规则为准）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。

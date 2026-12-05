@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:55:00+00:00",
+  "generated_at": "2026-12-05T04:30:00+00:00",
   "edges": [
     {
       "from": "goal-discovery",
@@ -339,6 +339,36 @@
     {
       "from": "problem-external-links-false-prosperity",
       "to": "problem-no-inquiries",
+      "relation": "causes"
+    },
+    {
+      "from": "sitemap-integrity",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "sitemap-integrity",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "sitemap-integrity",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-sitemap-untrusted",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-sitemap-untrusted",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-sitemap-untrusted",
+      "to": "problem-discovered-not-indexed",
       "relation": "causes"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:55:00+00:00",
+  "generated_at": "2026-12-05T04:30:00+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -320,6 +320,20 @@
       "id": "problem-external-links-false-prosperity",
       "type": "problem",
       "title": "外链虚假繁荣",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "sitemap-integrity",
+      "type": "knowledge",
+      "title": "站点地图只放规范网址与更新时间真实性",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-sitemap-untrusted",
+      "type": "problem",
+      "title": "站点地图条目与页面状态对不上",
       "status": "active",
       "version": 1
     }
