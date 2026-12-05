@@ -1000,6 +1000,51 @@
       "from": "problem-https-certificate-crawl-failure",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "mixed-content-insecure-dependencies",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "mixed-content-insecure-dependencies",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "mixed-content-insecure-dependencies",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "mixed-content-insecure-dependencies",
+      "to": "rendering-resource-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "mixed-content-insecure-dependencies",
+      "to": "https-certificate-crawl-errors",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-mixed-content-insecure-dependencies",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-mixed-content-insecure-dependencies",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-mixed-content-insecure-dependencies",
+      "to": "problem-rendered-content-missing",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-mixed-content-insecure-dependencies",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
     }
   ]
 }

@@ -784,6 +784,20 @@
       "title": "证书无效导致加密页无法被抓取或被选为规范网址",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "mixed-content-insecure-dependencies",
+      "type": "knowledge",
+      "title": "混合内容与不安全依赖对加密版本规范选择和页面承接的影响",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-mixed-content-insecure-dependencies",
+      "type": "problem",
+      "title": "加密页加载未加密资源导致代表网址被选成未加密版本或页面功能缺失",
+      "status": "active",
+      "version": 1
     }
   ]
 }
