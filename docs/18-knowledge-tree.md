@@ -4,6 +4,7 @@
 
 ## 树根与主干
 客户主动发现网站
+- 四层结果总览：`docs/00-overview.md`
 - 被收录：页面能被抓取和收录。
 - 被展示：非品牌查询能看到页面。
 - 被点击：展示能变成访问。
@@ -28,6 +29,7 @@
 - 规范网址一致性：`docs/21-canonical-consistency.md`
 - 站点地图真实性：`docs/22-sitemap-canonical-lastmod.md`
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
+- 快速收录的真实顺序：`docs/31-fast-indexing-reality-check.md`
 - 禁止收录标记的生效条件与复查顺序：`docs/37-noindex-effectiveness-review.md`
 - 重定向状态码与跳转链对收录的影响：`docs/41-redirect-status-chains.md`
 - 页面删除与不存在页处置：`docs/48-page-deletion-404-soft404.md`
@@ -35,7 +37,7 @@
 - 访问拒绝与连接失败的收录处置：`docs/53-access-denied-connection-failure.md`
 - 加密连接证书错误对抓取的影响：`docs/54-https-certificate-crawl-errors.md`
 - 混合内容与不安全依赖对加密版本规范选择和页面承接的影响：`docs/55-mixed-content-insecure-dependencies.md`
-- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长、页面已删除却成软错误页或重要页被误判删除、服务器错误持续未修或临时不可用信号用错、访问被拒绝或连接失败导致页面进不了索引、证书无效导致加密页无法被抓取或被选为规范网址、加密页加载未加密资源导致代表网址被选成未加密版本或页面功能缺失。
+- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、快速收录误区、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长、页面已删除却成软错误页或重要页被误判删除、服务器错误持续未修或临时不可用信号用错、访问被拒绝或连接失败导致页面进不了索引、证书无效导致加密页无法被抓取或被选为规范网址、加密页加载未加密资源导致代表网址被选成未加密版本或页面功能缺失。
 
 ## 分支三：内容运营
 作用：用真实素材形成可信内容，不用批量空壳内容。
@@ -60,16 +62,22 @@
 - 持续研究地图：`docs/09-continuous-research-map.md`
 - 八个方面中的竞品、关键词与策略：`docs/14-eight-aspect-b2b-site-build-operations.md`
 - 关键词调研与页面规划：`docs/28-keyword-research-page-map.md`
+- 获客系统：素材库与标准流程：`docs/29-acquisition-system-assets-sop.md`
 - 外链策略与避坑：`docs/20-backlink-strategy-pitfalls.md`
 - 借力平台分发与原创归属：`docs/30-borrowed-authority-distribution.md`
-- 相关问题卡：社媒无线索、未准备好就投放、外链看起来很多但没有有效曝光、多账号批量复制获客、外部转载压过官网原文。
+- 用搜索足迹发现同行站点：`docs/43-competitor-footprint-discovery.md`
+- 贸易情报、联系人工具与官方海关站点用法：`docs/44-trade-intelligence-customs-sources.md`
+- 短视频询盘筛选系统：`docs/45-short-video-inquiry-system.md`
+- 竞品工具交叉验证：`docs/47-competitor-tool-triangulation.md`（分支六承接估算复核）
+- 相关问题卡：社媒无线索、未准备好就投放、外链看起来很多但没有有效曝光、多账号批量复制获客、外部转载压过官网原文、平台足迹样本偏差、海关数据被误当买家名单、短视频有播放无询盘、竞品工具估算被误当真实流量。
 
 ## 分支五：询盘成交
 作用：把点击变成可报价询盘，再推进到订单。
 - 询盘成交：`docs/12-inquiry-to-order-sop.md`
 - 没有询盘四维诊断中的页面设计：`docs/13-no-inquiry-four-dimension-diagnosis.md`
+- 真实采购客户筛选页：`docs/38-buyer-qualification-pages.md`
 - 测量可信度与关键事件：`docs/17-measurement-integrity-key-events.md`
-- 相关问题卡：有点击无询盘、询盘停滞、关键事件数据不可信、没有询盘四维诊断。
+- 相关问题卡：有点击无询盘、询盘停滞、关键事件数据不可信、没有询盘四维诊断、询盘不合格。
 
 ## 分支六：数据复盘
 作用：判断哪一层成立、哪一层未成立，并决定停掉什么、换成什么。
@@ -89,6 +97,7 @@
 - 加密连接证书错误复查：`docs/54-https-certificate-crawl-errors.md`（主枝在分支二，本枝只承接主机名实测、重新抓取与代表网址确认）
 - 混合内容与不安全依赖复查：`docs/55-mixed-content-insecure-dependencies.md`（主枝在分支二，本枝只承接控制台与渲染后请求复测、功能实测与代表网址确认）
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
+- 竞品工具估算复核：`docs/47-competitor-tool-triangulation.md`（主枝在分支四，本枝只承接估算交叉验证与停用判定）
 - 知识图谱：`graph/knowledge-graph.md`
 - 相关问题卡：数据不变、关键事件数据不可信、页面索引报告状态被误判为全是故障。
 
