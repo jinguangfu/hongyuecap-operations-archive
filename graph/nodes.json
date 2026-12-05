@@ -840,6 +840,20 @@
       "title": "站内搜索结果页与参数页被收录或治理误伤维护页",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "tag-archive-pages-indexing",
+      "type": "knowledge",
+      "title": "标签页与自动归档页的收录处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-tag-archive-pages-indexed",
+      "type": "problem",
+      "title": "标签页与自动归档页被收录或维护分类页被误关",
+      "status": "active",
+      "version": 1
     }
   ]
 }

@@ -1190,6 +1190,56 @@
       "from": "problem-internal-search-parameter-pages-indexed",
       "to": "problem-pagination-load-more-undiscovered",
       "relation": "causes"
+    },
+    {
+      "from": "tag-archive-pages-indexing",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "tag-archive-pages-indexing",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "tag-archive-pages-indexing",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "tag-archive-pages-indexing",
+      "to": "noindex-effectiveness",
+      "relation": "supports"
+    },
+    {
+      "from": "tag-archive-pages-indexing",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "tag-archive-pages-indexing",
+      "to": "pagination-incremental-loading-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-tag-archive-pages-indexed",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-tag-archive-pages-indexed",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-tag-archive-pages-indexed",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-tag-archive-pages-indexed",
+      "to": "problem-thin-duplicate-pages",
+      "relation": "causes"
     }
   ]
 }
