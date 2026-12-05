@@ -588,6 +588,62 @@
       "title": "人工智能照抄竞品或补造参数",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "redirect-status-chains",
+      "type": "knowledge",
+      "title": "重定向状态码与跳转链对收录的影响",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-redirect-chain-error",
+      "type": "problem",
+      "title": "重定向选错状态码或跳转链过长",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "trade-intelligence-customs-sources",
+      "type": "knowledge",
+      "title": "贸易情报与官方海关站点用法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ninety-day-launch-gates",
+      "type": "knowledge",
+      "title": "新站九十天运营门槛",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "competitor-footprint-discovery",
+      "type": "knowledge",
+      "title": "搜索足迹发现同行站点",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-customs-data-buyer-myth",
+      "type": "problem",
+      "title": "海关站点被当买家名单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-ninety-day-calendar-gate",
+      "type": "problem",
+      "title": "九十天日历门槛误用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-platform-footprint-sample-bias",
+      "type": "problem",
+      "title": "平台足迹样本偏差",
+      "status": "active",
+      "version": 1
     }
   ]
 }

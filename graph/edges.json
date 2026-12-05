@@ -710,6 +710,71 @@
       "from": "problem-ai-copy-competitor-content",
       "to": "layer-clicks",
       "relation": "blocks"
+    },
+    {
+      "from": "redirect-status-chains",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "redirect-status-chains",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "redirect-status-chains",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "redirect-status-chains",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-redirect-chain-error",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-redirect-chain-error",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-redirect-chain-error",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "trade-intelligence-customs-sources",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ninety-day-launch-gates",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "competitor-footprint-discovery",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-customs-data-buyer-myth",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-ninety-day-calendar-gate",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-platform-footprint-sample-bias",
+      "to": "layer-impressions",
+      "relation": "blocks"
     }
   ]
 }

@@ -13,6 +13,7 @@
 作用：让页面能被找到、能被看懂、能承接询盘。
 - 建站基础、安全与速度：`docs/10-site-foundation-security-speed.md`
 - 平台与模板选择：`docs/26-platform-template-selection.md`
+- 新站九十天运营门槛：`docs/42-ninety-day-launch-gates.md`
 - 装修实操：`docs/06-b2b-site-renovation-playbook.md`
 - 八个方面中的架构与产品内容：`docs/14-eight-aspect-b2b-site-build-operations.md`
 - 图片被发现与落地承接：`docs/16-image-discovery-landing.md`
@@ -28,7 +29,8 @@
 - 站点地图真实性：`docs/22-sitemap-canonical-lastmod.md`
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
 - 禁止收录标记的生效条件与复查顺序：`docs/37-noindex-effectiveness-review.md`
-- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、禁止收录标记未生效或误伤重要页。
+- 重定向状态码与跳转链对收录的影响：`docs/41-redirect-status-chains.md`
+- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长。
 
 ## 分支三：内容运营
 作用：用真实素材形成可信内容，不用批量空壳内容。
@@ -72,6 +74,7 @@
 - 渲染与资源加载失败：`docs/32-rendering-resource-load-failure.md`
 - 抓取规则文件写作与资源放行：`docs/36-robots-txt-writing-resource-allow.md`
 - 禁止收录标记复查：`docs/37-noindex-effectiveness-review.md`（主枝在分支二，本枝只承接复查与分组判定）
+- 重定向与跳转链复查：`docs/41-redirect-status-chains.md`（主枝在分支二，本枝只承接逐跳复查与分组判定）
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 相关问题卡：数据不变、关键事件数据不可信、页面索引报告状态被误判为全是故障。
