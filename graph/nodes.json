@@ -686,6 +686,20 @@
       "title": "竞品工具估算误用",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "thin-content-demand-coverage",
+      "type": "knowledge",
+      "title": "薄内容需求覆盖检查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-thin-content-demand-gap",
+      "type": "problem",
+      "title": "页面很长但仍是薄内容",
+      "status": "active",
+      "version": 1
     }
   ]
 }

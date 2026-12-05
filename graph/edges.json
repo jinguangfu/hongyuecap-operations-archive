@@ -810,6 +810,16 @@
       "from": "problem-competitor-tool-estimates",
       "to": "layer-impressions",
       "relation": "blocks"
+    },
+    {
+      "from": "thin-content-demand-coverage",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-thin-content-demand-gap",
+      "to": "layer-clicks",
+      "relation": "blocks"
     }
   ]
 }

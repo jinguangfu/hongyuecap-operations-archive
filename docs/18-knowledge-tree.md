@@ -30,7 +30,8 @@
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
 - 禁止收录标记的生效条件与复查顺序：`docs/37-noindex-effectiveness-review.md`
 - 重定向状态码与跳转链对收录的影响：`docs/41-redirect-status-chains.md`
-- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长。
+- 页面删除与不存在页处置：`docs/48-page-deletion-404-soft404.md`
+- 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长、页面已删除却成软错误页或重要页被误判删除。
 
 ## 分支三：内容运营
 作用：用真实素材形成可信内容，不用批量空壳内容。
@@ -42,10 +43,11 @@
 - 排名因素清单与专注原则：`docs/39-ranking-factors-focus.md`
 - 人工智能辅助搜索优化三步流程：`docs/40-ai-assisted-seo-workflow.md`
 - 自然流量获客的执行顺序：`docs/46-organic-traffic-execution-order.md`
+- 薄内容的需求覆盖检查：`docs/49-thin-content-demand-coverage.md`
 - 一键翻译插件风险：`docs/34-translation-plugin-risk.md`
 - 多语种安全运营：`docs/25-multilingual-safe-operations.md`
 - 八个方面中的产品内容与本地化：`docs/14-eight-aspect-b2b-site-build-operations.md`
-- 相关问题卡：批量内容低信任、语言版本错误、多语种批量上线风险、地域定位与人工智能搜索混淆、一键翻译被当成多语种搜索方案、排名因素清单误用、人工智能照抄竞品、有自然流量但没有合格询盘。
+- 相关问题卡：批量内容低信任、语言版本错误、多语种批量上线风险、地域定位与人工智能搜索混淆、一键翻译被当成多语种搜索方案、排名因素清单误用、人工智能照抄竞品、有自然流量但没有合格询盘、页面很长但仍是薄内容。
 
 ## 分支四：获客渠道
 作用：把买家需求带到对应页面，不用无承接的流量。
@@ -76,6 +78,7 @@
 - 抓取规则文件写作与资源放行：`docs/36-robots-txt-writing-resource-allow.md`
 - 禁止收录标记复查：`docs/37-noindex-effectiveness-review.md`（主枝在分支二，本枝只承接复查与分组判定）
 - 重定向与跳转链复查：`docs/41-redirect-status-chains.md`（主枝在分支二，本枝只承接逐跳复查与分组判定）
+- 页面删除与不存在页复查：`docs/48-page-deletion-404-soft404.md`（主枝在分支二，本枝只承接状态码复测与分组判定）
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 相关问题卡：数据不变、关键事件数据不可信、页面索引报告状态被误判为全是故障。
