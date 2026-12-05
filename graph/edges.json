@@ -2165,6 +2165,46 @@
       "from": "problem-multiple-signal-elements-conflict",
       "to": "problem-wrong-language-version",
       "relation": "causes"
+    },
+    {
+      "from": "title-element-duplicate-missing",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "title-element-duplicate-missing",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "title-element-duplicate-missing",
+      "to": "title-description-ctr",
+      "relation": "supports"
+    },
+    {
+      "from": "title-element-duplicate-missing",
+      "to": "rendering-resource-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "title-element-duplicate-missing",
+      "to": "multiple-signal-elements",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-title-element-duplicate-missing",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-title-element-duplicate-missing",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-title-element-duplicate-missing",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
     }
   ]
 }

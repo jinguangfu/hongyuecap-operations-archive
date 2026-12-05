@@ -1246,6 +1246,20 @@
       "title": "多条规范标记、多条禁止收录标记或多条多语言互指并存导致信号被忽略或取更限制者",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "title-element-duplicate-missing",
+      "type": "knowledge",
+      "title": "标题元素重复与缺失的处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-title-element-duplicate-missing",
+      "type": "problem",
+      "title": "同一页标题元素重复、缺失或为空导致搜索标题失控",
+      "status": "active",
+      "version": 1
     }
   ]
 }

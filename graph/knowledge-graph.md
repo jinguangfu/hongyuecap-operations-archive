@@ -261,6 +261,14 @@ graph TD
   MSIG --> UDUP
   PMSIG[多条规范标记、多条禁止收录标记或多条多语言互指并存导致信号被忽略或取更限制者] -.阻断.-> I
   PMSIG -.造成.-> P9
+  TITLEEL[标题元素重复与缺失的处置] --> S
+  TITLEEL --> C
+  TITLEEL --> TITLE
+  TITLEEL --> REN
+  TITLEEL --> MSIG
+  PTITLEEL[同一页标题元素重复、缺失或为空导致搜索标题失控] -.阻断.-> S
+  PTITLEEL -.阻断.-> C
+  PTITLEEL -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
