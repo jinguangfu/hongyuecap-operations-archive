@@ -700,6 +700,34 @@
       "title": "页面很长但仍是薄内容",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "page-deletion-404-soft404",
+      "type": "knowledge",
+      "title": "页面删除与不存在页处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-deleted-page-soft404",
+      "type": "problem",
+      "title": "页面已删除却成软错误页或重要页被误判删除",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "page-readability-usability-integrity",
+      "type": "knowledge",
+      "title": "页面可读可用与真实性检查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-page-unreadable-unusable-deceptive",
+      "type": "problem",
+      "title": "页面读不到看不成或不真实",
+      "status": "active",
+      "version": 1
     }
   ]
 }

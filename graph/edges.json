@@ -820,6 +820,56 @@
       "from": "problem-thin-content-demand-gap",
       "to": "layer-clicks",
       "relation": "blocks"
+    },
+    {
+      "from": "page-deletion-404-soft404",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "page-deletion-404-soft404",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "page-deletion-404-soft404",
+      "to": "redirect-status-chains",
+      "relation": "supports"
+    },
+    {
+      "from": "page-deletion-404-soft404",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-deleted-page-soft404",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-deleted-page-soft404",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-redirect-chain-error",
+      "to": "problem-deleted-page-soft404",
+      "relation": "causes"
+    },
+    {
+      "from": "page-readability-usability-integrity",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "page-readability-usability-integrity",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-page-unreadable-unusable-deceptive",
+      "to": "layer-indexed",
+      "relation": "blocks"
     }
   ]
 }

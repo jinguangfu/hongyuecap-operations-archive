@@ -44,10 +44,11 @@
 - 人工智能辅助搜索优化三步流程：`docs/40-ai-assisted-seo-workflow.md`
 - 自然流量获客的执行顺序：`docs/46-organic-traffic-execution-order.md`
 - 薄内容的需求覆盖检查：`docs/49-thin-content-demand-coverage.md`
+- 页面可读、可用与真实性检查：`docs/50-page-readability-usability-integrity.md`
 - 一键翻译插件风险：`docs/34-translation-plugin-risk.md`
 - 多语种安全运营：`docs/25-multilingual-safe-operations.md`
 - 八个方面中的产品内容与本地化：`docs/14-eight-aspect-b2b-site-build-operations.md`
-- 相关问题卡：批量内容低信任、语言版本错误、多语种批量上线风险、地域定位与人工智能搜索混淆、一键翻译被当成多语种搜索方案、排名因素清单误用、人工智能照抄竞品、有自然流量但没有合格询盘、页面很长但仍是薄内容。
+- 相关问题卡：批量内容低信任、语言版本错误、多语种批量上线风险、地域定位与人工智能搜索混淆、一键翻译被当成多语种搜索方案、排名因素清单误用、人工智能照抄竞品、有自然流量但没有合格询盘、页面很长但仍是薄内容、页面读不到看不成或不真实。
 
 ## 分支四：获客渠道
 作用：把买家需求带到对应页面，不用无承接的流量。
