@@ -32,7 +32,7 @@
 - 重定向状态码与跳转链对收录的影响：`docs/41-redirect-status-chains.md`
 - 页面删除与不存在页处置：`docs/48-page-deletion-404-soft404.md`
 - 服务器错误与限流状态码对收录的影响：`docs/51-server-error-rate-limit-indexing.md`
-- 访问拒绝与连接失败的收录处置：`docs/52-access-denied-connection-failure.md`
+- 访问拒绝与连接失败的收录处置：`docs/53-access-denied-connection-failure.md`
 - 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格、规范网址被选成别的页面、站点地图不可信、页面索引报告状态被误判为全是故障、禁止收录标记未生效或误伤重要页、重定向选错状态码或跳转链过长、页面已删除却成软错误页或重要页被误判删除、服务器错误持续未修或临时不可用信号用错、访问被拒绝或连接失败导致页面进不了索引。
 
 ## 分支三：内容运营
@@ -83,7 +83,7 @@
 - 重定向与跳转链复查：`docs/41-redirect-status-chains.md`（主枝在分支二，本枝只承接逐跳复查与分组判定）
 - 页面删除与不存在页复查：`docs/48-page-deletion-404-soft404.md`（主枝在分支二，本枝只承接状态码复测与分组判定）
 - 服务器错误与限流复查：`docs/51-server-error-rate-limit-indexing.md`（主枝在分支二，本枝只承接恢复判定与索引状态确认）
-- 访问拒绝与连接失败复查：`docs/52-access-denied-connection-failure.md`（主枝在分支二，本枝只承接失败类型判定与索引状态确认）
+- 访问拒绝与连接失败复查：`docs/53-access-denied-connection-failure.md`（主枝在分支二，本枝只承接失败类型判定与索引状态确认）
 - 页面索引报告状态分流：`docs/23-page-indexing-report-triage.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 相关问题卡：数据不变、关键事件数据不可信、页面索引报告状态被误判为全是故障。

@@ -18,7 +18,7 @@
 ## 验收证据
 受影响清单逐个网址标注失败类型与当前实测结果，私密页未被误开；重要页与样本返回正常、实时测试能取到页面、抓取规则文件正常应答；同成因全部实例修复后完成后台验证；放行规则基于已验证的爬虫身份；重要页重新抓取时间晚于修复时间，受影响网址索引状态逐个确认。
 
-详细流程见 `docs/52-access-denied-connection-failure.md`，服务器错误与限流见 `docs/51-server-error-rate-limit-indexing.md`，页面索引报告分流见 `docs/23-page-indexing-report-triage.md`，抓取统计与主机状态见 `docs/35-crawl-stats-host-status.md`，日志对账与爬虫身份验证见 `docs/27-log-crawl-reconciliation.md`。
+详细流程见 `docs/53-access-denied-connection-failure.md`，服务器错误与限流见 `docs/51-server-error-rate-limit-indexing.md`，页面索引报告分流见 `docs/23-page-indexing-report-triage.md`，抓取统计与主机状态见 `docs/35-crawl-stats-host-status.md`，日志对账与爬虫身份验证见 `docs/27-log-crawl-reconciliation.md`。
 
 ## 升级记录
 2026-12-05：新增本卡。旧口径只在服务器错误处置中提醒不用 403、404 关闭站点、在抓取统计判读中把主机状态作为可用性信号，没有把“答了拒绝”与“没接通”两类失败的收录后果和排查路径拆开；新口径先分失败类型，拒绝类按删除信号处理、没接通类按服务器错误处理，再分别查放行链与连通链。替换原因：把 403 当临时故障等恢复、用 403 给爬虫限速、连接失败去改页面内容是最常见的误伤，只在主机状态层处理会漏掉状态码语义这一机制。
