@@ -140,6 +140,20 @@
       "title": "升级复盘与停用旧法",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "b2b-page-architecture",
+      "type": "knowledge",
+      "title": "B2B 页面承接结构",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "conversion-checks",
+      "type": "knowledge",
+      "title": "转化检查分类",
+      "status": "active",
+      "version": 1
     }
   ]
 }

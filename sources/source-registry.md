@@ -13,6 +13,13 @@
 - 站长后台诊断：https://www.tianwenseo.com/en/google-search-console-seo-diagnosis-guide-en/
 - GitHub 知识库结构参考：https://github.com/savechm/civados-knowledge
 - GitHub 数字营销资源结构参考：http://github.com:443/paulbradish/awesome-digital-marketing
+- GitHub B2B 建站流程参考：https://github.com/javen-wangjunren/elementor-website-skill
+- GitHub 搜索优化资源参考：https://github.com/i365dev/awesome-seo
+- GitHub 搜索优化清单参考：https://github.com/marcobiedermann/search-engine-optimization
+- GitHub 获客资源组织参考：https://github.com/EdoStra/Marketing-for-Founders
+- GitHub 跨境运营流程参考：https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit
+- GitHub 跨境技能结构参考：https://github.com/noique/cross-border-ecommerce-skills
+- GitHub 转化检查分类参考：https://github.com/EcomswiftLLC/shopify-cro-playbook
 - YouTube 站长后台实操：https://www.youtube.com/watch?v=9xAv7gV-mVA
 - YouTube 未收录诊断：https://www.youtube.com/watch?v=kyM0XaLnRd4
 - 哔哩哔哩品牌阶段参考：https://www.bilibili.com/video/BV1pWn66rEBq/?spm_id_from=333.788.recommend_more_video.12&trackid=web_related_0.router-related-2479604-pxdwc.1793943434537.698
