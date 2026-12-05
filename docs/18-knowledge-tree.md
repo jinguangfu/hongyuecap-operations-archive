@@ -2,6 +2,21 @@
 
 本库不是散文件集合。所有内容挂在同一棵树上：树根是目标，四层结果是主干，业务分支是枝干，文档和问题卡是叶子。新内容入库时必须先挂到分支，再补问题点、解决方法、证据和验收；没有挂到树上的文档不算完成入库。
 
+## 全树复核清单（2026-12-05）
+本次把全部知识点重新过了一遍：文档 88 篇，问题卡 85 张，图谱节点 178 个（目标 1、层级 4、知识 92、问题 81），关系 433 条。图谱校验通过；节点编号和标题无重复；从树根出发可达全部 178 个节点，无孤立节点；除本入口外，全部文档都在本树中被点名。
+主枝归属按一条规则判定：每篇文档只算一个主枝；其他分支再次出现时，只算复查或承接引用，不算重复归属。分支六多次引用分支二文档，是因为它承接复测、分组判定和停用决定，不表示那些文档改归分支六。
+主枝分布：树根与主干 1 篇；分支一：建站装修承接 6 篇；分支二：收录展示 40 篇；分支三：内容运营 14 篇；分支四：获客渠道 14 篇；分支五：询盘成交 6 篇；分支六：数据复盘 3 篇；分支七：入库升级 4 篇。
+- 树根与主干：00 总览：四层结果。
+- 分支一：建站装修承接：06 B2B 独立站装修实操手册；10 建站基础、安全与速度；14 高效搭建和运营 B2B 外贸独立站的八个方面；16 图片被发现与图片落地页承接；26 建站平台与模板选择；42 新站九十天运营门槛。
+- 分支二：收录展示：07 搜索运营实操流程；13 外贸独立站没有询盘的四维诊断；15 标题、描述与排名高但点击低；19 结构化数据资格与可见内容一致性；21 重复页与规范网址选择的一致性；22 站点地图只放规范网址与更新时间真实性；23 站长后台页面索引报告状态分流与处理顺序；31 快速收录的真实顺序；32 渲染与资源加载失败对收录判断的影响；36 抓取规则文件写作与资源放行边界；37 禁止收录标记的生效条件与复查顺序；41 重定向状态码与跳转链对收录的影响；48 页面删除与不存在页处置；51 服务器错误与限流状态码对收录的影响；53 访问拒绝与连接失败的收录处置；54 加密连接证书错误对抓取的影响；55 混合内容与不安全依赖对加密版本规范选择和页面承接的影响；56 站内链接指向代表网址与孤立重要页发现；57 分页与增量加载的链接发现；58 站内搜索结果页与参数页的收录处置；59 标签页与自动归档页的收录处置；60 新站卡顿的四步诊断与九十天复盘校准；61 附件页与功能页的收录处置；65 工厂独立站内链的分类、锚文字与维护校准；68 新站收录三步的校准：页脚信息、站点地图与请求收录；71 独立站整改五点：顶部、死链、内容、移动端与导航校准；74 非网页文件的收录处置；75 视频文件与视频落地页的收录处置；76 多域名与子域名的收录处置；77 网址形态变体的重复处置；78 百分号编码、点段与重复斜杠的归一边界；79 默认端口、末尾问号与片段的等价边界；80 主机名尾点、国际化域名编码与地址字面量写法的等价边界；81 主机名标签合法性边界（下划线、空标签与长度超限）；82 网址凭据部分与主机分隔符变体的收录处置；83 相对网址与基址解析的收录处置；84 链接地址中的空格、控制字符与非网址字符处置；85 链接地址中的引号与实体转义处置；86 重复属性与缺失属性值的处置；87 多个同名信号元素的处置。
+- 分支三：内容运营：01 知识点清单；04 GitHub B2B 独立站资料分析；05 拆分后如何实现；11 多语言与人工智能搜索资格；25 多语种网站安全运营；33 搜索优化、人工智能搜索与地域定位；34 一键翻译插件的风险与验收；39 排名因素清单的正确用法与专注原则；40 人工智能辅助搜索优化三步流程；46 自然流量获客的执行顺序；49 薄内容的需求覆盖检查；50 页面可读、可用与真实性检查；62 人工智能曝光的企业画像、解决能力与问答证据；72 人工智能自动追问的内容选题校准。
+- 分支四：获客渠道：08 获客与转化实操流程；09 持续研究地图；20 外链策略与避坑；28 关键词调研与页面规划；29 获客系统：素材库与标准流程；30 借力平台分发与原创归属；43 用搜索足迹发现同行站点；44 贸易情报、联系人工具与官方海关站点用法；45 短视频询盘筛选系统；47 竞品工具交叉验证；64 获取大客户五步法的校准：选词、原创、外链与持续运营；66 同行差距复盘：品牌一致、问答、产品展示与案例证据；67 外链资源筛选、锚文字分配与月度计划校准；73 关键词调研的详细拆解：挖词、检测、分组与落页面。
+- 分支五：询盘成交：12 询盘到成交推进流程；17 询盘测量可信度与关键事件验收；38 真实采购客户筛选页；63 有流量没询盘的七点承接排查；69 外贸工厂精准询盘系统：实力、目录、曝光、内容与转化校准；70 独立站信任证据四点：资质、实拍、口碑与沟通细节校准。
+- 分支六：数据复盘：24 站长后台运营 routine；27 服务器日志与抓取统计对账和爬虫识别；35 抓取统计与主机状态判读。
+- 分支七：入库升级：02 怎么使用这个知识库；03 归类地图；18 知识树总入口；52 知识库应用闭环。
+复核结论：分支二最厚，网址、主机名、信号元素等细处置已经成串；分支一、分支五、分支七主枝文档偏少，分支六主枝文档少但复查引用多。后续补强先补询盘成交、建站承接、入库应用记录和数据复盘判定，不再优先新增同类网址细枝，除非出现新的证据缺口。
+问题卡复核：问题卡是问题叶子，分支正文已按相关问题列出；为便于逐张找回，本页末尾补齐问题卡索引，逐张写明文件名。
+
 ## 树根与主干
 客户主动发现网站
 - 四层结果总览：`docs/00-overview.md`
@@ -173,3 +188,91 @@
 
 ## 入库规则
 每条新知识必须写清：挂在哪条分支、影响哪一层、对应哪个问题点、解决方法是什么、证据在哪里、验收怎么看、什么情况下停用。只新增一个孤立文档，不更新本树和图谱，不算完成。运营任务应用知识后，还要把成立、未成立或数据未更新的判定回写本树；证据推翻旧方法时停用旧方法。
+
+## 问题卡索引（复核补齐）
+以下逐张列出问题卡文件名，便于从总入口找回每一张叶子；分支归属仍以各分支的“相关问题卡”和图谱问题节点为准。
+- 访问被拒绝或连接失败导致页面进不了索引：`cards/problem-solution/access-denied-connection-failure.md`
+- 站点未达标先投广告：`cards/problem-solution/ads-before-ready.md`
+- 批量内容低信任：`cards/problem-solution/ai-content-low-trust.md`
+- 人工智能照抄竞品或补造参数：`cards/problem-solution/ai-copy-competitor-content.md`
+- 人工智能曝光只堆问答和企业介绍没有证据：`cards/problem-solution/ai-exposure-no-evidence.md`
+- 人工智能追问被当成真实需求：`cards/problem-solution/ai-followup-questions-overtrusted.md`
+- 附件页与功能页被收录或治理误伤图片与询价页：`cards/problem-solution/attachment-functional-pages-indexed.md`
+- 外链只看指标和锚文字比例：`cards/problem-solution/backlink-metric-anchor-myth.md`
+- 获取大客户靠复制竞品和爆款：`cards/problem-solution/big-client-copycat-acquisition.md`
+- 多账号批量复制获客：`cards/problem-solution/bulk-account-acquisition.md`
+- 系统选了另一个规范网址：`cards/problem-solution/canonical-chosen-different.md`
+- 有点击无询盘：`cards/problem-solution/clicks-no-inquiries.md`
+- 把竞品工具估算当真实实力：`cards/problem-solution/competitor-tool-estimates.md`
+- 抓取下降被误判为页面内容问题：`cards/problem-solution/crawl-drop-host-availability.md`
+- 把海关站点当买家名单：`cards/problem-solution/customs-data-buyer-myth.md`
+- 运营数据不变：`cards/problem-solution/data-unchanged.md`
+- 显式默认端口、末尾问号或片段写法导致信号不一致或误治理：`cards/problem-solution/default-port-empty-query-fragment-variants.md`
+- 页面已删除却成软错误页或重要页被误判删除：`cards/problem-solution/deleted-page-soft404.md`
+- 已发现未收录：`cards/problem-solution/discovered-not-indexed.md`
+- 重复属性后写的值被丢弃或空地址被当占位导致链接与信号落点错误：`cards/problem-solution/duplicate-attributes-missing-values.md`
+- 多个域名或子域名都能打开同一套页面导致收录分散：`cards/problem-solution/duplicate-hostnames-index-split.md`
+- 外链看起来很多但没有有效曝光：`cards/problem-solution/external-links-false-prosperity.md`
+- 工厂询盘多但不精准：`cards/problem-solution/factory-inquiries-unqualified.md`
+- 快速收录误区：`cards/problem-solution/fast-indexing-myths.md`
+- 把地域定位和人工智能搜索混为一谈：`cards/problem-solution/geo-term-confusion.md`
+- 主机名标签不合法导致解析、证书或收录处置误判：`cards/problem-solution/hostname-label-invalid.md`
+- 主机名尾点、编码域名或数字地址写法导致信号分散或误判等价：`cards/problem-solution/hostname-trailing-dot-idn-ip-literal-variants.md`
+- 证书无效导致加密页无法被抓取或被选为规范网址：`cards/problem-solution/https-certificate-crawl-failure.md`
+- 产品图片未被发现或图片点击进不来：`cards/problem-solution/images-not-discovered.md`
+- 有展示无点击：`cards/problem-solution/impressions-no-clicks.md`
+- 页面索引报告状态被误判为全是故障：`cards/problem-solution/index-report-misjudged.md`
+- 已收录无展示：`cards/problem-solution/indexed-no-impressions.md`
+- 询盘停在第一封邮件：`cards/problem-solution/inquiry-stalled.md`
+- 内链过多但重点和指向不清楚：`cards/problem-solution/internal-links-noise.md`
+- 站内搜索结果页与参数页被收录或治理误伤维护页：`cards/problem-solution/internal-search-parameter-pages-indexed.md`
+- 关键词规划导致页面互相抢位：`cards/problem-solution/keyword-map-cannibalization.md`
+- 关键词调研只剩工具四列：`cards/problem-solution/keyword-research-shallow.md`
+- 知识库只存不用：`cards/problem-solution/knowledge-not-applied.md`
+- 日志与抓取统计对不上被误判为数据损坏：`cards/problem-solution/log-stats-mismatch.md`
+- 关键事件看似已设置但数据不可信：`cards/problem-solution/measurement-not-trustworthy.md`
+- 加密页加载未加密资源导致代表网址被选成未加密版本或页面功能缺失：`cards/problem-solution/mixed-content-insecure-dependencies.md`
+- 多语种批量上线风险：`cards/problem-solution/multilingual-batch-risk.md`
+- 多条规范标记、多条禁止收录标记或多条多语言互指并存导致信号被忽略或取更限制者：`cards/problem-solution/multiple-signal-elements-conflict.md`
+- 新站卡顿只补内容不查发现与选词：`cards/problem-solution/new-site-stall-misdiagnosed.md`
+- 按九十天日历推进但结果未成立：`cards/problem-solution/ninety-day-calendar-gate.md`
+- 外贸独立站没有询盘：`cards/problem-solution/no-inquiries-four-dimensions.md`
+- 禁止收录标记未生效或误伤重要页：`cards/problem-solution/noindex-not-effective.md`
+- 非网页文件被收录或治理误伤落地页与图片：`cards/problem-solution/non-html-files-indexed.md`
+- 一键翻译被当成多语种搜索方案：`cards/problem-solution/one-click-translation-seo.md`
+- 有自然流量但没有合格询盘：`cards/problem-solution/organic-traffic-no-inquiries.md`
+- 重要页没有站内链接或链接指向非代表网址导致走不到：`cards/problem-solution/orphan-important-page-undiscovered.md`
+- 页面读不到、看不成或不真实：`cards/problem-solution/page-unreadable-unusable-deceptive.md`
+- 分页链断裂或加载更多按钮导致深层条目走不到：`cards/problem-solution/pagination-load-more-undiscovered.md`
+- 同行差距被误判为投入和工具问题：`cards/problem-solution/peer-gap-misjudged.md`
+- 编码、点段或重复斜杠写法导致重复、误合并或处理层不一致：`cards/problem-solution/percent-encoding-dot-slash-variants.md`
+- 平台足迹样本被当市场全貌：`cards/problem-solution/platform-footprint-sample-bias.md`
+- 平台或模板与业务模型不匹配：`cards/problem-solution/platform-template-mismatch.md`
+- 新站三步收录被当成保证：`cards/problem-solution/quick-indexing-guarantee-myth.md`
+- 把排名因素清单当加分公式：`cards/problem-solution/ranking-factor-checklist-misuse.md`
+- 重定向选错状态码或跳转链过长：`cards/problem-solution/redirect-chain-error.md`
+- 相对网址解析到错误地址或基址标记让整页链接漂移：`cards/problem-solution/relative-url-base-resolution.md`
+- 浏览器正常但渲染后内容缺失：`cards/problem-solution/rendered-content-missing.md`
+- 询价流程不可用：`cards/problem-solution/rfq-flow-broken.md`
+- 抓取规则误屏蔽重要页或渲染资源：`cards/problem-solution/robots-txt-misblock.md`
+- 站长后台数据被误读：`cards/problem-solution/search-console-misread.md`
+- 服务器错误持续未修或临时不可用信号用错：`cards/problem-solution/server-error-temporary-unavailable.md`
+- 独立站整改只按口号打勾：`cards/problem-solution/site-rectification-slogan.md`
+- 站点地图条目与页面状态对不上：`cards/problem-solution/sitemap-untrusted.md`
+- 移动端慢或版面跳动：`cards/problem-solution/slow-mobile-pages.md`
+- 社媒只有动作没有线索：`cards/problem-solution/social-no-leads.md`
+- 结构化数据已加但没有展示资格：`cards/problem-solution/structured-data-ineligible.md`
+- 外部转载压过官网原文：`cards/problem-solution/syndication-outranks-original.md`
+- 标签页与自动归档页被收录或维护分类页被误关：`cards/problem-solution/tag-archive-pages-indexed.md`
+- 页面很长但仍是薄内容：`cards/problem-solution/thin-content-demand-gap.md`
+- 薄页和重复页：`cards/problem-solution/thin-duplicate-pages.md`
+- 有流量没询盘但承接链路未验通：`cards/problem-solution/traffic-no-inquiries.md`
+- 信任证据被过度宣称：`cards/problem-solution/trust-evidence-overclaimed.md`
+- 询盘很多但不能报价：`cards/problem-solution/unqualified-inquiries.md`
+- 同一页面有大小写、尾斜杠或默认首页写法导致收录分散：`cards/problem-solution/url-form-variants-duplicates.md`
+- 链接地址引号定界或实体转义错误导致地址被截断或参数被改写：`cards/problem-solution/url-quotes-entity-escaping.md`
+- 链接地址带空格、控制字符或非网址字符导致解析不一致或失败：`cards/problem-solution/url-space-control-invalid-characters.md`
+- 网址带凭据或分隔符写法混淆导致主机误判与信号污染：`cards/problem-solution/url-userinfo-authority-delimiter-confusion.md`
+- 视频在页面上能播但没有视频收录资格：`cards/problem-solution/video-not-indexed-watch-page.md`
+- 短视频播放高但没有询盘：`cards/problem-solution/video-views-no-inquiries.md`
+- 买家看到错误语言版本：`cards/problem-solution/wrong-language-version.md`
