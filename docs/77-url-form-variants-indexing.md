@@ -4,7 +4,7 @@
 
 ## 目标层与归类
 - 知识树位置：分支二“收录展示”为主枝，分支六“数据复盘”承接复查，分支一“建站装修承接”承接网址生成规则；主干位置为被收录 → 被展示。对应问题卡：`cards/problem-solution/url-form-variants-duplicates.md`。
-- 目标层：被收录 → 被展示。代表网址信号总则见 `docs/21-canonical-consistency.md`，重定向状态码见 `docs/41-redirect-status-chains.md`，站点地图见 `docs/22-sitemap-canonical-lastmod.md`，站内链接见 `docs/56-internal-links-canonical-orphan-discovery.md`，参数页见 `docs/58-internal-search-parameter-pages.md`，多个主机名见 `docs/76-multi-domain-subdomain-indexing.md`；本篇只处理同一主机名内大小写、尾斜杠与默认首页文件三类形态变体。
+- 目标层：被收录 → 被展示。代表网址信号总则见 `docs/21-canonical-consistency.md`，重定向状态码见 `docs/41-redirect-status-chains.md`，站点地图见 `docs/22-sitemap-canonical-lastmod.md`，站内链接见 `docs/56-internal-links-canonical-orphan-discovery.md`，参数页见 `docs/58-internal-search-parameter-pages.md`，多个主机名见 `docs/76-multi-domain-subdomain-indexing.md`，百分号编码、点段与重复斜杠见 `docs/78-percent-encoding-dot-segment-slash-normalization.md`；本篇只处理同一主机名内大小写、尾斜杠与默认首页文件三类形态变体。
 - 归类：建站装修、收录展示、数据复盘。
 - 采用等级：网址区分大小写、尾斜杠两种写法被分开看待、根网址空路径与斜杠等价、重定向与规范标记的信号强度等官方规则已采用。带斜杠排名更好、全站一律小写必涨、变体必然分走多少权重等经验说法不采用，只登记为未证实说法。
 
