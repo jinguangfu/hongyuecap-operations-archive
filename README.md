@@ -9,6 +9,7 @@
 - 总览：`docs/00-overview.md`
 - 知识点清单：`docs/01-knowledge-points.md`
 - 怎么使用：`docs/02-how-to-use.md`
+- 归类地图：`docs/03-classification-map.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 问题解决卡：`cards/problem-solution/`
 - 来源登记：`sources/source-registry.md`
