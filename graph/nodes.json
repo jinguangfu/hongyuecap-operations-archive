@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:30:00+00:00",
+  "generated_at": "2026-12-05T04:34:10.859495+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -352,6 +352,20 @@
       "version": 1
     },
     {
+      "id": "crawl-stats-host-status",
+      "type": "knowledge",
+      "title": "抓取统计与主机状态判读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-crawl-drop-host-availability",
+      "type": "problem",
+      "title": "抓取下降被误判为页面内容问题",
+      "status": "active",
+      "version": 1
+    },
+    {
       "id": "search-console-routine",
       "type": "knowledge",
       "title": "站长后台运营",
@@ -390,6 +404,20 @@
       "id": "problem-platform-template-mismatch",
       "type": "problem",
       "title": "平台或模板与业务模型不匹配",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "log-crawl-reconciliation",
+      "type": "knowledge",
+      "title": "服务器日志与抓取统计对账和爬虫识别",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-log-stats-mismatch",
+      "type": "problem",
+      "title": "日志与抓取统计对不上被误判为数据损坏",
       "status": "active",
       "version": 1
     }

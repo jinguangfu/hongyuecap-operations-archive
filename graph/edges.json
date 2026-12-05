@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:30:00+00:00",
+  "generated_at": "2026-12-05T04:34:10.859495+00:00",
   "edges": [
     {
       "from": "goal-discovery",
@@ -412,6 +412,36 @@
       "relation": "causes"
     },
     {
+      "from": "crawl-stats-host-status",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "crawl-stats-host-status",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "crawl-stats-host-status",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "crawl-stats-host-status",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-crawl-drop-host-availability",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-crawl-drop-host-availability",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
       "from": "search-console-routine",
       "to": "analytics-review",
       "relation": "supports"
@@ -455,6 +485,26 @@
       "from": "problem-platform-template-mismatch",
       "to": "layer-inquiries",
       "relation": "blocks"
+    },
+    {
+      "from": "log-crawl-reconciliation",
+      "to": "crawl-stats-host-status",
+      "relation": "supports"
+    },
+    {
+      "from": "log-crawl-reconciliation",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-log-stats-mismatch",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-log-stats-mismatch",
+      "to": "problem-crawl-drop-host-availability",
+      "relation": "causes"
     }
   ]
 }
