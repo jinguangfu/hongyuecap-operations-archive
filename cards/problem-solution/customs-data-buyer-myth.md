@@ -10,4 +10,4 @@
 线索有公司、产品相关性、公开渠道和验证日期；贸易记录注明覆盖期和截止日。
 
 ## 更新规则
-详细流程见 `docs/41-trade-intelligence-customs-sources.md`。
+详细流程见 `docs/44-trade-intelligence-customs-sources.md`。

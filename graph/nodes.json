@@ -644,6 +644,20 @@
       "title": "平台足迹样本偏差",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "short-video-inquiry-system",
+      "type": "knowledge",
+      "title": "短视频询盘筛选系统",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-video-views-no-inquiries",
+      "type": "problem",
+      "title": "短视频播放高但没有询盘",
+      "status": "active",
+      "version": 1
     }
   ]
 }

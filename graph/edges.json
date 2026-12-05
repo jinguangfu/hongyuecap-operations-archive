@@ -775,6 +775,16 @@
       "from": "problem-platform-footprint-sample-bias",
       "to": "layer-impressions",
       "relation": "blocks"
+    },
+    {
+      "from": "short-video-inquiry-system",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-video-views-no-inquiries",
+      "to": "layer-inquiries",
+      "relation": "blocks"
     }
   ]
 }
