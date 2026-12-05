@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-05T00:27:07.995088+00:00",
+  "nodes": [
+    {
+      "id": "goal-discovery",
+      "type": "goal",
+      "title": "客户主动发现网站",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "layer-indexed",
+      "type": "layer",
+      "title": "被收录",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "layer-impressions",
+      "type": "layer",
+      "title": "被展示",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "layer-clicks",
+      "type": "layer",
+      "title": "被点击",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "layer-inquiries",
+      "type": "layer",
+      "title": "被询盘进入报价",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "tech-health",
+      "type": "knowledge",
+      "title": "技术健康与索引资格",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "content-clusters",
+      "type": "knowledge",
+      "title": "需求集群与页面意图",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "standalone-sections",
+      "type": "knowledge",
+      "title": "独立板块写作",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "case-evidence",
+      "type": "knowledge",
+      "title": "案例证据与信任承接",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "rfq-flow",
+      "type": "knowledge",
+      "title": "询价流程验收",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "external-signals",
+      "type": "knowledge",
+      "title": "外部信号与相关引用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "analytics-review",
+      "type": "knowledge",
+      "title": "数据复盘与换法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-discovered-not-indexed",
+      "type": "problem",
+      "title": "已发现未收录",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-indexed-no-impressions",
+      "type": "problem",
+      "title": "已收录无展示",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-impressions-no-clicks",
+      "type": "problem",
+      "title": "有展示无点击",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-clicks-no-inquiries",
+      "type": "problem",
+      "title": "有点击无询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-thin-duplicate-pages",
+      "type": "problem",
+      "title": "薄页和重复页",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-ai-content-low-trust",
+      "type": "problem",
+      "title": "批量内容低信任",
+      "status": "active",
+      "version": 1
+    }
+  ]
+}
