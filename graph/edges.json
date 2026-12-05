@@ -960,6 +960,46 @@
       "from": "problem-access-denied-connection-failure",
       "to": "problem-crawl-drop-host-availability",
       "relation": "causes"
+    },
+    {
+      "from": "https-certificate-crawl-errors",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "https-certificate-crawl-errors",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "https-certificate-crawl-errors",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "https-certificate-crawl-errors",
+      "to": "access-denied-connection-failure",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-https-certificate-crawl-failure",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-https-certificate-crawl-failure",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-https-certificate-crawl-failure",
+      "to": "problem-crawl-drop-host-availability",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-https-certificate-crawl-failure",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

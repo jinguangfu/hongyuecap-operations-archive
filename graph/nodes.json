@@ -770,6 +770,20 @@
       "title": "访问被拒绝或连接失败导致页面进不了索引",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "https-certificate-crawl-errors",
+      "type": "knowledge",
+      "title": "加密连接证书错误对抓取的影响",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-https-certificate-crawl-failure",
+      "type": "problem",
+      "title": "证书无效导致加密页无法被抓取或被选为规范网址",
+      "status": "active",
+      "version": 1
     }
   ]
 }
