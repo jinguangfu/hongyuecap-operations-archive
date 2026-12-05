@@ -882,6 +882,104 @@
       "title": "附件页与功能页被收录或治理误伤图片与询价页",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "ai-exposure-entity-solution-evidence",
+      "type": "knowledge",
+      "title": "人工智能曝光的企业画像、解决能力与问答证据",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-ai-exposure-no-evidence",
+      "type": "problem",
+      "title": "人工智能曝光只堆问答和企业介绍没有证据",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "traffic-no-inquiries-seven-checks",
+      "type": "knowledge",
+      "title": "有流量没询盘的七点承接排查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-traffic-no-inquiries",
+      "type": "problem",
+      "title": "有流量没询盘但承接链路未验通",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "big-client-five-step-calibration",
+      "type": "knowledge",
+      "title": "获取大客户五步法的校准",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-big-client-copycat-acquisition",
+      "type": "problem",
+      "title": "获取大客户靠复制竞品和爆款",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "factory-internal-link-maintenance",
+      "type": "knowledge",
+      "title": "工厂独立站内链的分类、锚文字与维护校准",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-internal-links-noise",
+      "type": "problem",
+      "title": "内链过多但重点和指向不清楚",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "peer-gap-brand-faq-product-case",
+      "type": "knowledge",
+      "title": "同行差距复盘：品牌一致、问答、产品展示与案例证据",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-peer-gap-misjudged",
+      "type": "problem",
+      "title": "同行差距被误判为投入和工具问题",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "backlink-screening-anchor-plan",
+      "type": "knowledge",
+      "title": "外链资源筛选、锚文字分配与月度计划校准",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-backlink-metric-anchor-myth",
+      "type": "problem",
+      "title": "外链只看指标和锚文字比例",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "new-site-indexing-three-steps",
+      "type": "knowledge",
+      "title": "新站收录三步的校准",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-quick-indexing-guarantee-myth",
+      "type": "problem",
+      "title": "新站三步收录被当成保证",
+      "status": "active",
+      "version": 1
     }
   ]
 }

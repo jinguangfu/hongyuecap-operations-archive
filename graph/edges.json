@@ -1330,6 +1330,176 @@
       "from": "problem-attachment-functional-pages-indexed",
       "to": "problem-images-not-discovered",
       "relation": "causes"
+    },
+    {
+      "from": "ai-exposure-entity-solution-evidence",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "ai-exposure-entity-solution-evidence",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "ai-exposure-entity-solution-evidence",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ai-exposure-entity-solution-evidence",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-ai-exposure-no-evidence",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-ai-exposure-no-evidence",
+      "to": "problem-thin-duplicate-pages",
+      "relation": "causes"
+    },
+    {
+      "from": "traffic-no-inquiries-seven-checks",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "traffic-no-inquiries-seven-checks",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "traffic-no-inquiries-seven-checks",
+      "to": "measurement-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-traffic-no-inquiries",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-traffic-no-inquiries",
+      "to": "problem-clicks-no-inquiries",
+      "relation": "causes"
+    },
+    {
+      "from": "big-client-five-step-calibration",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "big-client-five-step-calibration",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "big-client-five-step-calibration",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "big-client-five-step-calibration",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-big-client-copycat-acquisition",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-big-client-copycat-acquisition",
+      "to": "problem-thin-duplicate-pages",
+      "relation": "causes"
+    },
+    {
+      "from": "factory-internal-link-maintenance",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "factory-internal-link-maintenance",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "factory-internal-link-maintenance",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-internal-links-noise",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-internal-links-noise",
+      "to": "problem-orphan-important-page-undiscovered",
+      "relation": "causes"
+    },
+    {
+      "from": "peer-gap-brand-faq-product-case",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "peer-gap-brand-faq-product-case",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "peer-gap-brand-faq-product-case",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-peer-gap-misjudged",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-peer-gap-misjudged",
+      "to": "problem-thin-duplicate-pages",
+      "relation": "causes"
+    },
+    {
+      "from": "backlink-screening-anchor-plan",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "backlink-screening-anchor-plan",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-backlink-metric-anchor-myth",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "new-site-indexing-three-steps",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "new-site-indexing-three-steps",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-quick-indexing-guarantee-myth",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-quick-indexing-guarantee-myth",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
     }
   ]
 }
