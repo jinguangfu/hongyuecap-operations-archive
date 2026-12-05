@@ -25,7 +25,8 @@
 - 标题描述与点击低：`docs/15-title-description-ctr-diagnosis.md`
 - 图片发现与落地：`docs/16-image-discovery-landing.md`
 - 测量可信度：`docs/17-measurement-integrity-key-events.md`
-- 结构化数据资格：`docs/19-structured-data-eligibility.md`
+- 结构化数据资格：`docs/18-structured-data-eligibility.md`
+- 规范网址一致性：`docs/19-canonical-consistency.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 问题解决卡：`cards/problem-solution/`
 - 来源登记：`sources/source-registry.md`

@@ -22,7 +22,7 @@
 - 搜索运营：`docs/07-seo-operations-sop.md`
 - 没有询盘四维诊断中的收录与排名：`docs/13-no-inquiry-four-dimension-diagnosis.md`
 - 标题、描述与点击低：`docs/15-title-description-ctr-diagnosis.md`
-- 结构化数据资格与可见内容一致性：`docs/19-structured-data-eligibility.md`
+- 结构化数据资格与可见内容一致性：`docs/18-structured-data-eligibility.md`
 - 相关问题卡：已发现未收录、已收录无展示、有展示无点击、薄页和重复页、结构化数据已加但没有展示资格。
 
 ## 分支三：内容运营

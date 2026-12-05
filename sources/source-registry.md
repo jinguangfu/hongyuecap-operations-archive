@@ -76,5 +76,13 @@
 - 第三方结构化数据策略文章：https://skyfielddigital.com/schema-markup-strategies-that-increase-rich-results-and-ai-visibility/（候选：先查资格再查语法的顺序；效果说法不采用，须回官方规则核对）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
 
+## 持续研究第五批来源（2026-12-05）
+- 官方规范网址总览：https://developers.google.com/search/docs/crawling-indexing/canonicalization（采用：规范选择是提示不是命令、重复来源分类、主体内容相同才算重复、同语言地区版本需规范与互指配合）
+- 官方规范指定方法：https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls?hl=en&visit_id=637782960147834858-654044296&rd=1（采用：信号强度顺序与叠加、不用抓取规则与移除工具做规范化、自指向标记、站内链接指向代表网址、绝对网址与头部位置、加密版本偏好与推翻条件）
+- 官方规范问题排查：https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting（采用：先看系统实际选择、再查技术信号、被合并页面靠内容差别分开、重新评估最长约两周、跨站选择查服务器与入侵）
+- 官方筛选网址抓取管理：https://developers.google.com/crawling/docs/faceted-navigation（采用：筛选组合先决定是否值得收录，不值得的优先阻止抓取，规范标记对抓取量的作用弱于阻止抓取）
+- 第三方后台状态分流文章：https://www.mayabmedia.com/education/fix-duplicate-without-user-selected-canonical（候选：三种规范相关后台状态先分流再动手的顺序；效果说法不采用，后台状态名称以站长后台实际显示为准）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。

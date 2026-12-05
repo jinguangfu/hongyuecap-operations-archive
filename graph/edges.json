@@ -290,6 +290,36 @@
       "from": "problem-structured-data-ineligible",
       "to": "problem-impressions-no-clicks",
       "relation": "causes"
+    },
+    {
+      "from": "canonical-consistency",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "canonical-consistency",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "canonical-consistency",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-canonical-chosen-different",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-canonical-chosen-different",
+      "to": "problem-indexed-no-impressions",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-thin-duplicate-pages",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

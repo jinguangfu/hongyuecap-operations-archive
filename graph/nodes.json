@@ -294,6 +294,20 @@
       "title": "结构化数据已加但没有展示资格",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "canonical-consistency",
+      "type": "knowledge",
+      "title": "重复页与规范网址一致性",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-canonical-chosen-different",
+      "type": "problem",
+      "title": "系统选了另一个规范网址",
+      "status": "active",
+      "version": 1
     }
   ]
 }
