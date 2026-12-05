@@ -800,6 +800,16 @@
       "from": "problem-organic-traffic-no-inquiries",
       "to": "layer-inquiries",
       "relation": "blocks"
+    },
+    {
+      "from": "competitor-tool-triangulation",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-competitor-tool-estimates",
+      "to": "layer-impressions",
+      "relation": "blocks"
     }
   ]
 }

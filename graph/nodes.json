@@ -672,6 +672,20 @@
       "title": "有自然流量但没有合格询盘",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "competitor-tool-triangulation",
+      "type": "knowledge",
+      "title": "竞品工具交叉验证",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-competitor-tool-estimates",
+      "type": "problem",
+      "title": "竞品工具估算误用",
+      "status": "active",
+      "version": 1
     }
   ]
 }
