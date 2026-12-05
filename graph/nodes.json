@@ -1078,6 +1078,20 @@
       "title": "视频在页面上能播但没有视频收录资格",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "multi-domain-subdomain-indexing",
+      "type": "knowledge",
+      "title": "多域名与子域名的收录处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-duplicate-hostnames-index-split",
+      "type": "problem",
+      "title": "多个域名或子域名都能打开同一套页面导致收录分散",
+      "status": "active",
+      "version": 1
     }
   ]
 }

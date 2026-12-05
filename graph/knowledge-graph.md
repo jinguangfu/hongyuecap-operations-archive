@@ -176,6 +176,11 @@ graph TD
   PVID[视频在页面上能播但没有视频收录资格] -.阻断.-> I
   PVID -.造成.-> P6
   PVID -.造成.-> P8
+  HOST[多域名与子域名的收录处置] --> I
+  HOST --> CAN
+  HOST --> ML
+  PHOST2[多个域名或子域名都能打开同一套页面导致收录分散] -.阻断.-> I
+  PHOST2 -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

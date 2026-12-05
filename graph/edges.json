@@ -1695,6 +1695,41 @@
       "from": "problem-video-not-indexed-watch-page",
       "to": "problem-structured-data-ineligible",
       "relation": "causes"
+    },
+    {
+      "from": "multi-domain-subdomain-indexing",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "multi-domain-subdomain-indexing",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "multi-domain-subdomain-indexing",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "multi-domain-subdomain-indexing",
+      "to": "redirect-status-chains",
+      "relation": "supports"
+    },
+    {
+      "from": "multi-domain-subdomain-indexing",
+      "to": "localization-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-duplicate-hostnames-index-split",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-duplicate-hostnames-index-split",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }
