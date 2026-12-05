@@ -1765,6 +1765,91 @@
       "from": "problem-url-form-variants-duplicates",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "percent-encoding-dot-segment-slash-normalization",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "percent-encoding-dot-segment-slash-normalization",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "percent-encoding-dot-segment-slash-normalization",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "percent-encoding-dot-segment-slash-normalization",
+      "to": "redirect-status-chains",
+      "relation": "supports"
+    },
+    {
+      "from": "percent-encoding-dot-segment-slash-normalization",
+      "to": "url-form-variants-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "percent-encoding-dot-segment-slash-normalization",
+      "to": "log-crawl-reconciliation",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-percent-encoding-dot-slash-variants",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-percent-encoding-dot-slash-variants",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "default-port-empty-query-fragment-equivalence",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "default-port-empty-query-fragment-equivalence",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "default-port-empty-query-fragment-equivalence",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "default-port-empty-query-fragment-equivalence",
+      "to": "redirect-status-chains",
+      "relation": "supports"
+    },
+    {
+      "from": "default-port-empty-query-fragment-equivalence",
+      "to": "url-form-variants-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "default-port-empty-query-fragment-equivalence",
+      "to": "internal-search-parameter-pages",
+      "relation": "supports"
+    },
+    {
+      "from": "default-port-empty-query-fragment-equivalence",
+      "to": "multi-domain-subdomain-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-default-port-empty-query-fragment-variants",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-default-port-empty-query-fragment-variants",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
     }
   ]
 }

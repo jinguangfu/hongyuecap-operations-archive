@@ -1106,6 +1106,34 @@
       "title": "同一页面有大小写、尾斜杠或默认首页写法导致收录分散",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "percent-encoding-dot-segment-slash-normalization",
+      "type": "knowledge",
+      "title": "百分号编码、点段与重复斜杠的归一边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-percent-encoding-dot-slash-variants",
+      "type": "problem",
+      "title": "编码、点段或重复斜杠写法导致重复、误合并或处理层不一致",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "default-port-empty-query-fragment-equivalence",
+      "type": "knowledge",
+      "title": "默认端口、末尾问号与片段的等价边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-default-port-empty-query-fragment-variants",
+      "type": "problem",
+      "title": "显式默认端口、末尾问号或片段写法导致信号不一致或误治理",
+      "status": "active",
+      "version": 1
     }
   ]
 }

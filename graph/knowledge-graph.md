@@ -187,6 +187,23 @@ graph TD
   UFORM --> RED
   PFORM[同一页面有大小写、尾斜杠或默认首页写法导致收录分散] -.阻断.-> I
   PFORM -.造成.-> P9
+  PNORM[百分号编码、点段与重复斜杠的归一边界] --> I
+  PNORM --> S
+  PNORM --> CAN
+  PNORM --> RED
+  PNORM --> UFORM
+  PNORM --> LOG
+  PPNORM[编码、点段或重复斜杠写法导致重复、误合并或处理层不一致] -.阻断.-> I
+  PPNORM -.造成.-> P9
+  PORTQ[默认端口、末尾问号与片段的等价边界] --> I
+  PORTQ --> S
+  PORTQ --> CAN
+  PORTQ --> RED
+  PORTQ --> UFORM
+  PORTQ --> SRCH
+  PORTQ --> HOST
+  PPORTQ[显式默认端口、末尾问号或片段写法导致信号不一致或误治理] -.阻断.-> I
+  PPORTQ -.造成.-> P9
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
