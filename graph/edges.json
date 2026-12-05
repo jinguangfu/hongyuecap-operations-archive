@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:27:07.995414+00:00",
+  "generated_at": "2026-12-05T02:53:52+00:00",
   "edges": [
     {
       "from": "goal-discovery",
@@ -160,6 +160,61 @@
       "from": "problem-inquiry-stalled",
       "to": "layer-inquiries",
       "relation": "blocks"
+    },
+    {
+      "from": "measurement-integrity",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "measurement-integrity",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "measurement-integrity",
+      "to": "rfq-flow",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-measurement-not-trustworthy",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-measurement-not-trustworthy",
+      "to": "problem-clicks-no-inquiries",
+      "relation": "causes"
+    },
+    {
+      "from": "image-discovery",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "image-discovery",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "image-discovery",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "image-discovery",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-images-not-discovered",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-images-not-discovered",
+      "to": "problem-indexed-no-impressions",
+      "relation": "causes"
     }
   ]
 }

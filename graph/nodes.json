@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:27:07.995088+00:00",
+  "generated_at": "2026-12-05T02:53:52+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -215,6 +215,34 @@
       "id": "problem-inquiry-stalled",
       "type": "problem",
       "title": "询盘停在第一封邮件",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "measurement-integrity",
+      "type": "knowledge",
+      "title": "询盘测量可信度",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-measurement-not-trustworthy",
+      "type": "problem",
+      "title": "关键事件数据不可信",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "image-discovery",
+      "type": "knowledge",
+      "title": "图片被发现与落地承接",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-images-not-discovered",
+      "type": "problem",
+      "title": "产品图片未被发现",
       "status": "active",
       "version": 1
     }

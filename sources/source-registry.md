@@ -48,5 +48,21 @@
 - 微信公众号转述页面：https://www.jiadingqiangblog.com/32734.html（候选：六类页面任务和页面串联；服务说法不吸收）
 - 小红书/知乎等平台：本批只看到搜索摘要，未进入原文核对，标为未核实，不写成没有内容。
 
+## 持续研究第二批来源（2026-12-05）
+- 官方关键事件标记规则：https://support.google.com/analytics/answer/13128484（采用：标记只影响标记后报告，实时与标准报告更新时差分开核对）
+- 官方推荐事件规则：https://support.google.com/analytics/answer/9267735?hl=en（采用：成功询盘优先用推荐事件口径，线索阶段事件需有稳定记录来源）
+- 官方调试视图规则：https://support.google.com/analytics/answer/7201382?authuser=3（采用：调试模式、隐私控制和同意状态会影响可见性，空白不直接判标签损坏）
+- 官方增强测量表单事件：https://support.google.com/analytics/answer/9216061?hl（采用：开始填写与提交表单只作过程定位，不替代成功对账）
+- 官方数据过滤器规则：https://support.google.com/analytics/answer/10108813（采用：过滤只影响启用后数据，正式排除的影响不可在同一报表补回）
+- 官方开发调试流量过滤：https://support.google.com/analytics/answer/13296662（采用：先用测试状态验证，再决定是否正式启用）
+- 官方个人信息边界：https://support.google.com/analytics/answer/6366371?sjid=16966865415482224045-NA（采用：网址、标题、事件参数和活动参数不得带可识别个人信息）
+
+## 持续研究第三批来源（2026-12-05）
+- 官方图片搜索规则：https://developers.google.com/search/docs/appearance/google-images?hl=en&visit_id=639275654861768610-4077154718&rd=1（采用：标准图片元素、图片站点地图、响应式默认地址、受支持格式、替代文字与堆词边界、周边文字、首选图和结构化数据图片字段的资格作用）
+- 官方多模态报告说明：https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc（采用：以图搜网页的多模态类型与图片搜索类型分开查看，空数据不直接判故障）
+- 中文产品图片经验文章：https://jinan.yundic.net/knowledge-qa/2026-11-27/city-jinan-question-05434-f0e482def9.html（候选：先改图片本身、再改页面语境、最后查站点地图的顺序；体积和尺寸数字不采用为统一标准，须用本站数据验证）
+- 中文图片优化经验文章：https://www.nnps.cn/news/212.html（候选：文件名、替代文字、体积尺寸和可抓取性四项检查；只作检查顺序参考，不直接进入结论）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
 ## 使用规则
 外部来源只提供候选方法。进入知识库前必须写清适用条件、证据强度、与本站数据的关系和验收方式。
