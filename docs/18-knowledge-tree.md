@@ -39,7 +39,8 @@
 - 获客转化：`docs/08-acquisition-and-conversion-sop.md`
 - 持续研究地图：`docs/09-continuous-research-map.md`
 - 八个方面中的竞品、关键词与策略：`docs/14-eight-aspect-b2b-site-build-operations.md`
-- 相关问题卡：社媒无线索、未准备好就投放。
+- 外链策略与避坑：`docs/20-backlink-strategy-pitfalls.md`
+- 相关问题卡：社媒无线索、未准备好就投放、外链看起来很多但没有有效曝光。
 
 ## 分支五：询盘成交
 作用：把点击变成可报价询盘，再推进到订单。

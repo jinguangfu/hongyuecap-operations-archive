@@ -308,6 +308,20 @@
       "title": "系统选了另一个规范网址",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "backlink-strategy",
+      "type": "knowledge",
+      "title": "外链策略与避坑",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-external-links-false-prosperity",
+      "type": "problem",
+      "title": "外链虚假繁荣",
+      "status": "active",
+      "version": 1
     }
   ]
 }

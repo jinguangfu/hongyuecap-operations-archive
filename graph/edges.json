@@ -320,6 +320,26 @@
       "from": "problem-thin-duplicate-pages",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "backlink-strategy",
+      "to": "external-signals",
+      "relation": "supports"
+    },
+    {
+      "from": "backlink-strategy",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-external-links-false-prosperity",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-external-links-false-prosperity",
+      "to": "problem-no-inquiries",
+      "relation": "causes"
     }
   ]
 }
