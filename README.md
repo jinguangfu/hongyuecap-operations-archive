@@ -12,6 +12,9 @@
 - 归类地图：`docs/03-classification-map.md`
 - GitHub 资料分析：`docs/04-github-b2b-site-research.md`
 - 实现记录：`docs/05-implementation-playbook.md`
+- 装修实操：`docs/06-b2b-site-renovation-playbook.md`
+- 搜索运营：`docs/07-seo-operations-sop.md`
+- 获客转化：`docs/08-acquisition-and-conversion-sop.md`
 - 知识图谱：`graph/knowledge-graph.md`
 - 问题解决卡：`cards/problem-solution/`
 - 来源登记：`sources/source-registry.md`

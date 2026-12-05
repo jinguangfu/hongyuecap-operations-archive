@@ -115,6 +115,21 @@
       "from": "conversion-checks",
       "to": "rfq-flow",
       "relation": "supports"
+    },
+    {
+      "from": "page-content-architecture",
+      "to": "b2b-page-architecture",
+      "relation": "supports"
+    },
+    {
+      "from": "design-review-gates",
+      "to": "b2b-page-architecture",
+      "relation": "supports"
+    },
+    {
+      "from": "lead-qualification",
+      "to": "layer-inquiries",
+      "relation": "supports"
     }
   ]
 }

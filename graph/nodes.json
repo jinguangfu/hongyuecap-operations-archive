@@ -154,6 +154,27 @@
       "title": "转化检查分类",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "page-content-architecture",
+      "type": "knowledge",
+      "title": "页面内容框架",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "design-review-gates",
+      "type": "knowledge",
+      "title": "设计实现门禁",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "lead-qualification",
+      "type": "knowledge",
+      "title": "询盘筛选与报价准备",
+      "status": "active",
+      "version": 1
     }
   ]
 }
