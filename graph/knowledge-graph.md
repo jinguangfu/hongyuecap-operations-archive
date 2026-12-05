@@ -125,6 +125,16 @@ graph TD
   P23 -.造成.-> P1
   P23 -.造成.-> P22
   P23 -.造成.-> P9
+  SRCH[站内搜索结果页与参数页的收录处置] --> I
+  SRCH --> T
+  SRCH --> CAN
+  SRCH --> ROB
+  SRCH --> NOIDX
+  SRCH --> PAGE
+  P24[站内搜索结果页与参数页被收录或治理误伤维护页] -.阻断.-> I
+  P24 -.造成.-> P1
+  P24 -.造成.-> P9
+  P24 -.造成.-> P23
   CS --> T
   CS --> D
   CS --> PIR

@@ -1140,6 +1140,56 @@
       "from": "problem-pagination-load-more-undiscovered",
       "to": "problem-canonical-chosen-different",
       "relation": "causes"
+    },
+    {
+      "from": "internal-search-parameter-pages",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-search-parameter-pages",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-search-parameter-pages",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-search-parameter-pages",
+      "to": "robots-txt-writing",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-search-parameter-pages",
+      "to": "noindex-effectiveness",
+      "relation": "supports"
+    },
+    {
+      "from": "internal-search-parameter-pages",
+      "to": "pagination-incremental-loading-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-internal-search-parameter-pages-indexed",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-internal-search-parameter-pages-indexed",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-internal-search-parameter-pages-indexed",
+      "to": "problem-canonical-chosen-different",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-internal-search-parameter-pages-indexed",
+      "to": "problem-pagination-load-more-undiscovered",
+      "relation": "causes"
     }
   ]
 }
