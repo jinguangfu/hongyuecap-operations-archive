@@ -605,6 +605,41 @@
       "from": "problem-one-click-translation-seo",
       "to": "layer-indexed",
       "relation": "blocks"
+    },
+    {
+      "from": "robots-txt-writing",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "robots-txt-writing",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "robots-txt-writing",
+      "to": "rendering-resource-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "robots-txt-writing",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-robots-txt-misblock",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-robots-txt-misblock",
+      "to": "problem-discovered-not-indexed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-robots-txt-misblock",
+      "to": "problem-rendered-content-missing",
+      "relation": "causes"
     }
   ]
 }

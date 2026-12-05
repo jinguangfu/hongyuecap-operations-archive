@@ -518,6 +518,20 @@
       "title": "一键翻译被当成多语种搜索方案",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "robots-txt-writing",
+      "type": "knowledge",
+      "title": "抓取规则文件写作与资源放行边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-robots-txt-misblock",
+      "type": "problem",
+      "title": "抓取规则误屏蔽重要页或渲染资源",
+      "status": "active",
+      "version": 1
     }
   ]
 }
