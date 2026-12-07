@@ -385,6 +385,15 @@ graph TD
   POGART -.阻断.-> C
   POGART -.造成.-> POGTYPE
   POGART -.造成.-> P3
+  OGBOOK[开放图谱书籍专属属性的适用边界] --> S
+  OGBOOK --> C
+  OGBOOK --> OGTYPE
+  OGBOOK --> OGFULL
+  OGBOOK --> OGIMG
+  POGBOOK[非书籍页输出书籍专属属性或书籍页缺作者书号导致分享对象事实失控] -.阻断.-> S
+  POGBOOK -.阻断.-> C
+  POGBOOK -.造成.-> POGTYPE
+  POGBOOK -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
