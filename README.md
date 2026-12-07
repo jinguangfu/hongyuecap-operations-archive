@@ -6,6 +6,7 @@
 让客户主动发现网站，并把发现推进到询盘和报价准备。结果只看四层：被收录、被展示、被点击、被询盘进入报价。
 
 ## 入口
+- 交接入站（新 AI 从这里开始）：`docs/000-handover-start-here.md`
 - 知识树总入口：`docs/18-knowledge-tree.md`
 - 总览：`docs/00-overview.md`
 - 知识点清单：`docs/01-knowledge-points.md`

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:15:37.797464+00:00",
+  "generated_at": "2026-12-07T12:27:33Z",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1664,6 +1664,244 @@
       "id": "problem-lc-expert",
       "type": "problem",
       "title": "信用证软条款直接接、交单前不核不符点、三类依据混写",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "rfq-form-repair-key-event-acceptance",
+      "type": "knowledge",
+      "title": "询价表单修复与关键事件验收",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "case-evidence-standard-redacted-chat-proof",
+      "type": "knowledge",
+      "title": "案例证据标准：脱敏聊天记录作证",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "content-six-step-method-material-pack-first",
+      "type": "knowledge",
+      "title": "内容六步法与素材包优先",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "keyword-page-plan",
+      "type": "knowledge",
+      "title": "关键词页面规划：意图、目标页、素材状态、内链入口、验收指标",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "four-layer-outcome-standards-weekly-review-verdicts",
+      "type": "knowledge",
+      "title": "四层成果标准与周复盘判定口径",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "independent-recheck-acceptance-iron-rule",
+      "type": "knowledge",
+      "title": "独立复查验收铁律",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "site-repair-acceptance-checklist-source-fix-principle",
+      "type": "knowledge",
+      "title": "网站修复验收清单与源头修复原则",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "four-layer-establishment-and-swap-standard",
+      "type": "knowledge",
+      "title": "四层成果成立与换法标准（已并入 121）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "cold-email-three-touch-screening",
+      "type": "knowledge",
+      "title": "开发信三触点序列与筛选口径",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "silent-client-activation-followup-rhythm",
+      "type": "knowledge",
+      "title": "沉默客户激活与跟进节奏",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "email-deliverability-pre-send-check",
+      "type": "knowledge",
+      "title": "发信体检与发信前置校验",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "prospecting-social-mining-trade-records-lead-table",
+      "type": "knowledge",
+      "title": "找客户：社媒挖矿、贸易记录、线索表与背景调查证据分级",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-rfq-flow-broken",
+      "type": "problem",
+      "title": "询价流程不可用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-case-evidence-missing",
+      "type": "problem",
+      "title": "案例无打码聊天证据仍被放大",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-content-published-without-material-pack",
+      "type": "problem",
+      "title": "无素材硬写稿、未过质量门就发布",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-data-unchanged",
+      "type": "problem",
+      "title": "运营数据不变",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-four-layer-stalled-two-weeks",
+      "type": "problem",
+      "title": "连续两周同一层未成立仍重复旧方法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-independent-recheck-skipped",
+      "type": "problem",
+      "title": "以执行方自称记完成，未做独立复查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-cache-plugin-security-update-blocked",
+      "type": "problem",
+      "title": "缓存插件安全更新受阻",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-image-compression-blocked-by-invalid-key",
+      "type": "problem",
+      "title": "图片压缩被工具密钥失效挡住",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-mobile-visual-qa-incomplete",
+      "type": "problem",
+      "title": "移动端视觉验收未完成却记通过",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-cold-email-no-reply-despite-deliverability",
+      "type": "problem",
+      "title": "开发信送达正常仍无回复",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-lead-duplicate-outreach",
+      "type": "problem",
+      "title": "同一客户被重复开发",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-reactivation-hit-suppression-list",
+      "type": "problem",
+      "title": "唤醒发给了拒绝或已成交客户",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-high-score-inquiry-delayed",
+      "type": "problem",
+      "title": "高分询盘未按时回复",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-opportunity-stalled-last-activity",
+      "type": "problem",
+      "title": "商机停滞只看最后动作",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-quotation-overwritten",
+      "type": "problem",
+      "title": "已发报价被直接改掉",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-social-no-leads",
+      "type": "problem",
+      "title": "社媒只有动作没有线索",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-background-unverified-as-absent",
+      "type": "problem",
+      "title": "背景调查把未查到写成没有",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "inquiry-scoring-response-sla",
+      "type": "knowledge",
+      "title": "询盘评分与渠道响应时限（已并入 111）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "opportunity-stall-pipeline-quotation-versioning",
+      "type": "knowledge",
+      "title": "商机停滞、管线推进与报价版本化纪律（已并入 109 与 111）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "handover-start-here",
+      "type": "knowledge",
+      "title": "交接入站：新 AI 从这里开始",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-ads-before-ready",
+      "type": "problem",
+      "title": "站点未达标先投广告",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-inquiries-four-dimensions",
+      "type": "problem",
+      "title": "外贸独立站没有询盘",
       "status": "active",
       "version": 1
     }

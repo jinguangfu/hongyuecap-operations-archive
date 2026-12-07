@@ -17,7 +17,7 @@
 ## 验收证据
 每页两个信号分开计数且规范标记至多一条、开放图谱网址恰好一条，写法正确，渲染后复数一致；两者取值同为完整绝对地址且与代表网址计算结果逐字一致，参数变体不回显请求地址；两个信号各只有一个输出来源且共用同一计算来源；搜索侧系统选定的代表网址与预期一致或偏离原因已分流，分享侧每个计划平台的卡片对象与预期一致且缓存状态已记录。
 
-详细流程见 `docs/91-open-graph-url-vs-canonical.md`，规范信号强度与不一致排查见 `docs/21-duplicate-canonical-consistency.md`，多条规范标记见 `docs/87-multiple-signal-elements.md`，社交描述与标准描述分工见 `docs/90-social-description-vs-meta-description.md`。
+详细流程见 `docs/91-open-graph-url-vs-canonical.md`，规范信号强度与不一致排查见 `docs/21-canonical-consistency.md`，多条规范标记见 `docs/87-multiple-signal-elements.md`，社交描述与标准描述分工见 `docs/90-social-description-vs-meta-description.md`。
 
 ## 升级记录
 2026-12-06：新增本卡。旧口径在社交描述篇只写分享回读须与被分享网址对位、分享对象网址另篇处理，没有把开放图谱网址与规范标记的消费者、取值一致与分开回读写成判定顺序；新口径补开放图谱网址不是规范信号、两者指向同一代表网址是生成面要求、请求地址回显让参数变体各自成为分享对象三条规则。替换原因：只改一个信号或两个信号各算各的时，搜索代表与分享对象总有一头失控，用同一回读处理两边会误判合格。

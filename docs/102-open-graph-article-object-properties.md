@@ -4,7 +4,7 @@
 
 ## 目标层与归类
 - 知识树位置：分支二“收录展示”为主枝，分支六“数据复盘”承接六项字段计数、时间作者栏目标签对照与逐平台回读，分支一“建站装修承接”承接头部输出归属与页面类别判定，分支三“内容运营”承接文章页的事实一致性，分支四“获客渠道”承接分享入口的点击承接；主干位置为被展示 → 被点击。对应问题卡：`cards/problem-solution/open-graph-article-object-properties.md`。
-- 目标层：被展示 → 被点击。开放图谱类型取值见 `docs/94-open-graph-type-page-object-type.md`，必填四项与推荐项完整性见 `docs/99-open-graph-required-four-optional-completeness.md`，开放图谱标题与标题元素分工见 `docs/96-open-graph-title-vs-title-element.md`，结构化数据文章对象见 `docs/19-structured-data-visibility-consistency.md`；本篇只处理文章专属属性六项的适用边界与跟随规则，不处理标题、描述、站点名与语言区域字段，也不处理结构化数据的日期与作者字段。
+- 目标层：被展示 → 被点击。开放图谱类型取值见 `docs/94-open-graph-type-page-object-type.md`，必填四项与推荐项完整性见 `docs/99-open-graph-required-four-optional-completeness.md`，开放图谱标题与标题元素分工见 `docs/96-open-graph-title-vs-title-element.md`，结构化数据文章对象见 `docs/19-structured-data-eligibility.md`；本篇只处理文章专属属性六项的适用边界与跟随规则，不处理标题、描述、站点名与语言区域字段，也不处理结构化数据的日期与作者字段。
 - 归类：建站装修、收录展示、内容运营、获客渠道、数据复盘。
 - 采用等级：已采用的官方口径有两处。一是开放图谱协议（2026 年 12 月 7 日读回）：文章命名空间下有六项专属属性，`article:published_time`（发布时间，日期时间，文章首次发布的时间）、`article:modified_time`（修改时间，日期时间，文章最后一次被修改的时间）、`article:expiration_time`（过期时间，日期时间，文章在此之后过期）、`article:author`（作者，资料页数组，文章的作者）、`article:section`（栏目，字符串，高层栏目名，如 Technology）、`article:tag`（标签，字符串数组，与文章相关的标签词）；日期时间按 ISO 8601 写；同属性多值冲突时靠前者优先；结构化属性写在所属根属性后面，遇到下一个根属性即另起一组。二是 Meta 分享指南（2026 年 6 月 30 日更新，2026 年 12 月 7 日浏览器读回）：本页没有文章专属章节，也没有提及六项中的任何一项；唯一一次提到文章类型是在标记示例中把 `og:type="article"` 作为示例值，说明可用它与多个其他属性标记文章、新闻动态或博文，该示例只含网址、类型、标题、描述、图片五项基本标签，不含任何 `article:` 前缀的属性；类型未指定时默认为网站类型，每个网址只能是一个对象；完整类型列表见另页对象类型参考，本批未读回，不作依据。候选：各平台是否在卡片上显示发布时间、作者、栏目或标签，文章专属属性是否影响展示，未见现行官方口径，只作候选，验收以逐平台回读为准；常见做法是 SEO 插件自动输出发布时间与修改时间，须以本站初始文档实测为准，不直接采用。
 

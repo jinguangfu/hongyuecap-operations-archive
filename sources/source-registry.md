@@ -638,3 +638,9 @@
 - 公开搜索优化技能库 Illyism/seo-skills 的 blitz-seo（只提炼单页 30 天集中冲刺方法，不接其付费工具、不抄其外链做法）。
 - 本站已装技能的方法提炼：开发信体检五项表、客户背景调查（证据五级分级、进口数据源、分级与第一次沟通）、信用证审核（审核框架、软条款五类、不符点清单）。
 - 本批未进入微信、小红书、知乎等平台原文；未核实内容不写成没有内容。公开安全：本批文档不含买家邮箱、价格、银行信息、原始聊天截图、凭证、未公开的订单细节；价格、交期、认证、支出归 Kaneko，树上只记方法与流程边界，不写具体数字承诺。
+
+## 2026-12-07 运营知识全量挂载与交接批次来源
+- 本站本地运营记录（只读对照，未公开其中的买家隐私与价格）：总记录 `records-master-20261203.md`、记分表 `discovery-scoreboard-20261203.md`、四层落实表 `four-layer-implementation-20261204.md`、效果深挖 `operations-effectiveness-deep-dive-20261204.md`、案例证据标准 `case-evidence-standard-20261203.md`、买家清单 `buyer-checklists-20261203.md`、关键词页面规划表 `keyword-page-plan-20261205.md`、开发信批次记录 `lead-outreach-batch-20261205.md`、外部项目登记 `external-projects-register-20261207.md`、发信体检记录 `email-deliverability-check-20261207.md`、知识树应用台账 `knowledge-base-application-20261205.md`。
+- 本站已装技能的方法提炼：wm-skill（找客户、开发信、沉默激活、尽调）、ylsd-mailbox（发信前邮箱检查）、ylsd-site（官网投流体检）、ylsd-reply（回客户的信）、ylsd-keywords（产品词和搜索词）、comtrade-trade-statistics（贸易统计查询）、outreach-send-guard（发信前置校验）、inquiry-scoring-sla（询盘评分与渠道响应时限）、money-page-sprint（单变现页 30 天集中冲刺）、cold-email-audit（开发信体检）、quotation-versioning（报价版本化与金额纪律）、hs-customer-background-check（客户背景调查）、lc-expert（开源信用证审核）、knowledge_tree_maintenance（知识树维护）、b2b_site_content_publishing（内容发布）、blog-quality-audit（博客质量审计）。
+- 公开项目只读提炼（未安装应用本身）：001zxl/Foreign-Trade-Web-Development-Workbench（发信校验、询盘评分、报价版本化）、agent-repository（贸易统计查询纪律、阶段确认记录、产品准备规则）、yu787399-svg/tuoke-platform（客户白名单保护思路）、ihesheng/hs-open-skills（客户背调、信用证审核）、hitter211/waimao-crm-guide（样品台账、报价管理、黑名单分级、询盘管理、客户生命周期、客户背调、生成式搜索自测）。
+- 公开安全：本批文档不含买家邮箱、价格、银行信息、原始聊天截图、凭证、未公开的订单细节；只能本地留的知识（买家往来原文、线索表行、待定报价数字、发信体检测试地址与发送 IP、待 Kaneko 定的域名决策）记在交接入站文档的本地工作区地图里，不写进公开树。

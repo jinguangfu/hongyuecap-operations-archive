@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:15:37.810841+00:00",
+  "generated_at": "2026-12-07T12:27:33Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -3249,6 +3249,456 @@
     {
       "from": "problem-lc-expert",
       "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "rfq-form-repair-key-event-acceptance",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "rfq-form-repair-key-event-acceptance",
+      "to": "measurement-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "rfq-form-repair-key-event-acceptance",
+      "to": "inquiry-to-order",
+      "relation": "supports"
+    },
+    {
+      "from": "case-evidence-standard-redacted-chat-proof",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "case-evidence-standard-redacted-chat-proof",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "case-evidence-standard-redacted-chat-proof",
+      "to": "trust-evidence-four-points",
+      "relation": "supports"
+    },
+    {
+      "from": "content-six-step-method-material-pack-first",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "content-six-step-method-material-pack-first",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "content-six-step-method-material-pack-first",
+      "to": "thin-content-demand-coverage",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-plan",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-plan",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-plan",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "four-layer-outcome-standards-weekly-review-verdicts",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "four-layer-outcome-standards-weekly-review-verdicts",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "four-layer-outcome-standards-weekly-review-verdicts",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "four-layer-outcome-standards-weekly-review-verdicts",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "four-layer-outcome-standards-weekly-review-verdicts",
+      "to": "knowledge-application-loop",
+      "relation": "supports"
+    },
+    {
+      "from": "independent-recheck-acceptance-iron-rule",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "independent-recheck-acceptance-iron-rule",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "independent-recheck-acceptance-iron-rule",
+      "to": "rfq-form-repair-key-event-acceptance",
+      "relation": "supports"
+    },
+    {
+      "from": "site-repair-acceptance-checklist-source-fix-principle",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "site-repair-acceptance-checklist-source-fix-principle",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "site-repair-acceptance-checklist-source-fix-principle",
+      "to": "site-rectification-five-points",
+      "relation": "supports"
+    },
+    {
+      "from": "four-layer-establishment-and-swap-standard",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "four-layer-establishment-and-swap-standard",
+      "to": "knowledge-application-loop",
+      "relation": "supports"
+    },
+    {
+      "from": "four-layer-establishment-and-swap-standard",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "cold-email-three-touch-screening",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "cold-email-three-touch-screening",
+      "to": "acquisition-system-sop",
+      "relation": "supports"
+    },
+    {
+      "from": "cold-email-three-touch-screening",
+      "to": "outreach-send-guard",
+      "relation": "supports"
+    },
+    {
+      "from": "silent-client-activation-followup-rhythm",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "silent-client-activation-followup-rhythm",
+      "to": "inquiry-scoring-sla",
+      "relation": "supports"
+    },
+    {
+      "from": "silent-client-activation-followup-rhythm",
+      "to": "cold-email-three-touch-screening",
+      "relation": "supports"
+    },
+    {
+      "from": "email-deliverability-pre-send-check",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "email-deliverability-pre-send-check",
+      "to": "outreach-send-guard",
+      "relation": "supports"
+    },
+    {
+      "from": "email-deliverability-pre-send-check",
+      "to": "cold-email-three-touch-screening",
+      "relation": "supports"
+    },
+    {
+      "from": "prospecting-social-mining-trade-records-lead-table",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "prospecting-social-mining-trade-records-lead-table",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "prospecting-social-mining-trade-records-lead-table",
+      "to": "acquisition-system-sop",
+      "relation": "supports"
+    },
+    {
+      "from": "prospecting-social-mining-trade-records-lead-table",
+      "to": "customer-background-check",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-rfq-flow-broken",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-rfq-flow-broken",
+      "to": "problem-clicks-no-inquiries",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-case-evidence-missing",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-case-evidence-missing",
+      "to": "problem-trust-evidence-overclaimed",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-content-published-without-material-pack",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-content-published-without-material-pack",
+      "to": "problem-thin-content-demand-gap",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-data-unchanged",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-data-unchanged",
+      "to": "problem-no-inquiries",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-four-layer-stalled-two-weeks",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-four-layer-stalled-two-weeks",
+      "to": "problem-data-unchanged",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-independent-recheck-skipped",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-independent-recheck-skipped",
+      "to": "problem-site-rectification-slogan",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-cache-plugin-security-update-blocked",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-cache-plugin-security-update-blocked",
+      "to": "problem-site-rectification-slogan",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-image-compression-blocked-by-invalid-key",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-image-compression-blocked-by-invalid-key",
+      "to": "problem-slow-mobile-pages",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-mobile-visual-qa-incomplete",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-mobile-visual-qa-incomplete",
+      "to": "problem-site-rectification-slogan",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-cold-email-no-reply-despite-deliverability",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-cold-email-no-reply-despite-deliverability",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-lead-duplicate-outreach",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-lead-duplicate-outreach",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-reactivation-hit-suppression-list",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-reactivation-hit-suppression-list",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-high-score-inquiry-delayed",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-high-score-inquiry-delayed",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-opportunity-stalled-last-activity",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-opportunity-stalled-last-activity",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-quotation-overwritten",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-quotation-overwritten",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-social-no-leads",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-no-leads",
+      "to": "problem-no-inquiries",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-background-unverified-as-absent",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-background-unverified-as-absent",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "content-six-step-method-material-pack-first",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "independent-recheck-acceptance-iron-rule",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "site-repair-acceptance-checklist-source-fix-principle",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-four-layer-stalled-two-weeks",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-independent-recheck-skipped",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "inquiry-scoring-response-sla",
+      "to": "inquiry-scoring-sla",
+      "relation": "supports"
+    },
+    {
+      "from": "opportunity-stall-pipeline-quotation-versioning",
+      "to": "quotation-versioning",
+      "relation": "supports"
+    },
+    {
+      "from": "opportunity-stall-pipeline-quotation-versioning",
+      "to": "inquiry-scoring-sla",
+      "relation": "supports"
+    },
+    {
+      "from": "handover-start-here",
+      "to": "goal-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-independent-recheck-skipped",
+      "to": "problem-measurement-not-trustworthy",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-reactivation-hit-suppression-list",
+      "to": "problem-outreach-send-guard",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-background-unverified-as-absent",
+      "to": "problem-customer-background-check",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-ads-before-ready",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-ads-before-ready",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-no-inquiries-four-dimensions",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-no-inquiries-four-dimensions",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-keyword-cannibalization",
+      "to": "problem-impressions-no-clicks",
       "relation": "causes"
     }
   ]
