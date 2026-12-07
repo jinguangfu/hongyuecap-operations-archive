@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:12:28.690358+00:00",
+  "generated_at": "2026-12-07T12:15:37.810841+00:00",
   "edges": [
     {
       "from": "goal-discovery",
@@ -2964,6 +2964,291 @@
     {
       "from": "problem-site-open-graph-output-baseline",
       "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "site-open-graph-remeasurement-served-vs-plugin",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-remeasurement-served-vs-plugin",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-remeasurement-served-vs-plugin",
+      "to": "open-graph-type-page-object-type",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-remeasurement-served-vs-plugin",
+      "to": "open-graph-required-four-optional-completeness",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-remeasurement-served-vs-plugin",
+      "to": "site-open-graph-output-baseline",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-served-head-plugin-head-mismatch",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-served-head-plugin-head-mismatch",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-served-head-plugin-head-mismatch",
+      "to": "problem-site-open-graph-output-baseline",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-served-head-plugin-head-mismatch",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "sample-ledger",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "sample-ledger",
+      "to": "inquiry-to-order",
+      "relation": "supports"
+    },
+    {
+      "from": "sample-ledger",
+      "to": "lead-qualification",
+      "relation": "supports"
+    },
+    {
+      "from": "payment-risk-check",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "payment-risk-check",
+      "to": "inquiry-to-order",
+      "relation": "supports"
+    },
+    {
+      "from": "payment-risk-check",
+      "to": "lc-expert",
+      "relation": "supports"
+    },
+    {
+      "from": "quotation-versioning",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "quotation-versioning",
+      "to": "inquiry-to-order",
+      "relation": "supports"
+    },
+    {
+      "from": "quotation-versioning",
+      "to": "lead-qualification",
+      "relation": "supports"
+    },
+    {
+      "from": "outreach-send-guard",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "outreach-send-guard",
+      "to": "acquisition-system-sop",
+      "relation": "supports"
+    },
+    {
+      "from": "inquiry-scoring-sla",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "inquiry-scoring-sla",
+      "to": "inquiry-to-order",
+      "relation": "supports"
+    },
+    {
+      "from": "inquiry-scoring-sla",
+      "to": "lead-qualification",
+      "relation": "supports"
+    },
+    {
+      "from": "customer-background-check",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "customer-background-check",
+      "to": "lead-qualification",
+      "relation": "supports"
+    },
+    {
+      "from": "customer-background-check",
+      "to": "inquiry-to-order",
+      "relation": "supports"
+    },
+    {
+      "from": "geo-ai-self-test-baseline",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "geo-ai-self-test-baseline",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "geo-ai-self-test-baseline",
+      "to": "ai-exposure-entity-solution-evidence",
+      "relation": "supports"
+    },
+    {
+      "from": "money-page-sprint",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "money-page-sprint",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "money-page-sprint",
+      "to": "organic-traffic-execution-order",
+      "relation": "supports"
+    },
+    {
+      "from": "cold-email-audit",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "cold-email-audit",
+      "to": "acquisition-system-sop",
+      "relation": "supports"
+    },
+    {
+      "from": "lc-expert",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "lc-expert",
+      "to": "payment-risk-check",
+      "relation": "supports"
+    },
+    {
+      "from": "lc-expert",
+      "to": "inquiry-to-order",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-sample-ledger",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-sample-ledger",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-payment-risk-check",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-payment-risk-check",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-quotation-versioning",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-quotation-versioning",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-outreach-send-guard",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-outreach-send-guard",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-inquiry-scoring-sla",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-inquiry-scoring-sla",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-customer-background-check",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-customer-background-check",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-geo-ai-self-test-baseline",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-geo-ai-self-test-baseline",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-money-page-sprint",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-money-page-sprint",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-cold-email-audit",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-cold-email-audit",
+      "to": "problem-inquiry-stalled",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-lc-expert",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-lc-expert",
+      "to": "problem-inquiry-stalled",
       "relation": "causes"
     }
   ]

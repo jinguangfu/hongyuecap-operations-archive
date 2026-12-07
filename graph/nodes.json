@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:12:28.685730+00:00",
+  "generated_at": "2026-12-07T12:15:37.797464+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1510,6 +1510,160 @@
       "id": "problem-site-open-graph-output-baseline",
       "type": "problem",
       "title": "非文章页输出文章类型、首页标题来源不一致导致分享对象分类失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "site-open-graph-remeasurement-served-vs-plugin",
+      "type": "knowledge",
+      "title": "本站 8 页开放图谱修复后复测：插件接口值与实际送达值不一致",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-served-head-plugin-head-mismatch",
+      "type": "problem",
+      "title": "插件接口值与实际送达值不一致导致复测误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "sample-ledger",
+      "type": "knowledge",
+      "title": "样品台账与成本核算",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "payment-risk-check",
+      "type": "knowledge",
+      "title": "接单前付款风控检查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "quotation-versioning",
+      "type": "knowledge",
+      "title": "报价版本化、十要素核对与守价打法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "outreach-send-guard",
+      "type": "knowledge",
+      "title": "发信前置校验、三级拒绝名单与客户白名单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "inquiry-scoring-sla",
+      "type": "knowledge",
+      "title": "询盘评分、十分钟分级与两小时过渡回复",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "customer-background-check",
+      "type": "knowledge",
+      "title": "客户背景调查与报价前五问核对",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "geo-ai-self-test-baseline",
+      "type": "knowledge",
+      "title": "生成式搜索四自测基线",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "money-page-sprint",
+      "type": "knowledge",
+      "title": "单变现页三十天集中冲刺",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "cold-email-audit",
+      "type": "knowledge",
+      "title": "开发信体检",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "lc-expert",
+      "type": "knowledge",
+      "title": "信用证审核",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-sample-ledger",
+      "type": "problem",
+      "title": "样品寄了不问结果、成本只算快递费导致免费口径越放越宽",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-payment-risk-check",
+      "type": "problem",
+      "title": "接单不看付款风控、定金盖不住弃货损失、信用证软条款直接接",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-quotation-versioning",
+      "type": "problem",
+      "title": "已发出报价直接改、改价无原因无存档、压价直接让价",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-outreach-send-guard",
+      "type": "problem",
+      "title": "开发信发前不核对、拒绝名单只有二元、已下单客户被开发打扰",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-inquiry-scoring-sla",
+      "type": "problem",
+      "title": "高分询盘没人先回、过渡回复当正式报价、未回复询盘没有跟进节奏",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-customer-background-check",
+      "type": "problem",
+      "title": "报价前没有核对客户、中间商当终端品牌、风险信号命中还报准确价",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-geo-ai-self-test-baseline",
+      "type": "problem",
+      "title": "搜索排名好就当人工智能会提到、单次提问下结论、批量生成内容灌水",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-money-page-sprint",
+      "type": "problem",
+      "title": "力量分散在多页、目标页排不进前三、改动当生效",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-cold-email-audit",
+      "type": "problem",
+      "title": "开发信事实没有来源、模板腔当正文、改完没有重审就发",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-lc-expert",
+      "type": "problem",
+      "title": "信用证软条款直接接、交单前不核不符点、三类依据混写",
       "status": "active",
       "version": 1
     }

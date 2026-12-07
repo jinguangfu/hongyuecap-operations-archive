@@ -421,6 +421,15 @@ graph TD
   POGBASE -.阻断.-> C
   POGBASE -.造成.-> POGTYPE
   POGBASE -.造成.-> P3
+  OGRE[本站 8 页开放图谱修复后复测：插件接口值与实际送达值不一致] --> S
+  OGRE --> C
+  OGRE --> OGTYPE
+  OGRE --> OGFULL
+  OGRE --> OGBASE
+  POGRE[插件接口值与实际送达值不一致导致复测误判] -.阻断.-> S
+  POGRE -.阻断.-> C
+  POGRE -.造成.-> POGBASE
+  POGRE -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
