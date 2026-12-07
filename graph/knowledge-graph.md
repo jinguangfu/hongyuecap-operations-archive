@@ -367,6 +367,15 @@ graph TD
   POGVID -.阻断.-> C
   POGVID -.造成.-> POGTYPE
   POGVID -.造成.-> P3
+  OGMUS[开放图谱音乐专属属性的适用边界] --> S
+  OGMUS --> C
+  OGMUS --> OGTYPE
+  OGMUS --> OGVID
+  OGMUS --> OGIMG
+  POGMUS[普通页输出音乐类取值或音乐专属属性导致分享对象分类失控] -.阻断.-> S
+  POGMUS -.阻断.-> C
+  POGMUS -.造成.-> POGTYPE
+  POGMUS -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

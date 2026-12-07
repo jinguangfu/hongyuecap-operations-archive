@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:27:43.328847+00:00",
+  "generated_at": "2026-12-07T09:56:27.467445+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1426,6 +1426,20 @@
       "id": "problem-open-graph-video-audio-object-properties",
       "type": "problem",
       "title": "普通页输出视频音频专属属性或视频对象页缺视频组导致分享卡片失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "open-graph-music-object-properties",
+      "type": "knowledge",
+      "title": "开放图谱音乐专属属性的适用边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-music-object-properties",
+      "type": "problem",
+      "title": "普通页输出音乐类取值或音乐专属属性导致分享对象分类失控",
       "status": "active",
       "version": 1
     }
