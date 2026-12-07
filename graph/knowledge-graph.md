@@ -440,11 +440,27 @@ graph TD
   POGDC -.阻断.-> C
   POGDC -.造成.-> POGRE
   POGDC -.造成.-> P3
+  OGLOC[定位覆盖 Yoast 值的代码：主题／WPCode 中 wpseo_* 过滤器与自定义输出的排查方法] --> S
+  OGLOC --> C
+  OGLOC --> OGTYPE
+  OGLOC --> OGFULL
+  OGLOC --> OGBASE
+  OGLOC --> OGRE
+  OGLOC --> OGDC
+  PYOAST[覆盖 Yoast 值的代码未定位：接口值与送达值持续不一致，修无处下手] -.阻断.-> S
+  PYOAST -.阻断.-> C
+  PYOAST -.造成.-> POGDC
+  PYOAST -.造成.-> P3
   OGDBG[官方调试器与响应头核实：分享回读的官方入口与登录要求] --> S
   OGDBG --> C
   OGDBG --> OGFULL
   OGDBG --> OGDC
   OGDBG --> OGBASE
+  OGHDR[本站 8 页开放图谱响应头实测：状态、内容类型与缓存层对照] --> S
+  OGHDR --> C
+  OGHDR --> OGFULL
+  OGHDR --> OGDC
+  OGHDR --> OGDBG
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
@@ -638,6 +654,36 @@ graph TD
   BFS --> Q
   PFEP[页面承诺不分固定交付与预期成果] -.阻断.-> Q
   PBFS[询价页只写流程不写分工] -.阻断.-> Q
+  TCX[三圈层找客扩池法] --> Q
+  PFU[精发跟进节奏、转介与发送时间窗] --> Q
+  SCB[发信熔断、退信处置与首发验收] --> Q
+  PSI[发信前置校验补项] --> Q
+  B2P[免费 B2B 平台背书清单与假询盘验真] --> S
+  B2P --> C
+  AQ4[文章质量四维、两轮自审与选题台账] --> S
+  AQ4 --> C
+  DMA[数据成熟度与暴跌报警] --> I
+  DMA --> S
+  DMA --> C
+  DMA --> Q
+  KWT[关键词三类分流] --> S
+  KWT --> C
+  NP7[新页第 7 天验收与流量双轨] --> I
+  NP7 --> S
+  NP7 --> C
+  IQD[询盘口径与去重] --> Q
+  PTCX[找客无扩池顺序] -.阻断.-> Q
+  PPFU[首封后无跟进节奏] -.阻断.-> Q
+  PSCB[发信无熔断无首发验收] -.阻断.-> Q
+  PPSI[发信前置校验缺补项] -.阻断.-> Q
+  PB2P[无 B2B 平台背书清单] -.阻断.-> S
+  PAQ4[文章质量未审就发布] -.阻断.-> C
+  PDMA[未成熟数据当结论] -.阻断.-> S
+  PDMA -.造成.-> PVOL
+  PKWT[关键词不分流] -.阻断.-> C
+  PNP7[新页无第 7 天验收] -.阻断.-> S
+  PIQD[询盘重复计数] -.阻断.-> Q
+  PIQD -.造成.-> PVOL
 ```
 
 机器可读数据见 `nodes.json` 和 `edges.json`。新增知识点时先加节点，再补关系，最后更新问题解决卡。

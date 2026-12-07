@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:43:33Z",
+  "generated_at": "2026-12-07T14:10:29Z",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -2000,6 +2000,167 @@
       "id": "official-debuggers-response-headers-share-readback",
       "type": "knowledge",
       "title": "官方调试器与响应头核实：分享回读的官方入口与登录要求",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "site-open-graph-eight-pages-response-headers",
+      "type": "knowledge",
+      "title": "本站 8 页开放图谱响应头实测：状态、内容类型与缓存层对照",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "yoast-filter-override-location-method",
+      "type": "knowledge",
+      "title": "定位覆盖 Yoast 值的代码：主题／WPCode 中 wpseo_* 过滤器与自定义输出的排查方法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-yoast-filter-override-not-located",
+      "type": "problem",
+      "title": "覆盖 Yoast 值的代码未定位：接口值与送达值持续不一致，修无处下手",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "three-circle-prospecting-expansion",
+      "type": "knowledge",
+      "title": "三圈层找客扩池法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "precision-followup-cadence-referral",
+      "type": "knowledge",
+      "title": "精发跟进节奏、转介与发送时间窗",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "send-circuit-breaker-bounce-handling",
+      "type": "knowledge",
+      "title": "发信熔断、退信处置与首发验收",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "pre-send-interception-additions",
+      "type": "knowledge",
+      "title": "发信前置校验补项",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "free-b2b-platform-endorsement-list",
+      "type": "knowledge",
+      "title": "免费 B2B 平台背书清单与假询盘验真",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "article-quality-four-dimensions",
+      "type": "knowledge",
+      "title": "文章质量四维、两轮自审与选题台账",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "data-maturity-drop-alarm",
+      "type": "knowledge",
+      "title": "数据成熟度与暴跌报警",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "keyword-three-way-triage",
+      "type": "knowledge",
+      "title": "关键词三类分流",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "new-page-day7-acceptance-dual-track",
+      "type": "knowledge",
+      "title": "新页第 7 天验收与流量双轨",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "inquiry-definition-dedup",
+      "type": "knowledge",
+      "title": "询盘口径与去重",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-prospecting-expansion-order",
+      "type": "problem",
+      "title": "找客无扩池顺序",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-followup-no-rhythm",
+      "type": "problem",
+      "title": "首封后无跟进节奏",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-send-circuit-breaker",
+      "type": "problem",
+      "title": "发信无熔断无首发验收",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-pre-send-interception-gaps",
+      "type": "problem",
+      "title": "发信前置校验缺补项",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-b2b-endorsement-list",
+      "type": "problem",
+      "title": "无 B2B 平台背书清单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-article-quality-unchecked",
+      "type": "problem",
+      "title": "文章质量未审就发布",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-immature-data-as-conclusion",
+      "type": "problem",
+      "title": "未成熟数据当结论",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-keywords-no-triage",
+      "type": "problem",
+      "title": "关键词不分流",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-new-page-no-day7-acceptance",
+      "type": "problem",
+      "title": "新页无第 7 天验收",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-inquiry-double-counted",
+      "type": "problem",
+      "title": "询盘重复计数",
       "status": "active",
       "version": 1
     }

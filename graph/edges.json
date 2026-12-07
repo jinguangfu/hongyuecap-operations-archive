@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:43:33Z",
+  "generated_at": "2026-12-07T14:10:29Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -3855,6 +3855,236 @@
       "from": "official-debuggers-response-headers-share-readback",
       "to": "site-open-graph-output-baseline",
       "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-eight-pages-response-headers",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-eight-pages-response-headers",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-eight-pages-response-headers",
+      "to": "open-graph-required-four-optional-completeness",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-eight-pages-response-headers",
+      "to": "site-open-graph-dual-source-root-cause",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-eight-pages-response-headers",
+      "to": "official-debuggers-response-headers-share-readback",
+      "relation": "supports"
+    },
+    {
+      "from": "yoast-filter-override-location-method",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "yoast-filter-override-location-method",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "yoast-filter-override-location-method",
+      "to": "open-graph-type-page-object-type",
+      "relation": "supports"
+    },
+    {
+      "from": "yoast-filter-override-location-method",
+      "to": "open-graph-required-four-optional-completeness",
+      "relation": "supports"
+    },
+    {
+      "from": "yoast-filter-override-location-method",
+      "to": "site-open-graph-output-baseline",
+      "relation": "supports"
+    },
+    {
+      "from": "yoast-filter-override-location-method",
+      "to": "site-open-graph-remeasurement-served-vs-plugin",
+      "relation": "supports"
+    },
+    {
+      "from": "yoast-filter-override-location-method",
+      "to": "site-open-graph-dual-source-root-cause",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-yoast-filter-override-not-located",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-yoast-filter-override-not-located",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-yoast-filter-override-not-located",
+      "to": "problem-dual-source-override-root-cause",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-yoast-filter-override-not-located",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "three-circle-prospecting-expansion",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "precision-followup-cadence-referral",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "send-circuit-breaker-bounce-handling",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "pre-send-interception-additions",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "free-b2b-platform-endorsement-list",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "free-b2b-platform-endorsement-list",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "article-quality-four-dimensions",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "article-quality-four-dimensions",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "data-maturity-drop-alarm",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "data-maturity-drop-alarm",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "data-maturity-drop-alarm",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "data-maturity-drop-alarm",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-three-way-triage",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-three-way-triage",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "new-page-day7-acceptance-dual-track",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "new-page-day7-acceptance-dual-track",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "new-page-day7-acceptance-dual-track",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "inquiry-definition-dedup",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-no-prospecting-expansion-order",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-followup-no-rhythm",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-no-send-circuit-breaker",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-pre-send-interception-gaps",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-no-b2b-endorsement-list",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-article-quality-unchecked",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-immature-data-as-conclusion",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-keywords-no-triage",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-new-page-no-day7-acceptance",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-inquiry-double-counted",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-inquiry-double-counted",
+      "to": "problem-volume-as-result",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-immature-data-as-conclusion",
+      "to": "problem-volume-as-result",
+      "relation": "causes"
     }
   ]
 }
