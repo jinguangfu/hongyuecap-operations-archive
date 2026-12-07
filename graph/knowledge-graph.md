@@ -403,6 +403,24 @@ graph TD
   POGPROF -.阻断.-> C
   POGPROF -.造成.-> POGTYPE
   POGPROF -.造成.-> P3
+  META[Meta 对象类型参考页补核] --> S
+  META --> C
+  META --> OGTYPE
+  META --> OGFULL
+  META --> OGART
+  PMETA[类型取值不在 Meta 对象类型参考清单内或照旧清单输出导致分享对象分类失控] -.阻断.-> S
+  PMETA -.阻断.-> C
+  PMETA -.造成.-> POGTYPE
+  PMETA -.造成.-> P3
+  OGBASE[本站重要页开放图谱输出基线实测] --> S
+  OGBASE --> C
+  OGBASE --> OGTYPE
+  OGBASE --> OGFULL
+  OGBASE --> META
+  POGBASE[非文章页输出文章类型、首页标题来源不一致导致分享对象分类失控] -.阻断.-> S
+  POGBASE -.阻断.-> C
+  POGBASE -.造成.-> POGTYPE
+  POGBASE -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

@@ -1498,6 +1498,20 @@
       "title": "类型取值不在 Meta 对象类型参考清单内或照旧清单输出导致分享对象分类失控",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "site-open-graph-output-baseline",
+      "type": "knowledge",
+      "title": "本站重要页开放图谱输出基线实测",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-site-open-graph-output-baseline",
+      "type": "problem",
+      "title": "非文章页输出文章类型、首页标题来源不一致导致分享对象分类失控",
+      "status": "active",
+      "version": 1
     }
   ]
 }
