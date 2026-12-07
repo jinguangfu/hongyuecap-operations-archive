@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:22:56Z",
+  "generated_at": "2026-12-07T13:38:02Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -3799,6 +3799,36 @@
     {
       "from": "problem-volume-as-result",
       "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "fixed-vs-expected-promise",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "fixed-vs-expected-promise",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "buyer-factory-responsibility-split",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "buyer-factory-responsibility-split",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-promise-no-fixed-vs-expected",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-inquiry-page-no-responsibility-split",
+      "to": "layer-inquiries",
       "relation": "blocks"
     }
   ]

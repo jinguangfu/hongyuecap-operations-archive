@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:22:56Z",
+  "generated_at": "2026-12-07T13:38:02Z",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1965,6 +1965,34 @@
       "id": "problem-volume-as-result",
       "type": "problem",
       "title": "产量当成绩、收录率掉仍加量",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "fixed-vs-expected-promise",
+      "type": "knowledge",
+      "title": "转化页承诺分栏：固定交付与预期成果",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "buyer-factory-responsibility-split",
+      "type": "knowledge",
+      "title": "询价页买卖双方分工对照",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-promise-no-fixed-vs-expected",
+      "type": "problem",
+      "title": "页面承诺不分固定交付与预期成果",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-inquiry-page-no-responsibility-split",
+      "type": "problem",
+      "title": "询价页只写流程不写分工",
       "status": "active",
       "version": 1
     }
