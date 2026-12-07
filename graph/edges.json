@@ -2875,6 +2875,51 @@
       "from": "problem-open-graph-profile-object-properties",
       "to": "problem-impressions-no-clicks",
       "relation": "causes"
+    },
+    {
+      "from": "meta-object-types-reference-check",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-object-types-reference-check",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-object-types-reference-check",
+      "to": "open-graph-type-page-object-type",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-object-types-reference-check",
+      "to": "open-graph-required-four-optional-completeness",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-object-types-reference-check",
+      "to": "open-graph-article-object-properties",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-meta-object-types-reference-check",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-meta-object-types-reference-check",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-meta-object-types-reference-check",
+      "to": "problem-open-graph-type-page-object-type",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-meta-object-types-reference-check",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
     }
   ]
 }

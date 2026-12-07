@@ -1484,6 +1484,20 @@
       "title": "非人物页输出个人资料专属属性或人物页缺名用户名导致分享对象事实失控",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "meta-object-types-reference-check",
+      "type": "knowledge",
+      "title": "Meta 对象类型参考页补核",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-meta-object-types-reference-check",
+      "type": "problem",
+      "title": "类型取值不在 Meta 对象类型参考清单内或照旧清单输出导致分享对象分类失控",
+      "status": "active",
+      "version": 1
     }
   ]
 }
