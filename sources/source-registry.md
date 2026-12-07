@@ -727,3 +727,9 @@
 - LinkedIn 官方帮助页“让网站可在 LinkedIn 上分享”：https://www.linkedin.com/help/linkedin/answer/a521928（采用：203 篇 2026 年 12 月 7 日已直接读回，四项标签须在源码里；本批交叉引用，99 篇 LinkedIn 四项必填候选升为已采用，不再以第三方转述为准）
 - 第三方图谱接口刷新指南：https://fastog.com/docs/force-facebook-open-graph-cache-refresh（候选核对：POST 图谱接口 scrape=true、应用访问令牌、缓存按页面网址键控、限流与排队去重的顺序；其称 Meta 文档有标准 24 小时重抓周期与调试器及程序化抓取流程，但端点形状与版本须以 Meta 现行官方文档为准，本页未从官方页读回，只作候选，不采用为本站验收依据）
 - 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
+
+## 持续研究第七十五批来源（2026-12-07）
+- Meta 分享指南英文原版主页面《A Guide to Sharing for Webmasters》：https://developers.facebook.com/documentation/sharing/webmasters（采用：2026 年 12 月 7 日 22:36 浏览器只读核查，未登录、未提交表单、未改设置；所给 /docs/sharing/webmasters/ 地址重定向至 /documentation/sharing/webmasters；页面更新 2026 年 6 月 30 日；全文检索“24”无匹配，无任何以小时或天计的更新周期表述；未提及图谱接口、scrape=true 或任何接口端点与参数；“测试您的标记”一节称调试器会触发对页面的抓取、可用调试器更新内容，并链接到“更新对象”页面；图片按网址缓存、换图须用新网址。99 篇 24 小时口径复核为不采用）
+- Meta 分享指南图片分页面《Images in Link Shares》：https://developers.facebook.com/documentation/sharing/webmasters/images/（采用：2026 年 12 月 7 日 22:36 浏览器只读核查，通过主页面左侧导航进入；页面更新 2026 年 6 月 30 日；全文检索“24”与“hour”均无匹配，无 24 小时更新周期或图片缓存时长表述；缓存相关表述只有两处——首次分享时爬虫抓取并缓存该网址的元数据、图片按网址缓存、换图须用新网址否则图片不更新；提到可用图谱接口编程式强制抓取预取页面元数据、也可用于更新内容图片，但未给出参数与端点形状，scrape=true 端点写法仍只作候选）
+- 第三方图谱接口刷新指南：https://fastog.com/docs/force-facebook-open-graph-cache-refresh（候选核对：POST 图谱接口 scrape=true、应用访问令牌、缓存按页面网址键控的顺序仍只作候选，本批官方页未读回端点形状，不采用为本站验收依据；其称 Meta 文档有标准 24 小时重抓周期的说法与本批英文原版两页全文检索结果冲突，不采用）
+- 本批未进入微信、小红书、知乎等平台原文，只核对官方文档和可打开的公开页面；未核实平台不写成没有内容。
