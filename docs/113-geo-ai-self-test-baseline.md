@@ -5,7 +5,7 @@
 ## 目标层与归类
 - 知识树位置：分支二“收录展示”为主枝，分支六“数据复盘”承接季度复测与提及率对比，分支三“内容运营”承接事实底座与内容重构；主干位置为被展示 → 被点击。对应问题卡：`cards/problem-solution/geo-ai-self-test-baseline.md`。
 - 目标层：被展示 → 被点击。人工智能曝光的企业画像与问答证据见 `docs/62-ai-exposure-entity-solution-evidence.md`，人工智能辅助流程见 `docs/40-ai-assisted-seo-workflow.md`，搜索运营见 `docs/07-seo-operations-sop.md`；本篇只处理四个自测的基线测量法，不立技能，不买排名、不买外链、不买付费露出。
-- 归类：收录展示、内容运营、数据复盘。
+- 归类：收录展示、内容运营、数据复盘。每周采购问题抽查见 `docs/132-geo-answer-weekly-check.md`（与本篇季度基线分工：季度量提及率，每周推动作）。
 - 采用等级：已采用（测量法，不立技能）。来源为公开外贸知识库中生成式搜索入门一篇的方法提炼，只读分析，未安装该仓库、未购买任何产品，按本站四层主干本地化；来源登记见 `sources/source-registry.md`。
 
 ## 核心判断

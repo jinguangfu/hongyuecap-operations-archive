@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:18:30Z",
+  "generated_at": "2026-12-07T13:22:56Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -3750,6 +3750,56 @@
       "from": "problem-dual-source-override-root-cause",
       "to": "problem-impressions-no-clicks",
       "relation": "causes"
+    },
+    {
+      "from": "evidence-graded-writing",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence-graded-writing",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "geo-answer-check",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "geo-answer-check",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "weekly-sprint-caps",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "weekly-sprint-caps",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-evidence-ungraded-writing",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-old-page-rank-4-20-unrewritten",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-geo-never-mentioned-unchecked",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-volume-as-result",
+      "to": "layer-indexed",
+      "relation": "blocks"
     }
   ]
 }

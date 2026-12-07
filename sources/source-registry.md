@@ -653,3 +653,8 @@
 - Facebook 分享调试器 https://developers.facebook.com/tools/debug/（未核实：需登录，未尝试、未绕过，不写成没有内容）
 - LinkedIn Post Inspector https://www.linkedin.com/post-inspector/（未核实：需登录，未尝试、未绕过，不写成没有内容）
 - 本批未进入微信、小红书、知乎等平台原文，只核对本站实测、官方文档与本库已采用规则；未核实平台不写成没有内容。方法边界：原始 head 以第三方校验器抓取为准，不是本机初始文档直接读回；直接 view-source 与开发者工具因另一浏览器占用拦截，只首页带随机参数版成功打开一次；本机直接请求本站返回空回复，复测不走本机直连；响应头未看到；覆盖代码位置、改写标题的内联脚本归属与首页图片宽 504 错误来源未确认；页面在调查期间被持续编辑，复测须重新注明抓取时间；规范网址一致性未在本轮对照；作者与预计阅读时间标签只记录出现情况，不判定取值形式。
+
+## 2026-12-07 外部项目 trade-ai-skills 方法挂载批次来源（2026-12-07）
+- 公开项目 Ethano628/trade-ai-skills（https://github.com/Ethano628/trade-ai-skills，MIT 许可，1 星，2 个提交，2026-11-08 创建；只读克隆深读，未安装、未运行任何代码）：trade-site-builder（11 步建站流程、上线前检查、事实库、页面结构、设计规则、英文文案、SEO 与结构化数据）、trade-site-ops（地基六件事、体检清单、关键词与主题地图、写作与事实卡、收录与站长后台、生成式搜索、外链与公关、询盘转化、周报月报模板）、adapters（国内 AI 用法）、docs（各家 AI 能力表与豆包实测）、examples（17 份示例，虚构竹制砧板示例文案未采用）、两个 Python 脚本 build_site.py 与 audit_static_site.py（只读安全审阅：全 Python 标准库、无联网、无 subprocess、无 eval/exec、无凭证处理；build_site.py 只写 --src/--out 目录，audit_static_site.py 只读文件只打印 Markdown；与 WordPress 站架构不匹配，本次不安装、不运行）。
+- 本站已装技能对照后提炼：事实卡证据分级（docs/131，新技能 evidence-graded-writing）、生成式搜索答案周抽查（docs/132，新技能 geo-answer-check）、每周冲刺产量上限与升降档（docs/133）；并入现有技能：b2b_site_content_publishing（条款块全站一份、每周产量上限与升降档）、blog-quality-audit（真实素材与证据 25 分补证据分级引用）、copy-editing（禁用说法清单）、inquiry-scoring-sla（询盘台账与有效无效判定）、docs/120 关键词页面规划表（选题六列门补三列）、category-page-design-standard（参考站对标法 G1–G4）。
+- 公开安全：本批文档不含买家邮箱、价格、银行信息、原始聊天截图、凭证、未公开的订单细节；价格、交期、认证、支出归 Kaneko，树上只记方法与流程边界，不写具体数字承诺。未核实内容：adapters 各家 AI 能力表多处“未核”、免费额度“未实测”，本站不用，不追核；日后若在国内 AI 平台开第二运营口须重新核查官方文档。

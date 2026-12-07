@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:18:30Z",
+  "generated_at": "2026-12-07T13:22:56Z",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1916,6 +1916,55 @@
       "id": "problem-dual-source-override-root-cause",
       "type": "problem",
       "title": "插件接口值与送达值不一致：前端过滤器覆盖了插件输出",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "evidence-graded-writing",
+      "type": "knowledge",
+      "title": "事实卡证据分级与老页改写快赢法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "geo-answer-check",
+      "type": "knowledge",
+      "title": "生成式搜索答案周抽查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "weekly-sprint-caps",
+      "type": "knowledge",
+      "title": "每周冲刺产量上限与升降档",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-evidence-ungraded-writing",
+      "type": "problem",
+      "title": "事实不分级就写稿",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-old-page-rank-4-20-unrewritten",
+      "type": "problem",
+      "title": "老页排 4–20 名无人改写",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-geo-never-mentioned-unchecked",
+      "type": "problem",
+      "title": "AI 答案从不提我们却无人抽查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-volume-as-result",
+      "type": "problem",
+      "title": "产量当成绩、收录率掉仍加量",
       "status": "active",
       "version": 1
     }
