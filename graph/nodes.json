@@ -2604,6 +2604,13 @@
       "title": "WY 是已装 WM 技能的上游旧名（1.0.0→1.0.2）",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "site-open-graph-override-located-hy-seo-fix",
+      "type": "knowledge",
+      "title": "本站 8 页开放图谱覆盖代码定位与送达值重测：HY SEO Fix 保留方向",
+      "status": "active",
+      "version": 1
     }
   ]
 }

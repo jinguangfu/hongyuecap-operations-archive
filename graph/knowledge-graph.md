@@ -461,6 +461,14 @@ graph TD
   OGHDR --> OGFULL
   OGHDR --> OGDC
   OGHDR --> OGDBG
+  OGLOC2[本站 8 页开放图谱覆盖代码定位与送达值重测：HY SEO Fix 保留方向] --> S
+  OGLOC2 --> C
+  OGLOC2 --> OGTYPE
+  OGLOC2 --> OGFULL
+  OGLOC2 --> OGBASE
+  OGLOC2 --> OGRE
+  OGLOC2 --> OGDC
+  OGLOC2 --> OGLOC
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

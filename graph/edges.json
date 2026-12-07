@@ -4590,6 +4590,46 @@
       "from": "wy-wm-lineage-upstream",
       "to": "upgrade-review",
       "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-override-located-hy-seo-fix",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-override-located-hy-seo-fix",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-override-located-hy-seo-fix",
+      "to": "open-graph-type-page-object-type",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-override-located-hy-seo-fix",
+      "to": "open-graph-required-four-optional-completeness",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-override-located-hy-seo-fix",
+      "to": "site-open-graph-output-baseline",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-override-located-hy-seo-fix",
+      "to": "site-open-graph-remeasurement-served-vs-plugin",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-override-located-hy-seo-fix",
+      "to": "site-open-graph-dual-source-root-cause",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-override-located-hy-seo-fix",
+      "to": "yoast-filter-override-location-method",
+      "relation": "supports"
     }
   ]
 }
