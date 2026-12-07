@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:18:54Z",
+  "generated_at": "2026-12-07T15:24:20Z",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -2315,6 +2315,293 @@
       "id": "problem-resubmit-already-indexed",
       "type": "problem",
       "title": "已收录的页反复提交，确认收录只看横幅漏判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "customs-bol-reverse-lookup",
+      "type": "knowledge",
+      "title": "海关提单反查：同行反查与已知客户尽调",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bol-reverse-lookup-blind",
+      "type": "problem",
+      "title": "同行反查无阈值、已知客户不尽调就开发",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "customs-pitfalls-thirteen-checklist",
+      "type": "knowledge",
+      "title": "海关数据避坑十三条与交付检查清单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-customs-pitfalls-unchecked",
+      "type": "problem",
+      "title": "海关名单不过避坑检查就开发",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "customs-evidence-translation",
+      "type": "knowledge",
+      "title": "海关证据转译与开发信来源禁令",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-customs-source-exposed",
+      "type": "problem",
+      "title": "开发信暴露海关数据来源",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "market-three-tier-tariff-screening",
+      "type": "knowledge",
+      "title": "市场三层分级与关税筛查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-market-size-without-tariff",
+      "type": "problem",
+      "title": "只看市场规模不看关税准入就建议进入",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bol-search-combination-hs-candidates",
+      "type": "knowledge",
+      "title": "提单检索组合与 HS 候选编码",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bol-search-single-keyword",
+      "type": "problem",
+      "title": "单一关键词检索提单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "customs-lead-scorecard-corrected",
+      "type": "knowledge",
+      "title": "海关提单线索专用评分卡（纠正版）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-customs-scorecard-false-zero",
+      "type": "problem",
+      "title": "无证据维度填低分淘汰线索",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "manual-export-handoff-consignee-masking",
+      "type": "knowledge",
+      "title": "手动导出交接与收货人遮蔽标记",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-export-blocked-invented-buyers",
+      "type": "problem",
+      "title": "导出受阻就编买家、遮蔽收货人当买家",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "sourcing-evidence-discipline",
+      "type": "knowledge",
+      "title": "供应商寻源证据纪律",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-supplier-claim-as-verified",
+      "type": "problem",
+      "title": "供应商自述当核实、二次线索当可询价",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "geo-audit-p0-p1-p2-llms",
+      "type": "knowledge",
+      "title": "GEO 审计清单 P0/P1/P2 与 llms.txt 执行方法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-geo-unchecked-llms-missing",
+      "type": "problem",
+      "title": "GEO 无审计、llms.txt 缺失",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "background-check-three-additions",
+      "type": "knowledge",
+      "title": "背调三增量：先查档、输入门、六段简报",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-background-check-duplicate",
+      "type": "problem",
+      "title": "背调重复建档、无输入门",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "icp-ideal-customer-profile",
+      "type": "knowledge",
+      "title": "理想客户画像 ICP：定义与字段",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-icp-profile",
+      "type": "problem",
+      "title": "找客没有理想客户画像",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "cross-channel-conversation-context",
+      "type": "knowledge",
+      "title": "跨渠道对话上下文归属与冲突规则",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-cross-channel-context-lost",
+      "type": "problem",
+      "title": "跨渠道对话上下文丢失、冲突自动覆盖",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "foreign-trade-market-research-five-steps",
+      "type": "knowledge",
+      "title": "目标国家与产品市场调研五步法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-market-research-no-sources",
+      "type": "problem",
+      "title": "市场调研无来源、数字靠估算",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "deep-research-orchestration-six-steps",
+      "type": "knowledge",
+      "title": "深度研究编排六步法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-deep-research-no-orchestration",
+      "type": "problem",
+      "title": "深度研究无编排、单来源结论",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "inquiry-reply-five-stalls-knowledge-boundary",
+      "type": "knowledge",
+      "title": "询盘回复：五类卡点与知识边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-inquiry-stall-unknown",
+      "type": "problem",
+      "title": "询盘卡点不明就催单、规格不全就报价",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "follow-up-reason-codes-recipes-today-list",
+      "type": "knowledge",
+      "title": "跟进原因编码、按次配方与今日清单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-follow-up-no-reason",
+      "type": "problem",
+      "title": "跟进无原因、无配方、无清单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "first-touch-decision-sheet-traceability",
+      "type": "knowledge",
+      "title": "首次触达决策单与动作溯源纪律",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-first-touch-no-decision",
+      "type": "problem",
+      "title": "首次触达无决策单、撞单退信说错话",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "on-demand-intel-query-method",
+      "type": "knowledge",
+      "title": "按需情报查询法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-daily-briefing-noise",
+      "type": "problem",
+      "title": "日报简报成噪音、情报无动作",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "site-three-disciplines",
+      "type": "knowledge",
+      "title": "站内三条纪律：单源事实、询盘先落库、占位 noindex",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-site-fact-three-versions",
+      "type": "problem",
+      "title": "站内同一事实三处不同、询盘丢失、占位被收录",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "archived-and-not-adopted-list",
+      "type": "knowledge",
+      "title": "封存与不采用清单：Reddit、短视频、人设专家、芯片类",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-archived-decisions-forgotten",
+      "type": "problem",
+      "title": "封存与不采用决定无清单、过后又翻出来",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "wy-wm-lineage-upstream",
+      "type": "knowledge",
+      "title": "WY 是已装 WM 技能的上游旧名（1.0.0→1.0.2）",
       "status": "active",
       "version": 1
     }

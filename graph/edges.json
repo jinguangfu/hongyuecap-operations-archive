@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:18:54Z",
+  "generated_at": "2026-12-07T15:24:20Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -4260,6 +4260,336 @@
       "from": "problem-resubmit-already-indexed",
       "to": "layer-indexed",
       "relation": "blocks"
+    },
+    {
+      "from": "customs-bol-reverse-lookup",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bol-reverse-lookup-blind",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "customs-pitfalls-thirteen-checklist",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-customs-pitfalls-unchecked",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "customs-pitfalls-thirteen-checklist",
+      "to": "customs-bol-reverse-lookup",
+      "relation": "supports"
+    },
+    {
+      "from": "customs-evidence-translation",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-customs-source-exposed",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "customs-evidence-translation",
+      "to": "customs-pitfalls-thirteen-checklist",
+      "relation": "supports"
+    },
+    {
+      "from": "market-three-tier-tariff-screening",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-market-size-without-tariff",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "bol-search-combination-hs-candidates",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bol-search-single-keyword",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "customs-lead-scorecard-corrected",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-customs-scorecard-false-zero",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "customs-lead-scorecard-corrected",
+      "to": "customs-bol-reverse-lookup",
+      "relation": "supports"
+    },
+    {
+      "from": "manual-export-handoff-consignee-masking",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-export-blocked-invented-buyers",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "sourcing-evidence-discipline",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-supplier-claim-as-verified",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "geo-audit-p0-p1-p2-llms",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "geo-audit-p0-p1-p2-llms",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-geo-unchecked-llms-missing",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-geo-unchecked-llms-missing",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "geo-audit-p0-p1-p2-llms",
+      "to": "geo-answer-check",
+      "relation": "supports"
+    },
+    {
+      "from": "background-check-three-additions",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-background-check-duplicate",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "background-check-three-additions",
+      "to": "customer-background-check",
+      "relation": "supports"
+    },
+    {
+      "from": "icp-ideal-customer-profile",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-no-icp-profile",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "icp-ideal-customer-profile",
+      "to": "background-check-data-states",
+      "relation": "supports"
+    },
+    {
+      "from": "cross-channel-conversation-context",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-cross-channel-context-lost",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "cross-channel-conversation-context",
+      "to": "conversation-review-six-modules",
+      "relation": "supports"
+    },
+    {
+      "from": "foreign-trade-market-research-five-steps",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-market-research-no-sources",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "deep-research-orchestration-six-steps",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "deep-research-orchestration-six-steps",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "deep-research-orchestration-six-steps",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "deep-research-orchestration-six-steps",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-deep-research-no-orchestration",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-deep-research-no-orchestration",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-deep-research-no-orchestration",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-deep-research-no-orchestration",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "inquiry-reply-five-stalls-knowledge-boundary",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-inquiry-stall-unknown",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "inquiry-reply-five-stalls-knowledge-boundary",
+      "to": "inquiry-scoring-sla",
+      "relation": "supports"
+    },
+    {
+      "from": "follow-up-reason-codes-recipes-today-list",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-follow-up-no-reason",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "follow-up-reason-codes-recipes-today-list",
+      "to": "stuck-buyer-three-types",
+      "relation": "supports"
+    },
+    {
+      "from": "first-touch-decision-sheet-traceability",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-first-touch-no-decision",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "first-touch-decision-sheet-traceability",
+      "to": "outreach-send-guard",
+      "relation": "supports"
+    },
+    {
+      "from": "on-demand-intel-query-method",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-daily-briefing-noise",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "site-three-disciplines",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-site-fact-three-versions",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "archived-and-not-adopted-list",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "archived-and-not-adopted-list",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "archived-and-not-adopted-list",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "archived-and-not-adopted-list",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-archived-decisions-forgotten",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-archived-decisions-forgotten",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-archived-decisions-forgotten",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-archived-decisions-forgotten",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "wy-wm-lineage-upstream",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "wy-wm-lineage-upstream",
+      "to": "upgrade-review",
+      "relation": "supports"
     }
   ]
 }
