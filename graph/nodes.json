@@ -1442,6 +1442,20 @@
       "title": "普通页输出音乐类取值或音乐专属属性导致分享对象分类失控",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "open-graph-article-object-properties",
+      "type": "knowledge",
+      "title": "开放图谱文章专属属性的适用边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-article-object-properties",
+      "type": "problem",
+      "title": "非文章页输出文章专属属性或文章页缺时间作者导致分享对象事实失控",
+      "status": "active",
+      "version": 1
     }
   ]
 }

@@ -376,6 +376,15 @@ graph TD
   POGMUS -.阻断.-> C
   POGMUS -.造成.-> POGTYPE
   POGMUS -.造成.-> P3
+  OGART[开放图谱文章专属属性的适用边界] --> S
+  OGART --> C
+  OGART --> OGTYPE
+  OGART --> OGFULL
+  OGART --> OGIMG
+  POGART[非文章页输出文章专属属性或文章页缺时间作者导致分享对象事实失控] -.阻断.-> S
+  POGART -.阻断.-> C
+  POGART -.造成.-> POGTYPE
+  POGART -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
