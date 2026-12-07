@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:38:02Z",
+  "generated_at": "2026-12-07T13:43:33Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -3830,6 +3830,31 @@
       "from": "problem-inquiry-page-no-responsibility-split",
       "to": "layer-inquiries",
       "relation": "blocks"
+    },
+    {
+      "from": "official-debuggers-response-headers-share-readback",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "official-debuggers-response-headers-share-readback",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "official-debuggers-response-headers-share-readback",
+      "to": "open-graph-required-four-optional-completeness",
+      "relation": "supports"
+    },
+    {
+      "from": "official-debuggers-response-headers-share-readback",
+      "to": "site-open-graph-dual-source-root-cause",
+      "relation": "supports"
+    },
+    {
+      "from": "official-debuggers-response-headers-share-readback",
+      "to": "site-open-graph-output-baseline",
+      "relation": "supports"
     }
   ]
 }

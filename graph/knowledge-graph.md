@@ -440,6 +440,11 @@ graph TD
   POGDC -.阻断.-> C
   POGDC -.造成.-> POGRE
   POGDC -.造成.-> P3
+  OGDBG[官方调试器与响应头核实：分享回读的官方入口与登录要求] --> S
+  OGDBG --> C
+  OGDBG --> OGFULL
+  OGDBG --> OGDC
+  OGDBG --> OGBASE
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

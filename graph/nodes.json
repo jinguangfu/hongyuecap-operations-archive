@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:38:02Z",
+  "generated_at": "2026-12-07T13:43:33Z",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1993,6 +1993,13 @@
       "id": "problem-inquiry-page-no-responsibility-split",
       "type": "problem",
       "title": "询价页只写流程不写分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "official-debuggers-response-headers-share-readback",
+      "type": "knowledge",
+      "title": "官方调试器与响应头核实：分享回读的官方入口与登录要求",
       "status": "active",
       "version": 1
     }
