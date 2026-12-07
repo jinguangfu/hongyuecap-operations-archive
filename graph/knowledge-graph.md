@@ -358,6 +358,15 @@ graph TD
   POGFULL -.阻断.-> C
   POGFULL -.造成.-> POGTITLE
   POGFULL -.造成.-> P3
+  OGVID[开放图谱视频与音频专属属性的适用边界] --> S
+  OGVID --> C
+  OGVID --> OGTYPE
+  OGVID --> OGIMG
+  OGVID --> VID
+  POGVID[普通页输出视频音频专属属性或视频对象页缺视频组导致分享卡片失控] -.阻断.-> S
+  POGVID -.阻断.-> C
+  POGVID -.造成.-> POGTYPE
+  POGVID -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

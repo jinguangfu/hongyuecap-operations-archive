@@ -1414,6 +1414,20 @@
       "title": "开放图谱必填四项缺项或推荐项缺失导致分享卡片失控",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "open-graph-video-audio-object-properties",
+      "type": "knowledge",
+      "title": "开放图谱视频与音频专属属性的适用边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-video-audio-object-properties",
+      "type": "problem",
+      "title": "普通页输出视频音频专属属性或视频对象页缺视频组导致分享卡片失控",
+      "status": "active",
+      "version": 1
     }
   ]
 }
