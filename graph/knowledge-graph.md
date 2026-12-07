@@ -394,6 +394,15 @@ graph TD
   POGBOOK -.阻断.-> C
   POGBOOK -.造成.-> POGTYPE
   POGBOOK -.造成.-> P3
+  OGPROF[开放图谱个人资料专属属性的适用边界] --> S
+  OGPROF --> C
+  OGPROF --> OGTYPE
+  OGPROF --> OGFULL
+  OGPROF --> OGIMG
+  POGPROF[非人物页输出个人资料专属属性或人物页缺名用户名导致分享对象事实失控] -.阻断.-> S
+  POGPROF -.阻断.-> C
+  POGPROF -.造成.-> POGTYPE
+  POGPROF -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
