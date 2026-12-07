@@ -340,6 +340,24 @@ graph TD
   PSCARDTITLE -.阻断.-> C
   PSCARDTITLE -.造成.-> POGTITLE
   PSCARDTITLE -.造成.-> P3
+  SCARDDESC[社交卡片描述与开放图谱描述的分工] --> S
+  SCARDDESC --> C
+  SCARDDESC --> SCARDTITLE
+  SCARDDESC --> SOCDESC
+  PSCARDDESC[社交卡片描述与开放图谱描述各写一套或靠顺序取舍导致分享卡片失控] -.阻断.-> S
+  PSCARDDESC -.阻断.-> C
+  PSCARDDESC -.造成.-> PSCARDTITLE
+  PSCARDDESC -.造成.-> P3
+  OGFULL[开放图谱必填四项与可选推荐项的整体完整性] --> S
+  OGFULL --> C
+  OGFULL --> OGTYPE
+  OGFULL --> OGURL
+  OGFULL --> OGIMG
+  OGFULL --> SCARDDESC
+  POGFULL[开放图谱必填四项缺项或推荐项缺失导致分享卡片失控] -.阻断.-> S
+  POGFULL -.阻断.-> C
+  POGFULL -.造成.-> POGTITLE
+  POGFULL -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

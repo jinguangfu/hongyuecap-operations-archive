@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:27:06.790858+00:00",
+  "generated_at": "2026-12-07T01:27:43.328847+00:00",
   "edges": [
     {
       "from": "goal-discovery",
@@ -2598,6 +2598,56 @@
     },
     {
       "from": "problem-social-card-description-open-graph-description",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "open-graph-required-four-optional-completeness",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-required-four-optional-completeness",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-required-four-optional-completeness",
+      "to": "open-graph-type-page-object-type",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-required-four-optional-completeness",
+      "to": "open-graph-url-vs-canonical",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-required-four-optional-completeness",
+      "to": "open-graph-image-preferred-image",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-required-four-optional-completeness",
+      "to": "social-card-description-open-graph-description",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-open-graph-required-four-optional-completeness",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-required-four-optional-completeness",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-required-four-optional-completeness",
+      "to": "problem-open-graph-title-vs-title-element",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-open-graph-required-four-optional-completeness",
       "to": "problem-impressions-no-clicks",
       "relation": "causes"
     }

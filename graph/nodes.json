@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:27:06.790858+00:00",
+  "generated_at": "2026-12-07T01:27:43.328847+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1398,6 +1398,20 @@
       "id": "problem-social-card-description-open-graph-description",
       "type": "problem",
       "title": "社交卡片描述与开放图谱描述各写一套或靠顺序取舍导致分享卡片失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "open-graph-required-four-optional-completeness",
+      "type": "knowledge",
+      "title": "开放图谱必填四项与可选推荐项的整体完整性",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-required-four-optional-completeness",
+      "type": "problem",
+      "title": "开放图谱必填四项缺项或推荐项缺失导致分享卡片失控",
       "status": "active",
       "version": 1
     }
