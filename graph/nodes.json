@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:48:16.801162+00:00",
+  "generated_at": "2026-12-06T20:27:06.790858+00:00",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1258,6 +1258,146 @@
       "id": "problem-title-element-duplicate-missing",
       "type": "problem",
       "title": "同一页标题元素重复、缺失或为空导致搜索标题失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "meta-description-duplicate-missing",
+      "type": "knowledge",
+      "title": "描述元素重复与缺失的处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-meta-description-duplicate-missing",
+      "type": "problem",
+      "title": "同一页描述元素重复、缺失或为空导致搜索摘要失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "social-description-vs-meta-description",
+      "type": "knowledge",
+      "title": "社交描述元素与标准描述元素的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-social-description-confused",
+      "type": "problem",
+      "title": "只写社交描述或只靠回退导致搜索摘要与分享卡片一头失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "open-graph-url-vs-canonical",
+      "type": "knowledge",
+      "title": "开放图谱网址与规范网址的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-url-vs-canonical",
+      "type": "problem",
+      "title": "开放图谱网址与规范网址不一致导致分享对象与搜索代表各走各的",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "open-graph-image-preferred-image",
+      "type": "knowledge",
+      "title": "开放图谱图片与页面首选图的承接",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-image-preferred-image",
+      "type": "problem",
+      "title": "开放图谱图片与页面首选图不一致导致分享卡片与搜索预览一头失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "social-card-image-open-graph-image",
+      "type": "knowledge",
+      "title": "社交卡片图片与开放图谱图片的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-social-card-image-open-graph-image",
+      "type": "problem",
+      "title": "社交卡片图片与开放图谱图片各指一张图或版式缺失导致分享卡片失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "open-graph-type-page-object-type",
+      "type": "knowledge",
+      "title": "开放图谱类型与页面对象类型的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-type-page-object-type",
+      "type": "problem",
+      "title": "开放图谱类型选错或与页面对象类型混用导致分享对象分类失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "open-graph-site-name-locale",
+      "type": "knowledge",
+      "title": "开放图谱站点名与语言区域字段的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-site-name-locale",
+      "type": "problem",
+      "title": "开放图谱站点名写成标题或语言区域与互指混用导致分享身份与语言失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "open-graph-title-vs-title-element",
+      "type": "knowledge",
+      "title": "开放图谱标题与页面标题元素的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-open-graph-title-vs-title-element",
+      "type": "problem",
+      "title": "开放图谱标题与标题元素混用导致搜索标题与分享卡片一头失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "social-card-title-open-graph-title",
+      "type": "knowledge",
+      "title": "社交卡片标题与开放图谱标题的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-social-card-title-open-graph-title",
+      "type": "problem",
+      "title": "社交卡片标题与开放图谱标题各写一套或靠顺序取舍导致分享卡片失控",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "social-card-description-open-graph-description",
+      "type": "knowledge",
+      "title": "社交卡片描述与开放图谱描述的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-social-card-description-open-graph-description",
+      "type": "problem",
+      "title": "社交卡片描述与开放图谱描述各写一套或靠顺序取舍导致分享卡片失控",
       "status": "active",
       "version": 1
     }

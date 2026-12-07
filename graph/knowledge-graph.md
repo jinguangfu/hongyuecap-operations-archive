@@ -269,6 +269,77 @@ graph TD
   PTITLEEL[同一页标题元素重复、缺失或为空导致搜索标题失控] -.阻断.-> S
   PTITLEEL -.阻断.-> C
   PTITLEEL -.造成.-> P3
+  DESCEL[描述元素重复与缺失的处置] --> S
+  DESCEL --> C
+  DESCEL --> TITLE
+  DESCEL --> REN
+  DESCEL --> TITLEEL
+  PDESCEL[同一页描述元素重复、缺失或为空导致搜索摘要失控] -.阻断.-> S
+  PDESCEL -.阻断.-> C
+  PDESCEL -.造成.-> P3
+  SOCDESC[社交描述元素与标准描述元素的分工] --> S
+  SOCDESC --> C
+  SOCDESC --> TITLE
+  SOCDESC --> DESCEL
+  SOCDESC --> TITLEEL
+  PSOCDESC[只写社交描述或只靠回退导致搜索摘要与分享卡片一头失控] -.阻断.-> S
+  PSOCDESC -.阻断.-> C
+  PSOCDESC -.造成.-> PDESCEL
+  PSOCDESC -.造成.-> P3
+  OGURL[开放图谱网址与规范网址的分工] --> S
+  OGURL --> C
+  OGURL --> SOCDESC
+  POGURL[开放图谱网址与规范网址不一致导致分享对象与搜索代表各走各的] -.阻断.-> S
+  POGURL -.阻断.-> C
+  POGURL -.造成.-> PSOCDESC
+  OGIMG[开放图谱图片与页面首选图的承接] --> S
+  OGIMG --> C
+  OGIMG --> OGURL
+  OGIMG --> IMG
+  POGIMG[开放图谱图片与页面首选图不一致导致分享卡片与搜索预览一头失控] -.阻断.-> S
+  POGIMG -.阻断.-> C
+  POGIMG -.造成.-> P6
+  POGIMG -.造成.-> P3
+  SCARDIMG[社交卡片图片与开放图谱图片的分工] --> S
+  SCARDIMG --> C
+  SCARDIMG --> OGIMG
+  SCARDIMG --> SOCDESC
+  PSCARDIMG[社交卡片图片与开放图谱图片各指一张图或版式缺失导致分享卡片失控] -.阻断.-> S
+  PSCARDIMG -.阻断.-> C
+  PSCARDIMG -.造成.-> POGIMG
+  PSCARDIMG -.造成.-> P3
+  OGTYPE[开放图谱类型与页面对象类型的分工] --> S
+  OGTYPE --> C
+  OGTYPE --> SCARDIMG
+  OGTYPE --> SD
+  POGTYPE[开放图谱类型选错或与页面对象类型混用导致分享对象分类失控] -.阻断.-> S
+  POGTYPE -.阻断.-> C
+  POGTYPE -.造成.-> PSCARDIMG
+  POGTYPE -.造成.-> P8
+  OGSITE[开放图谱站点名与语言区域字段的分工] --> S
+  OGSITE --> C
+  OGSITE --> OGTYPE
+  OGSITE --> LOC[多语言与人工智能搜索资格]
+  POGSITE[开放图谱站点名写成标题或语言区域与互指混用导致分享身份与语言失控] -.阻断.-> S
+  POGSITE -.阻断.-> C
+  POGSITE -.造成.-> POGTYPE
+  POGSITE -.造成.-> PWRONGLANG[买家看到错误语言版本]
+  OGTITLE[开放图谱标题与页面标题元素的分工] --> S
+  OGTITLE --> C
+  OGTITLE --> TITLEEL[标题元素重复与缺失的处置]
+  OGTITLE --> OGSITE
+  POGTITLE[开放图谱标题与标题元素混用导致搜索标题与分享卡片一头失控] -.阻断.-> S
+  POGTITLE -.阻断.-> C
+  POGTITLE -.造成.-> PTITLEEL[同一页标题元素重复、缺失或为空导致搜索标题失控]
+  POGTITLE -.造成.-> P3
+  SCARDTITLE[社交卡片标题与开放图谱标题的分工] --> S
+  SCARDTITLE --> C
+  SCARDTITLE --> OGTITLE
+  SCARDTITLE --> SCARDIMG
+  PSCARDTITLE[社交卡片标题与开放图谱标题各写一套或靠顺序取舍导致分享卡片失控] -.阻断.-> S
+  PSCARDTITLE -.阻断.-> C
+  PSCARDTITLE -.造成.-> POGTITLE
+  PSCARDTITLE -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:48:16.802799+00:00",
+  "generated_at": "2026-12-06T20:27:06.790858+00:00",
   "edges": [
     {
       "from": "goal-discovery",
@@ -2203,6 +2203,401 @@
     },
     {
       "from": "problem-title-element-duplicate-missing",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "meta-description-duplicate-missing",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-description-duplicate-missing",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-description-duplicate-missing",
+      "to": "title-description-ctr",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-description-duplicate-missing",
+      "to": "rendering-resource-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-description-duplicate-missing",
+      "to": "title-element-duplicate-missing",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-meta-description-duplicate-missing",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-meta-description-duplicate-missing",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-meta-description-duplicate-missing",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "social-description-vs-meta-description",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "social-description-vs-meta-description",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "social-description-vs-meta-description",
+      "to": "title-description-ctr",
+      "relation": "supports"
+    },
+    {
+      "from": "social-description-vs-meta-description",
+      "to": "meta-description-duplicate-missing",
+      "relation": "supports"
+    },
+    {
+      "from": "social-description-vs-meta-description",
+      "to": "title-element-duplicate-missing",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-social-description-confused",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-description-confused",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-description-confused",
+      "to": "problem-meta-description-duplicate-missing",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-social-description-confused",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "open-graph-url-vs-canonical",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-url-vs-canonical",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-url-vs-canonical",
+      "to": "social-description-vs-meta-description",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-open-graph-url-vs-canonical",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-url-vs-canonical",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-url-vs-canonical",
+      "to": "problem-social-description-confused",
+      "relation": "causes"
+    },
+    {
+      "from": "open-graph-image-preferred-image",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-image-preferred-image",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-image-preferred-image",
+      "to": "image-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-image-preferred-image",
+      "to": "open-graph-url-vs-canonical",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-open-graph-image-preferred-image",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-image-preferred-image",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-image-preferred-image",
+      "to": "problem-images-not-discovered",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-open-graph-image-preferred-image",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "social-card-image-open-graph-image",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-image-open-graph-image",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-image-open-graph-image",
+      "to": "open-graph-image-preferred-image",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-image-open-graph-image",
+      "to": "social-description-vs-meta-description",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-social-card-image-open-graph-image",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-card-image-open-graph-image",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-card-image-open-graph-image",
+      "to": "problem-open-graph-image-preferred-image",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-social-card-image-open-graph-image",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "open-graph-type-page-object-type",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-type-page-object-type",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-type-page-object-type",
+      "to": "social-card-image-open-graph-image",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-type-page-object-type",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-open-graph-type-page-object-type",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-type-page-object-type",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-type-page-object-type",
+      "to": "problem-social-card-image-open-graph-image",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-open-graph-type-page-object-type",
+      "to": "problem-structured-data-ineligible",
+      "relation": "causes"
+    },
+    {
+      "from": "open-graph-site-name-locale",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-site-name-locale",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-site-name-locale",
+      "to": "open-graph-type-page-object-type",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-site-name-locale",
+      "to": "localization-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-open-graph-site-name-locale",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-site-name-locale",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-site-name-locale",
+      "to": "problem-open-graph-type-page-object-type",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-open-graph-site-name-locale",
+      "to": "problem-wrong-language-version",
+      "relation": "causes"
+    },
+    {
+      "from": "open-graph-title-vs-title-element",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-title-vs-title-element",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-title-vs-title-element",
+      "to": "title-element-duplicate-missing",
+      "relation": "supports"
+    },
+    {
+      "from": "open-graph-title-vs-title-element",
+      "to": "open-graph-site-name-locale",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-open-graph-title-vs-title-element",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-title-vs-title-element",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-open-graph-title-vs-title-element",
+      "to": "problem-title-element-duplicate-missing",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-open-graph-title-vs-title-element",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "social-card-title-open-graph-title",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-title-open-graph-title",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-title-open-graph-title",
+      "to": "open-graph-title-vs-title-element",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-title-open-graph-title",
+      "to": "social-card-image-open-graph-image",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-social-card-title-open-graph-title",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-card-title-open-graph-title",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-card-title-open-graph-title",
+      "to": "problem-open-graph-title-vs-title-element",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-social-card-title-open-graph-title",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "social-card-description-open-graph-description",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-description-open-graph-description",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-description-open-graph-description",
+      "to": "social-card-title-open-graph-title",
+      "relation": "supports"
+    },
+    {
+      "from": "social-card-description-open-graph-description",
+      "to": "social-description-vs-meta-description",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-social-card-description-open-graph-description",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-card-description-open-graph-description",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-social-card-description-open-graph-description",
+      "to": "problem-social-description-confused",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-social-card-description-open-graph-description",
       "to": "problem-impressions-no-clicks",
       "relation": "causes"
     }
