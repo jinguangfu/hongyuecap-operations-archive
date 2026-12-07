@@ -644,3 +644,12 @@
 - 本站已装技能的方法提炼：wm-skill（找客户、开发信、沉默激活、尽调）、ylsd-mailbox（发信前邮箱检查）、ylsd-site（官网投流体检）、ylsd-reply（回客户的信）、ylsd-keywords（产品词和搜索词）、comtrade-trade-statistics（贸易统计查询）、outreach-send-guard（发信前置校验）、inquiry-scoring-sla（询盘评分与渠道响应时限）、money-page-sprint（单变现页 30 天集中冲刺）、cold-email-audit（开发信体检）、quotation-versioning（报价版本化与金额纪律）、hs-customer-background-check（客户背景调查）、lc-expert（开源信用证审核）、knowledge_tree_maintenance（知识树维护）、b2b_site_content_publishing（内容发布）、blog-quality-audit（博客质量审计）。
 - 公开项目只读提炼（未安装应用本身）：001zxl/Foreign-Trade-Web-Development-Workbench（发信校验、询盘评分、报价版本化）、agent-repository（贸易统计查询纪律、阶段确认记录、产品准备规则）、yu787399-svg/tuoke-platform（客户白名单保护思路）、ihesheng/hs-open-skills（客户背调、信用证审核）、hitter211/waimao-crm-guide（样品台账、报价管理、黑名单分级、询盘管理、客户生命周期、客户背调、生成式搜索自测）。
 - 公开安全：本批文档不含买家邮箱、价格、银行信息、原始聊天截图、凭证、未公开的订单细节；只能本地留的知识（买家往来原文、线索表行、待定报价数字、发信体检测试地址与发送 IP、待 Kaneko 定的域名决策）记在交接入站文档的本地工作区地图里，不写进公开树。
+
+## 持续研究第六十八批来源（2026-12-07）
+- 本站 8 个重要页开放图谱双来源冲突根因排查与送达值重测（采用：2026 年 12 月 7 日 20:31 至 21:13 浏览器只读调查；插件值取自 Yoast SEO 头部接口（插件版本 v29.0），首页与制造商页 20:31 至 20:33 取数；送达值主证据为 W3C Nu Html Checker（showsource=yes）逐页读取的原始 head，8 页 21:07 至 21:13 抓取，opengraph.xyz 与 metatags.io 只作交叉核对；根因分三处判定：插件设置不成立为唯一根因、前端过滤器覆盖为最可能的主根因（高度可能、非绝对定论，具体代码位置未确认）、缓存部分成立非主根因；纠正上一批缺失判定为测量方法错误：opengraph.xyz 清单漏列开放图谱类型、语言区域、文章字段、图片宽高与类型、社交卡片标签与数据；送达类型全对、图片宽高与类型全页齐全、首页有社交卡片标题；Multipanel 图片调查期间已换为 5-panel 对比图，制造商页描述与修改时间调查期间被改过；共同待修按送达值口径重定）
+- Yoast 官方接口文档：https://developer.yoast.com/customization/apis/rest-api/（采用：get_head 接口为无头站点设计的只读接口，返回指定网址的 SEO 元数据（html、json、status 三项）；预制响应与原始响应都可被各标签 Presenter 的过滤器改写；Metadata API 可改写文档 head 里的元标签输出）
+- 第三方过滤器核对文章：https://techearl.com/wordpress-override-seo-title-meta-description（候选核对：wpseo_title 管标题元素、wpseo_metadesc 管标准描述、wpseo_opengraph_title 管开放图谱标题、wpseo_opengraph_desc 管开放图谱描述；插件接管标题与描述后，WordPress 核心的标题过滤器不再是最后决定者；结论已回 Yoast 官方接口文档核对）
+- W3C Nu Html Checker https://validator.w3.org/nu/（采用：本批读取 8 页原始 head 的方法，showsource=yes 逐页抓取；抓取报价页时曾触发 Cloudflare 验证，由机器人验证代理清除后重新打开，未改动网站）
+- Facebook 分享调试器 https://developers.facebook.com/tools/debug/（未核实：需登录，未尝试、未绕过，不写成没有内容）
+- LinkedIn Post Inspector https://www.linkedin.com/post-inspector/（未核实：需登录，未尝试、未绕过，不写成没有内容）
+- 本批未进入微信、小红书、知乎等平台原文，只核对本站实测、官方文档与本库已采用规则；未核实平台不写成没有内容。方法边界：原始 head 以第三方校验器抓取为准，不是本机初始文档直接读回；直接 view-source 与开发者工具因另一浏览器占用拦截，只首页带随机参数版成功打开一次；本机直接请求本站返回空回复，复测不走本机直连；响应头未看到；覆盖代码位置、改写标题的内联脚本归属与首页图片宽 504 错误来源未确认；页面在调查期间被持续编辑，复测须重新注明抓取时间；规范网址一致性未在本轮对照；作者与预计阅读时间标签只记录出现情况，不判定取值形式。

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:27:33Z",
+  "generated_at": "2026-12-07T13:18:30Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -3698,6 +3698,56 @@
     },
     {
       "from": "problem-keyword-cannibalization",
+      "to": "problem-impressions-no-clicks",
+      "relation": "causes"
+    },
+    {
+      "from": "site-open-graph-dual-source-root-cause",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-dual-source-root-cause",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-dual-source-root-cause",
+      "to": "open-graph-type-page-object-type",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-dual-source-root-cause",
+      "to": "open-graph-required-four-optional-completeness",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-dual-source-root-cause",
+      "to": "site-open-graph-output-baseline",
+      "relation": "supports"
+    },
+    {
+      "from": "site-open-graph-dual-source-root-cause",
+      "to": "site-open-graph-remeasurement-served-vs-plugin",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-dual-source-override-root-cause",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-dual-source-override-root-cause",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-dual-source-override-root-cause",
+      "to": "problem-served-head-plugin-head-mismatch",
+      "relation": "causes"
+    },
+    {
+      "from": "problem-dual-source-override-root-cause",
       "to": "problem-impressions-no-clicks",
       "relation": "causes"
     }

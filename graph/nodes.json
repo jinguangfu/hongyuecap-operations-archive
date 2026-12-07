@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:27:33Z",
+  "generated_at": "2026-12-07T13:18:30Z",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -1902,6 +1902,20 @@
       "id": "problem-no-inquiries-four-dimensions",
       "type": "problem",
       "title": "外贸独立站没有询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "site-open-graph-dual-source-root-cause",
+      "type": "knowledge",
+      "title": "本站 8 页开放图谱双来源冲突根因与送达值重测",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-dual-source-override-root-cause",
+      "type": "problem",
+      "title": "插件接口值与送达值不一致：前端过滤器覆盖了插件输出",
       "status": "active",
       "version": 1
     }

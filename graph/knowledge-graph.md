@@ -430,6 +430,16 @@ graph TD
   POGRE -.阻断.-> C
   POGRE -.造成.-> POGBASE
   POGRE -.造成.-> P3
+  OGDC[本站 8 页开放图谱双来源冲突根因与送达值重测] --> S
+  OGDC --> C
+  OGDC --> OGTYPE
+  OGDC --> OGFULL
+  OGDC --> OGBASE
+  OGDC --> OGRE
+  POGDC[插件接口值与送达值不一致：前端过滤器覆盖了插件输出] -.阻断.-> S
+  POGDC -.阻断.-> C
+  POGDC -.造成.-> POGRE
+  POGDC -.造成.-> P3
   AIEXP[人工智能曝光的企业画像、解决能力与问答证据] --> S
   AIEXP --> C
   AIEXP --> Q
