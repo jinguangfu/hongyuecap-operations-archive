@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:10:29Z",
+  "generated_at": "2026-12-07T14:18:54Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -4085,6 +4085,181 @@
       "from": "problem-immature-data-as-conclusion",
       "to": "problem-volume-as-result",
       "relation": "causes"
+    },
+    {
+      "from": "backup-restore-acceptance",
+      "to": "tech-health",
+      "relation": "supports"
+    },
+    {
+      "from": "backup-restore-acceptance",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "backup-restore-acceptance",
+      "to": "site-repair-acceptance-checklist-source-fix-principle",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-backup-never-restore-tested",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-backup-never-restore-tested",
+      "to": "site-repair-acceptance-checklist-source-fix-principle",
+      "relation": "blocks"
+    },
+    {
+      "from": "conversation-review-six-modules",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "conversation-review-six-modules",
+      "to": "inquiry-scoring-sla",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-conversation-never-reviewed",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "background-check-data-states",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "background-check-data-states",
+      "to": "customer-background-check",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-background-unlabeled-fields",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "inquiry-type-seven-way",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "inquiry-type-seven-way",
+      "to": "customer-background-check",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-inquiry-type-not-classified",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "stuck-buyer-three-types",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "stuck-buyer-three-types",
+      "to": "silent-client-activation-followup-rhythm",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-stuck-buyer-same-nudge",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "doubtful-buyer-identity-check",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "doubtful-buyer-identity-check",
+      "to": "customer-background-check",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-doubtful-buyer-full-pitch",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "buyer-message-five-step",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "buyer-message-five-step",
+      "to": "conversation-review-six-modules",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-buyer-message-misread",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "pre-send-recipient-verification",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "pre-send-recipient-verification",
+      "to": "outreach-send-guard",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-send-to-wrong-recipient",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "pre-publish-gate-slug-lock",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "pre-publish-gate-slug-lock",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-publish-without-gate",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "fact-source-numbering",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "fact-source-numbering",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-fact-without-source-number",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "gsc-submit-check-standard",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "gsc-submit-check-standard",
+      "to": "new-page-day7-acceptance-dual-track",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-resubmit-already-indexed",
+      "to": "layer-indexed",
+      "relation": "blocks"
     }
   ]
 }
