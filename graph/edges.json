@@ -9829,6 +9829,166 @@
       "from": "problem-meta-crawlers-preview-citation-training-misread",
       "to": "layer-impressions",
       "relation": "blocks"
+    },
+    {
+      "from": "common-crawl-ccbot-archive-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "common-crawl-ccbot-archive-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "common-crawl-ccbot-archive-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "common-crawl-ccbot-archive-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "common-crawl-ccbot-archive-boundaries",
+      "to": "meta-crawlers-preview-citation-training-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "common-crawl-ccbot-archive-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-common-crawl-ccbot-archive-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-common-crawl-ccbot-archive-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "amazon-crawlers-training-search-user-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "amazon-crawlers-training-search-user-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "amazon-crawlers-training-search-user-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "amazon-crawlers-training-search-user-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "amazon-crawlers-training-search-user-boundaries",
+      "to": "common-crawl-ccbot-archive-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "amazon-crawlers-training-search-user-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-amazon-crawlers-training-search-user-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-amazon-crawlers-training-search-user-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "cohere-crawler-official-list-empty-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "cohere-crawler-official-list-empty-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "cohere-crawler-official-list-empty-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "cohere-crawler-official-list-empty-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "cohere-crawler-official-list-empty-boundaries",
+      "to": "amazon-crawlers-training-search-user-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "cohere-crawler-official-list-empty-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-cohere-crawler-official-list-empty-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-cohere-crawler-official-list-empty-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "youbot-search-index-crawler-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "youbot-search-index-crawler-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "youbot-search-index-crawler-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "youbot-search-index-crawler-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "youbot-search-index-crawler-boundaries",
+      "to": "cohere-crawler-official-list-empty-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "youbot-search-index-crawler-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-youbot-search-index-crawler-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-youbot-search-index-crawler-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
     }
   ]
 }

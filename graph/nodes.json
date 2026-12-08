@@ -5032,6 +5032,62 @@
       "title": "把 Meta 五个爬虫当一个开关、为拒训练连带挡分享卡片与引用或靠抓取规则挡用户触发误判",
       "status": "active",
       "version": 1
+    },
+    {
+      "id": "common-crawl-ccbot-archive-boundaries",
+      "type": "knowledge",
+      "title": "Common Crawl 爬虫 CCBot 的 B2B 用法：它不是某家人工智能公司的爬虫，而是公开存档，挡它同时挡下游训练与搜索索引使用者",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-common-crawl-ccbot-archive-misread",
+      "type": "problem",
+      "title": "把 CCBot 当某家训练爬虫打包全挡、放行当进存档被引用或不核身份认冒充者误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "amazon-crawlers-training-search-user-boundaries",
+      "type": "knowledge",
+      "title": "亚马逊三个爬虫的 B2B 用法：训练看 Amazonbot，搜索出现看 Amzn-SearchBot，用户触发看 Amzn-User 且抓取规则可能管不住它",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-amazon-crawlers-training-search-user-misread",
+      "type": "problem",
+      "title": "把亚马逊三个爬虫当一个开关、为拒训练连带挡搜索出现或靠抓取规则挡用户触发误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "cohere-crawler-official-list-empty-boundaries",
+      "type": "knowledge",
+      "title": "Cohere 爬虫的 B2B 用法：官方目前没有训练爬虫名单，示例名 Coherebot 不是现行开关，第三方 cohere-ai 说法只作候选",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-cohere-crawler-official-list-empty-misread",
+      "type": "problem",
+      "title": "把第三方 cohere-ai 名单当官方训练爬虫、把示例名 Coherebot 当现行开关误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "youbot-search-index-crawler-boundaries",
+      "type": "knowledge",
+      "title": "You.com 爬虫 YouBot 的 B2B 用法：它是搜索索引爬虫不是训练开关，身份靠签名、反向域名与地址段三核对",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-youbot-search-index-crawler-misread",
+      "type": "problem",
+      "title": "把 YouBot 当训练爬虫挡掉、放行当保证引用或按自称标识开白名单误判",
+      "status": "active",
+      "version": 1
     }
   ]
 }
