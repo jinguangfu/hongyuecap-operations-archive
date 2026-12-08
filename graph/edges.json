@@ -1,5 +1,4 @@
 {
-  "generated_at": "2026-12-07T15:24:20Z",
   "edges": [
     {
       "from": "goal-discovery",
@@ -4630,6 +4629,5206 @@
       "from": "site-open-graph-override-located-hy-seo-fix",
       "to": "yoast-filter-override-location-method",
       "relation": "supports"
+    },
+    {
+      "from": "ftcs-product-profile-readiness-gate",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-product-profile-readiness-gate",
+      "to": "ftcs-keyword-expansion-five-dimensions",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-keyword-expansion-five-dimensions",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-keyword-expansion-five-dimensions",
+      "to": "ftcs-discovery-rounds-r1-r2-r3",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-discovery-rounds-r1-r2-r3",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-discovery-rounds-r1-r2-r3",
+      "to": "ftcs-lead-scoring-dedupe-six-dimensions",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-lead-scoring-dedupe-six-dimensions",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-lead-scoring-dedupe-six-dimensions",
+      "to": "ftcs-outreach-draft-1n-review-chain",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-outreach-draft-1n-review-chain",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-outreach-draft-1n-review-chain",
+      "to": "ftcs-hunter-enrichment-byok-gateway",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-hunter-enrichment-byok-gateway",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-hunter-enrichment-byok-gateway",
+      "to": "ftcs-outreach-draft-1n-review-chain",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-official-channel-cost-dataflow",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-official-channel-cost-dataflow",
+      "to": "upgrade-review",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-not-adopted-list",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "ftcs-not-adopted-list",
+      "to": "upgrade-review",
+      "relation": "supports"
+    },
+    {
+      "from": "one-sentence-lead-search-country-tactics",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "one-sentence-lead-search-country-tactics",
+      "to": "prospecting-social-mining-trade-records-lead-table",
+      "relation": "supports"
+    },
+    {
+      "from": "one-sentence-lead-search-country-tactics",
+      "to": "three-circle-prospecting-expansion",
+      "relation": "supports"
+    },
+    {
+      "from": "product-image-to-keywords-lead-search",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "product-image-to-keywords-lead-search",
+      "to": "one-sentence-lead-search-country-tactics",
+      "relation": "supports"
+    },
+    {
+      "from": "lead-qualification-source-grades-contact-priority",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "lead-qualification-source-grades-contact-priority",
+      "to": "background-check-three-additions",
+      "relation": "supports"
+    },
+    {
+      "from": "lead-qualification-source-grades-contact-priority",
+      "to": "customs-lead-scorecard-corrected",
+      "relation": "supports"
+    },
+    {
+      "from": "strict-mode-and-weak-lead-table",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "strict-mode-and-weak-lead-table",
+      "to": "lead-qualification-source-grades-contact-priority",
+      "relation": "supports"
+    },
+    {
+      "from": "batch-cold-email-drafts-greeting-rules",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "batch-cold-email-drafts-greeting-rules",
+      "to": "cold-email-three-touch-screening",
+      "relation": "supports"
+    },
+    {
+      "from": "batch-cold-email-drafts-greeting-rules",
+      "to": "outreach-send-guard",
+      "relation": "supports"
+    },
+    {
+      "from": "risky-scrape-refusal-script",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "risky-scrape-refusal-script",
+      "to": "prospecting-social-mining-trade-records-lead-table",
+      "relation": "supports"
+    },
+    {
+      "from": "risky-scrape-refusal-script",
+      "to": "outreach-send-guard",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-one-sentence-search-no-strategy",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-image-search-misread-as-reverse-image",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-lead-score-60-line-too-low",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-strict-mode-blocks-single-channel-leads",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-batch-email-read-as-bulk-send",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-risky-scrape-request-no-refusal",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-candidate-rule-scoring",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-search-candidates-unscored",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-candidate-rule-scoring",
+      "to": "customs-lead-scorecard-corrected",
+      "relation": "supports"
+    },
+    {
+      "from": "contact-status-grading",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-contact-status-not-graded",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "contact-status-grading",
+      "to": "background-check-data-states",
+      "relation": "supports"
+    },
+    {
+      "from": "crm-status-machine",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-crm-stages-coarse",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "crm-status-machine",
+      "to": "inquiry-scoring-sla",
+      "relation": "supports"
+    },
+    {
+      "from": "lead-development-acceptance-checks",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-outreach-without-acceptance-criteria",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "lead-development-acceptance-checks",
+      "to": "outreach-send-guard",
+      "relation": "supports"
+    },
+    {
+      "from": "dev-letter-citation-rule",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-dev-letter-asserts-buying-intent",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "dev-letter-citation-rule",
+      "to": "cold-email-three-touch-screening",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-market-search-matrix-domain-exclusion",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-market-search-matrix-domain-exclusion",
+      "to": "foreign-trade-market-research-five-steps",
+      "relation": "supports"
+    },
+    {
+      "from": "rule-engine-prefilter-price-inquiry",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "rule-engine-prefilter-price-inquiry",
+      "to": "keyword-market-search-matrix-domain-exclusion",
+      "relation": "supports"
+    },
+    {
+      "from": "distributor-not-low-intent-cap-buyer-roles",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "distributor-not-low-intent-cap-buyer-roles",
+      "to": "background-check-three-additions",
+      "relation": "supports"
+    },
+    {
+      "from": "recurrence-weighted-ranking-tiebreak",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "recurrence-weighted-ranking-tiebreak",
+      "to": "customs-lead-scorecard-corrected",
+      "relation": "supports"
+    },
+    {
+      "from": "lead-ledger-flags-follow-priority",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "lead-ledger-flags-follow-priority",
+      "to": "recurrence-weighted-ranking-tiebreak",
+      "relation": "supports"
+    },
+    {
+      "from": "market-language-map-spanish-latam-question-cta",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "market-language-map-spanish-latam-question-cta",
+      "to": "customs-evidence-translation",
+      "relation": "supports"
+    },
+    {
+      "from": "send-default-dry-run",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "send-default-dry-run",
+      "to": "first-touch-decision-sheet-traceability",
+      "relation": "supports"
+    },
+    {
+      "from": "b2b-buyer-discovery-not-adopted",
+      "to": "upgrade-review",
+      "relation": "supports"
+    },
+    {
+      "from": "b2b-buyer-discovery-not-adopted",
+      "to": "archived-and-not-adopted-list",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-boolean-search-generator",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-boolean-search-generator",
+      "to": "three-circle-prospecting-expansion",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-profile-conversion-checklist",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-outreach-spam-risk-check",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-outreach-spam-risk-check",
+      "to": "cold-email-audit",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-visitor-footprint-manual-pacer",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-linkedin-boolean-search-no-results",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-linkedin-profile-no-conversion",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-linkedin-outreach-spam-risk",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-linkedin-visitor-automation-risk",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "three-layer-search-market-presets",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-no-search-formula",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "three-layer-search-market-presets",
+      "to": "icp-ideal-customer-profile",
+      "relation": "supports"
+    },
+    {
+      "from": "rule-filter-zero-twelve-scoring",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-no-rule-filter-scoring",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "rule-filter-zero-twelve-scoring",
+      "to": "three-layer-search-market-presets",
+      "relation": "supports"
+    },
+    {
+      "from": "blue-ocean-market-scan",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-no-market-priority",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "blue-ocean-market-scan",
+      "to": "foreign-trade-market-research-five-steps",
+      "relation": "supports"
+    },
+    {
+      "from": "buyer-reply-twelve-categories",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-reply-unclassified",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "buyer-reply-twelve-categories",
+      "to": "precision-followup-cadence-referral",
+      "relation": "supports"
+    },
+    {
+      "from": "eight-stage-outreach-pipeline-approval-gate",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-pipeline-no-gate",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "eight-stage-outreach-pipeline-approval-gate",
+      "to": "outreach-send-guard",
+      "relation": "supports"
+    },
+    {
+      "from": "dossier-signals-domain-age-tech-stack-hiring",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-dossier-no-signals",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "dossier-signals-domain-age-tech-stack-hiring",
+      "to": "background-check-data-states",
+      "relation": "supports"
+    },
+    {
+      "from": "intent-monitor-signal-words",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-intent-unmonitored",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "intent-monitor-signal-words",
+      "to": "three-circle-prospecting-expansion",
+      "relation": "supports"
+    },
+    {
+      "from": "deliverability-dkim-selectors-dmarc-path",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-deliverability-unchecked",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "deliverability-dkim-selectors-dmarc-path",
+      "to": "email-deliverability-pre-send-check",
+      "relation": "supports"
+    },
+    {
+      "from": "dsh-waimao-not-adopted-red-lines",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-rejected-methods-readopted",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "dsh-waimao-not-adopted-red-lines",
+      "to": "archived-and-not-adopted-list",
+      "relation": "supports"
+    },
+    {
+      "from": "sending-domain-launch-checklist",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "cold-email-brief-six-fields",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "trade-map-market-selection",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "landing-page-self-check-trio",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "landing-page-self-check-trio",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "inquiry-ledger-next-action-failure-reason",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "visitor-identification-deferred",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "three-budget-acquisition-stacks",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "outbound-acquisition-funnel",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "deliverability-redlines-verified",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-sending-domain-not-ready",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-cold-email-no-brief",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-market-selection-no-trade-map",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-landing-page-leaks",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-inquiry-no-next-action",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-visitor-id-too-early",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-buy-tools-before-playbook",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-funnel-no-stage-owner",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-deliverability-redlines-ignored",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "deliverability-redlines-verified",
+      "to": "sending-domain-launch-checklist",
+      "relation": "supports"
+    },
+    {
+      "from": "trade-map-market-selection",
+      "to": "market-three-tier-tariff-screening",
+      "relation": "supports"
+    },
+    {
+      "from": "inquiry-ledger-next-action-failure-reason",
+      "to": "inquiry-scoring-sla",
+      "relation": "supports"
+    },
+    {
+      "from": "outbound-acquisition-funnel",
+      "to": "three-circle-prospecting-expansion",
+      "relation": "supports"
+    },
+    {
+      "from": "sending-domain-launch-checklist",
+      "to": "cold-email-audit",
+      "relation": "supports"
+    },
+    {
+      "from": "visitor-identification-deferred",
+      "to": "analytics-review",
+      "relation": "supports"
+    },
+    {
+      "from": "three-budget-acquisition-stacks",
+      "to": "three-circle-prospecting-expansion",
+      "relation": "supports"
+    },
+    {
+      "from": "cold-email-brief-six-fields",
+      "to": "cold-email-audit",
+      "relation": "supports"
+    },
+    {
+      "from": "content-signal-origin-effect",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "content-signal-origin-effect",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-content-signal-no-effect-channel",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "multilingual-hreflang-annotations",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "multilingual-hreflang-annotations",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "multilingual-hreflang-annotations",
+      "to": "open-graph-site-name-locale",
+      "relation": "supports"
+    },
+    {
+      "from": "multilingual-hreflang-annotations",
+      "to": "localization-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-hreflang-annotations-incomplete-or-conflicting",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-hreflang-annotations-incomplete-or-conflicting",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-performance-report-filtering-comparison-row-limits",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-performance-report-filtering-comparison-row-limits",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "search-performance-report-filtering-comparison-row-limits",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "search-performance-report-filtering-comparison-row-limits",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-performance-report-totals-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-performance-report-totals-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-links-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-links-report-reading-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-links-report-reading-boundaries",
+      "to": "backlink-screening-anchor-plan",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-links-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-links-report-sample-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-links-report-sample-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-core-web-vitals-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-core-web-vitals-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-core-web-vitals-report-reading-boundaries",
+      "to": "site-foundation-security",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-core-web-vitals-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-core-web-vitals-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-core-web-vitals-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-video-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-video-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-video-report-reading-boundaries",
+      "to": "video-files-watch-pages-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-video-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-video-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-video-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-video-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-video-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-video-rich-results-report-reading-boundaries",
+      "to": "search-console-video-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-video-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-video-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-video-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-unparsable-structured-data-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-unparsable-structured-data-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-unparsable-structured-data-report-reading-boundaries",
+      "to": "search-console-video-rich-results-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-unparsable-structured-data-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-unparsable-structured-data-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-unparsable-structured-data-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-breadcrumb-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-breadcrumb-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-breadcrumb-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-breadcrumb-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-breadcrumb-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-breadcrumb-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-faq-rich-results-retired",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-faq-rich-results-retired",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-faq-rich-results-retired",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-faq-rich-results-retired",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-faq-rich-results-report-retired",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-faq-rich-results-report-retired",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-merchant-listing-product-snippet-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-merchant-listing-product-snippet-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-merchant-listing-product-snippet-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-merchant-listing-product-snippet-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-merchant-listing-product-snippet-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-merchant-listing-product-snippet-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-review-snippet-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-review-snippet-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-review-snippet-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-review-snippet-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-review-snippet-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-review-snippet-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-event-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-event-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-event-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-event-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-event-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-event-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-dataset-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-dataset-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-dataset-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-dataset-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-dataset-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-dataset-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-manual-actions-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-manual-actions-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-manual-actions-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-manual-actions-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-manual-actions-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-manual-actions-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-security-issues-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-security-issues-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-security-issues-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-security-issues-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-security-issues-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-security-issues-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-discussion-forum-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-discussion-forum-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-discussion-forum-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-discussion-forum-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-discussion-forum-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-discussion-forum-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-profile-page-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-profile-page-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-profile-page-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-profile-page-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-profile-page-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-profile-page-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-qapage-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-qapage-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-qapage-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-qapage-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-qapage-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-qapage-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-education-qa-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-education-qa-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-education-qa-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-education-qa-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-education-qa-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-education-qa-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-hotel-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-hotel-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-hotel-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-hotel-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-hotel-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-hotel-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-image-metadata-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-image-metadata-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-image-metadata-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-image-metadata-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-image-metadata-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-image-metadata-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-job-posting-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-job-posting-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-job-posting-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-job-posting-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-job-posting-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-job-posting-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-math-solver-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-math-solver-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-math-solver-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-math-solver-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-math-solver-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-math-solver-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-practice-problems-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-practice-problems-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-practice-problems-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-practice-problems-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-practice-problems-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-practice-problems-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-recipe-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-recipe-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-recipe-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-recipe-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-recipe-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-recipe-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-subscribed-content-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-subscribed-content-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-subscribed-content-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-subscribed-content-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-subscribed-content-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-subscribed-content-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-vacation-rental-rich-results-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-vacation-rental-rich-results-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-vacation-rental-rich-results-report-reading-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-vacation-rental-rich-results-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-vacation-rental-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-vacation-rental-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-keyword-market-matrix-vs-noise",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-rule-engine-prefilter-price-inquiry",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-distributor-not-low-intent",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-recurrence-weighted-ranking",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-lead-ledger-flags-follow-priority",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-market-language-map-spanish-latam",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-send-default-dry-run",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-b2b-buyer-discovery-not-adopted",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "github-b2b-site-research",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "github-b2b-site-research",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "github-b2b-site-research",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "implementation-playbook",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "implementation-playbook",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "implementation-playbook",
+      "to": "upgrade-review",
+      "relation": "supports"
+    },
+    {
+      "from": "b2b-site-renovation-playbook",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "b2b-site-renovation-playbook",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "b2b-site-renovation-playbook",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "seo-operations-sop",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "seo-operations-sop",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "seo-operations-sop",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "acquisition-and-conversion-sop",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "acquisition-and-conversion-sop",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "acquisition-and-conversion-sop",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "continuous-research-map",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "continuous-research-map",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "continuous-research-map",
+      "to": "upgrade-review",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-howto-rich-results-report-retired",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-howto-rich-results-report-retired",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-howto-rich-results-report-retired",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-howto-rich-results-report-retired",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-howto-rich-results-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-howto-rich-results-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-retired-rich-result-history-retention-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-retired-rich-result-history-retention-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-retired-rich-result-history-retention-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-retired-rich-result-history-retention-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-retired-rich-result-history-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-retired-rich-result-history-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "google-search-faq-howto-presentation-live-test",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "google-search-faq-howto-presentation-live-test",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "google-search-faq-howto-presentation-live-test",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "google-search-faq-howto-presentation-live-test",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-google-faq-howto-presentation-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-google-faq-howto-presentation-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "bing-search-faq-presentation-live-test",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-search-faq-presentation-live-test",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-search-faq-presentation-live-test",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-search-faq-presentation-live-test",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bing-faq-presentation-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bing-faq-presentation-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-removals-tool-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-removals-tool-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-removals-tool-reading-boundaries",
+      "to": "page-deletion-404-soft404",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-removals-tool-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-removals-tool-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-removals-tool-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-message-center-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-message-center-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-message-center-reading-boundaries",
+      "to": "search-console-manual-actions-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-message-center-reading-boundaries",
+      "to": "search-console-security-issues-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-message-center-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-message-center-notifications-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-message-center-notifications-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-sitemaps-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-sitemaps-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-sitemaps-report-reading-boundaries",
+      "to": "sitemap-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-sitemaps-report-reading-boundaries",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-sitemaps-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-sitemaps-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-sitemaps-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "mobile-first-indexing",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "mobile-first-indexing",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "mobile-first-indexing",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "mobile-first-indexing",
+      "to": "rendering-resource-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "mobile-first-indexing",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-mobile-first-indexing-mismatch",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-mobile-first-indexing-mismatch",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "mobile-usability-report-retired",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "mobile-usability-report-retired",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "mobile-usability-report-retired",
+      "to": "mobile-first-indexing",
+      "relation": "supports"
+    },
+    {
+      "from": "mobile-usability-report-retired",
+      "to": "search-console-core-web-vitals-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "mobile-usability-report-retired",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-mobile-usability-report-retired",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-mobile-usability-report-retired",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "bing-url-inspection-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-url-inspection-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-url-inspection-reading-boundaries",
+      "to": "bing-search-faq-presentation-live-test",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-url-inspection-reading-boundaries",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-url-inspection-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bing-url-inspection-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bing-url-inspection-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "bing-search-performance-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-search-performance-reading-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-search-performance-reading-boundaries",
+      "to": "bing-url-inspection-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-search-performance-reading-boundaries",
+      "to": "search-performance-report-filtering-comparison-row-limits",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-search-performance-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bing-search-performance-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bing-search-performance-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "bing-backlinks-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-backlinks-report-reading-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-backlinks-report-reading-boundaries",
+      "to": "bing-url-inspection-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-backlinks-report-reading-boundaries",
+      "to": "backlink-screening-anchor-plan",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-backlinks-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bing-backlinks-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bing-backlinks-report-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "bing-sitemaps-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-sitemaps-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-sitemaps-report-reading-boundaries",
+      "to": "sitemap-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-sitemaps-report-reading-boundaries",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-sitemaps-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bing-sitemaps-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bing-sitemaps-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "bing-url-submission-indexnow-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-url-submission-indexnow-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-url-submission-indexnow-reading-boundaries",
+      "to": "bing-url-inspection-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-url-submission-indexnow-reading-boundaries",
+      "to": "bing-sitemaps-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-url-submission-indexnow-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bing-url-submission-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bing-url-submission-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "bing-indexnow-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-indexnow-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-indexnow-reading-boundaries",
+      "to": "bing-url-submission-indexnow-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-indexnow-reading-boundaries",
+      "to": "bing-url-inspection-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "bing-indexnow-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bing-indexnow-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bing-indexnow-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "wordpress-indexnow-plugin-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "wordpress-indexnow-plugin-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "wordpress-indexnow-plugin-reading-boundaries",
+      "to": "bing-indexnow-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "wordpress-indexnow-plugin-reading-boundaries",
+      "to": "bing-url-inspection-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "wordpress-indexnow-plugin-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-wordpress-indexnow-plugin-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-wordpress-indexnow-plugin-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "seo-plugin-indexnow-submission-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "seo-plugin-indexnow-submission-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "seo-plugin-indexnow-submission-reading-boundaries",
+      "to": "wordpress-indexnow-plugin-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "seo-plugin-indexnow-submission-reading-boundaries",
+      "to": "bing-indexnow-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "seo-plugin-indexnow-submission-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-seo-plugin-indexnow-submission-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-seo-plugin-indexnow-submission-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "keyword-page-strengthening-internal-link-paths",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-strengthening-internal-link-paths",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-strengthening-internal-link-paths",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-strengthening-internal-link-paths",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-strengthening-internal-link-paths",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-page-strengthening-internal-link-paths",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-keyword-page-strengthening-no-link-path",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-keyword-page-strengthening-no-link-path",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-keyword-page-strengthening-no-link-path",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "keyword-cannibalization-determination-handling",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-cannibalization-determination-handling",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-cannibalization-determination-handling",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-cannibalization-determination-handling",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-cannibalization-determination-handling",
+      "to": "keyword-page-strengthening-internal-link-paths",
+      "relation": "supports"
+    },
+    {
+      "from": "keyword-cannibalization-determination-handling",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-keyword-cannibalization-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-keyword-cannibalization-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-keyword-cannibalization-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "topic-cluster-internal-link-structure",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "topic-cluster-internal-link-structure",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "topic-cluster-internal-link-structure",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "topic-cluster-internal-link-structure",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "topic-cluster-internal-link-structure",
+      "to": "keyword-page-strengthening-internal-link-paths",
+      "relation": "supports"
+    },
+    {
+      "from": "topic-cluster-internal-link-structure",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "topic-cluster-internal-link-structure",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-topic-cluster-no-link-structure",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-topic-cluster-no-link-structure",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-topic-cluster-no-link-structure",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "first-strengthening-target-link-graph-baseline",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "first-strengthening-target-link-graph-baseline",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "first-strengthening-target-link-graph-baseline",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "first-strengthening-target-link-graph-baseline",
+      "to": "keyword-page-map",
+      "relation": "supports"
+    },
+    {
+      "from": "first-strengthening-target-link-graph-baseline",
+      "to": "keyword-page-strengthening-internal-link-paths",
+      "relation": "supports"
+    },
+    {
+      "from": "first-strengthening-target-link-graph-baseline",
+      "to": "topic-cluster-internal-link-structure",
+      "relation": "supports"
+    },
+    {
+      "from": "first-strengthening-target-link-graph-baseline",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "first-strengthening-target-link-graph-baseline",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-strengthening-target-no-link-graph-baseline",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-strengthening-target-no-link-graph-baseline",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-strengthening-target-no-link-graph-baseline",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-https-report-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-https-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-https-report-reading-boundaries",
+      "to": "https-certificate-crawl-errors",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-https-report-reading-boundaries",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-https-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-https-report-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-https-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "orphan-candidate-pages-verification",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "orphan-candidate-pages-verification",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "orphan-candidate-pages-verification",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "orphan-candidate-pages-verification",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "orphan-candidate-pages-verification",
+      "to": "first-strengthening-target-link-graph-baseline",
+      "relation": "supports"
+    },
+    {
+      "from": "orphan-candidate-pages-verification",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-orphan-candidates-not-verified",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-orphan-candidates-not-verified",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-orphan-candidates-not-verified",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-discover-performance-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-discover-performance-report-reading-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-discover-performance-report-reading-boundaries",
+      "to": "search-performance-report-filtering-comparison-row-limits",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-discover-performance-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-discover-performance-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-discover-performance-report-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-google-news-performance-report-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-google-news-performance-report-reading-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-google-news-performance-report-reading-boundaries",
+      "to": "search-performance-report-filtering-comparison-row-limits",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-google-news-performance-report-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-google-news-performance-report-reading-boundaries",
+      "to": "search-console-discover-performance-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-google-news-performance-report-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-google-news-performance-report-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-console-url-inspection-reading-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-url-inspection-reading-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-url-inspection-reading-boundaries",
+      "to": "page-indexing-report-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-url-inspection-reading-boundaries",
+      "to": "gsc-submit-check-standard",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-url-inspection-reading-boundaries",
+      "to": "canonical-consistency",
+      "relation": "supports"
+    },
+    {
+      "from": "search-console-url-inspection-reading-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-search-console-url-inspection-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-search-console-url-inspection-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-result-site-identity-favicon-site-name",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-result-site-identity-favicon-site-name",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "search-result-site-identity-favicon-site-name",
+      "to": "title-description-ctr",
+      "relation": "supports"
+    },
+    {
+      "from": "search-result-site-identity-favicon-site-name",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "search-result-site-identity-favicon-site-name",
+      "to": "open-graph-site-name-locale",
+      "relation": "supports"
+    },
+    {
+      "from": "search-result-site-identity-favicon-site-name",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-search-result-site-identity-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-search-result-site-identity-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "title-link-generation-sources-rewrite-triage",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "title-link-generation-sources-rewrite-triage",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "title-link-generation-sources-rewrite-triage",
+      "to": "title-description-ctr",
+      "relation": "supports"
+    },
+    {
+      "from": "title-link-generation-sources-rewrite-triage",
+      "to": "search-result-site-identity-favicon-site-name",
+      "relation": "supports"
+    },
+    {
+      "from": "title-link-generation-sources-rewrite-triage",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-title-link-rewrite-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-title-link-rewrite-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "sitelinks-automated-generation-removal-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "sitelinks-automated-generation-removal-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "sitelinks-automated-generation-removal-boundaries",
+      "to": "title-link-generation-sources-rewrite-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "sitelinks-automated-generation-removal-boundaries",
+      "to": "search-result-site-identity-favicon-site-name",
+      "relation": "supports"
+    },
+    {
+      "from": "sitelinks-automated-generation-removal-boundaries",
+      "to": "internal-links-canonical-orphan-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-sitelinks-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-sitelinks-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "byline-date-estimate-update-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "byline-date-estimate-update-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "byline-date-estimate-update-boundaries",
+      "to": "title-link-generation-sources-rewrite-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "byline-date-estimate-update-boundaries",
+      "to": "structured-data-eligibility",
+      "relation": "supports"
+    },
+    {
+      "from": "byline-date-estimate-update-boundaries",
+      "to": "sitemap-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-byline-date-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-byline-date-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "snippet-generation-suppression-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "snippet-generation-suppression-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "snippet-generation-suppression-boundaries",
+      "to": "title-description-ctr",
+      "relation": "supports"
+    },
+    {
+      "from": "snippet-generation-suppression-boundaries",
+      "to": "meta-description-duplicate-missing",
+      "relation": "supports"
+    },
+    {
+      "from": "snippet-generation-suppression-boundaries",
+      "to": "title-link-generation-sources-rewrite-triage",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-snippet-generation-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-snippet-generation-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "outbound-link-qualification-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "outbound-link-qualification-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "outbound-link-qualification-boundaries",
+      "to": "backlink-strategy",
+      "relation": "supports"
+    },
+    {
+      "from": "outbound-link-qualification-boundaries",
+      "to": "backlink-screening-anchor-plan",
+      "relation": "supports"
+    },
+    {
+      "from": "outbound-link-qualification-boundaries",
+      "to": "search-console-links-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "outbound-link-qualification-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-outbound-link-qualification-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-outbound-link-qualification-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "pinterest-b2b-organic-pin-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "pinterest-b2b-organic-pin-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "pinterest-b2b-organic-pin-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "pinterest-b2b-organic-pin-boundaries",
+      "to": "image-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "pinterest-b2b-organic-pin-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-pinterest-b2b-retail-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-pinterest-b2b-retail-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "youtube-b2b-longform-link-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "youtube-b2b-longform-link-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "youtube-b2b-longform-link-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "youtube-b2b-longform-link-boundaries",
+      "to": "short-video-inquiry-system",
+      "relation": "supports"
+    },
+    {
+      "from": "youtube-b2b-longform-link-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-youtube-b2b-views-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-youtube-b2b-views-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "tiktok-b2b-profile-link-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "tiktok-b2b-profile-link-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "tiktok-b2b-profile-link-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "tiktok-b2b-profile-link-boundaries",
+      "to": "short-video-inquiry-system",
+      "relation": "supports"
+    },
+    {
+      "from": "tiktok-b2b-profile-link-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-tiktok-b2b-views-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-tiktok-b2b-views-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "to": "cross-channel-conversation-context",
+      "relation": "supports"
+    },
+    {
+      "from": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-whatsapp-b2b-broadcast-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-whatsapp-b2b-broadcast-misread",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "instagram-b2b-profile-link-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "instagram-b2b-profile-link-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "instagram-b2b-profile-link-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "instagram-b2b-profile-link-boundaries",
+      "to": "short-video-inquiry-system",
+      "relation": "supports"
+    },
+    {
+      "from": "instagram-b2b-profile-link-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-instagram-b2b-views-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-instagram-b2b-views-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "facebook-b2b-page-link-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "facebook-b2b-page-link-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "facebook-b2b-page-link-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "facebook-b2b-page-link-boundaries",
+      "to": "instagram-b2b-profile-link-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "facebook-b2b-page-link-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-facebook-b2b-followers-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-facebook-b2b-followers-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "x-b2b-profile-link-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "x-b2b-profile-link-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "x-b2b-profile-link-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "x-b2b-profile-link-boundaries",
+      "to": "facebook-b2b-page-link-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "x-b2b-profile-link-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-x-b2b-views-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-x-b2b-views-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "threads-b2b-profile-link-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "threads-b2b-profile-link-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "threads-b2b-profile-link-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "threads-b2b-profile-link-boundaries",
+      "to": "instagram-b2b-profile-link-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "threads-b2b-profile-link-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-threads-b2b-views-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-threads-b2b-views-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "reddit-b2b-community-rule-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "reddit-b2b-community-rule-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "reddit-b2b-community-rule-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "reddit-b2b-community-rule-boundaries",
+      "to": "threads-b2b-profile-link-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "reddit-b2b-community-rule-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-reddit-b2b-promotion-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-reddit-b2b-promotion-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "quora-b2b-answer-disclosure-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "quora-b2b-answer-disclosure-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "quora-b2b-answer-disclosure-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "quora-b2b-answer-disclosure-boundaries",
+      "to": "reddit-b2b-community-rule-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "quora-b2b-answer-disclosure-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-quora-b2b-self-promotion-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-quora-b2b-self-promotion-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "linkedin-b2b-page-invitation-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-b2b-page-invitation-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-b2b-page-invitation-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-b2b-page-invitation-boundaries",
+      "to": "linkedin-profile-conversion-checklist",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-b2b-page-invitation-boundaries",
+      "to": "linkedin-outreach-spam-risk-check",
+      "relation": "supports"
+    },
+    {
+      "from": "linkedin-b2b-page-invitation-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-linkedin-b2b-invitation-promotion-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-linkedin-b2b-invitation-promotion-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "map-listing-eligibility-verification-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "map-listing-eligibility-verification-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "map-listing-eligibility-verification-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "map-listing-eligibility-verification-boundaries",
+      "to": "external-signals",
+      "relation": "supports"
+    },
+    {
+      "from": "map-listing-eligibility-verification-boundaries",
+      "to": "case-evidence",
+      "relation": "supports"
+    },
+    {
+      "from": "map-listing-eligibility-verification-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-map-listing-eligibility-verification-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-map-listing-eligibility-verification-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "guest-post-editorial-mention-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "guest-post-editorial-mention-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "guest-post-editorial-mention-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "guest-post-editorial-mention-boundaries",
+      "to": "outbound-link-qualification-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "guest-post-editorial-mention-boundaries",
+      "to": "backlink-screening-anchor-plan",
+      "relation": "supports"
+    },
+    {
+      "from": "guest-post-editorial-mention-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-guest-post-paid-link-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-guest-post-paid-link-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "podcast-b2b-show-notes-link-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "podcast-b2b-show-notes-link-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "podcast-b2b-show-notes-link-boundaries",
+      "to": "borrowed-authority-distribution",
+      "relation": "supports"
+    },
+    {
+      "from": "podcast-b2b-show-notes-link-boundaries",
+      "to": "youtube-b2b-longform-link-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "podcast-b2b-show-notes-link-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-podcast-listens-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-podcast-listens-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "directory-association-exhibitor-listing-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "directory-association-exhibitor-listing-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "directory-association-exhibitor-listing-boundaries",
+      "to": "backlink-screening-anchor-plan",
+      "relation": "supports"
+    },
+    {
+      "from": "directory-association-exhibitor-listing-boundaries",
+      "to": "free-b2b-platform-endorsement-list",
+      "relation": "supports"
+    },
+    {
+      "from": "directory-association-exhibitor-listing-boundaries",
+      "to": "guest-post-editorial-mention-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "directory-association-exhibitor-listing-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-directory-listing-count-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-directory-listing-count-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "search-ads-remarketing-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "search-ads-remarketing-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "search-ads-remarketing-boundaries",
+      "to": "keyword-research-detailed-decomposition",
+      "relation": "supports"
+    },
+    {
+      "from": "search-ads-remarketing-boundaries",
+      "to": "measurement-integrity",
+      "relation": "supports"
+    },
+    {
+      "from": "search-ads-remarketing-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-search-ads-clicks-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-search-ads-clicks-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "newsletter-subscription-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "newsletter-subscription-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "newsletter-subscription-boundaries",
+      "to": "cold-email-three-touch-screening",
+      "relation": "supports"
+    },
+    {
+      "from": "newsletter-subscription-boundaries",
+      "to": "email-deliverability-pre-send-check",
+      "relation": "supports"
+    },
+    {
+      "from": "newsletter-subscription-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-newsletter-list-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-newsletter-list-misread",
+      "to": "layer-inquiries",
+      "relation": "blocks"
+    },
+    {
+      "from": "live-qa-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "live-qa-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "live-qa-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "live-qa-boundaries",
+      "to": "youtube-b2b-longform-link-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "live-qa-boundaries",
+      "to": "linkedin-b2b-page-invitation-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "live-qa-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-live-qa-views-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-live-qa-views-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "free-product-listings-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "free-product-listings-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "free-product-listings-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "free-product-listings-boundaries",
+      "to": "search-console-merchant-listing-product-snippet-rich-results-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "free-product-listings-boundaries",
+      "to": "image-discovery",
+      "relation": "supports"
+    },
+    {
+      "from": "free-product-listings-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-free-product-listings-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-free-product-listings-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "apple-business-place-card-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "apple-business-place-card-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "apple-business-place-card-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "apple-business-place-card-boundaries",
+      "to": "map-listing-eligibility-verification-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "apple-business-place-card-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-apple-place-card-region-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-apple-place-card-region-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "longform-medium-substack-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "longform-medium-substack-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "longform-medium-substack-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "longform-medium-substack-boundaries",
+      "to": "guest-post-editorial-mention-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "longform-medium-substack-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-longform-repost-canonical-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-longform-repost-canonical-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "discord-community-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "discord-community-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "discord-community-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "discord-community-boundaries",
+      "to": "reddit-b2b-community-rule-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "discord-community-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-discord-discovery-spam-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-discord-discovery-spam-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "telegram-channel-group-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "telegram-channel-group-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "telegram-channel-group-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "telegram-channel-group-boundaries",
+      "to": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "telegram-channel-group-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-telegram-stranger-spam-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-telegram-stranger-spam-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "line-official-account-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "line-official-account-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "line-official-account-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "line-official-account-boundaries",
+      "to": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "line-official-account-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-line-unverified-search-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-line-unverified-search-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "kakaotalk-channel-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "kakaotalk-channel-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "kakaotalk-channel-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "kakaotalk-channel-boundaries",
+      "to": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "kakaotalk-channel-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-kakao-channel-consent-certification-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-kakao-channel-consent-certification-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "zalo-official-account-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "zalo-official-account-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "zalo-official-account-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "zalo-official-account-boundaries",
+      "to": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "zalo-official-account-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-zalo-oa-eligibility-follower-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-zalo-oa-eligibility-follower-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "viber-business-account-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "viber-business-account-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "viber-business-account-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "viber-business-account-boundaries",
+      "to": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "viber-business-account-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-viber-bulk-outreach-subscriber-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-viber-bulk-outreach-subscriber-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "signal-b2b-username-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "signal-b2b-username-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "signal-b2b-username-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "signal-b2b-username-boundaries",
+      "to": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "signal-b2b-username-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-signal-username-profile-bulk-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-signal-username-profile-bulk-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "snapchat-public-profile-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "snapchat-public-profile-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "snapchat-public-profile-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "snapchat-public-profile-boundaries",
+      "to": "tiktok-b2b-profile-link-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "snapchat-public-profile-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-snapchat-public-profile-subscriber-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-snapchat-public-profile-subscriber-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "apple-messages-for-business-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "apple-messages-for-business-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "apple-messages-for-business-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "apple-messages-for-business-boundaries",
+      "to": "apple-business-place-card-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "apple-messages-for-business-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-apple-messages-for-business-msp-unsolicited-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-apple-messages-for-business-msp-unsolicited-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "bilibili-b2b-video-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "bilibili-b2b-video-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "bilibili-b2b-video-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "bilibili-b2b-video-boundaries",
+      "to": "youtube-b2b-longform-link-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "bilibili-b2b-video-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-bilibili-commercial-mass-repost-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-bilibili-commercial-mass-repost-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "douyin-b2b-video-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "douyin-b2b-video-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "douyin-b2b-video-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "douyin-b2b-video-boundaries",
+      "to": "bilibili-b2b-video-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "douyin-b2b-video-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-douyin-unauthorized-marketing-diversion-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-douyin-unauthorized-marketing-diversion-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "kuaishou-b2b-video-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "kuaishou-b2b-video-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "kuaishou-b2b-video-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "kuaishou-b2b-video-boundaries",
+      "to": "douyin-b2b-video-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "kuaishou-b2b-video-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-kuaishou-offsite-diversion-contact-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-kuaishou-offsite-diversion-contact-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "xiaohongshu-b2b-note-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "xiaohongshu-b2b-note-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "xiaohongshu-b2b-note-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "xiaohongshu-b2b-note-boundaries",
+      "to": "kuaishou-b2b-video-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "xiaohongshu-b2b-note-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-xiaohongshu-offsite-diversion-contact-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-xiaohongshu-offsite-diversion-contact-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "wechat-channels-b2b-video-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "wechat-channels-b2b-video-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "wechat-channels-b2b-video-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "wechat-channels-b2b-video-boundaries",
+      "to": "xiaohongshu-b2b-note-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "wechat-channels-b2b-video-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-wechat-channels-offsite-transaction-views-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-wechat-channels-offsite-transaction-views-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "wechat-official-account-b2b-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "wechat-official-account-b2b-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "wechat-official-account-b2b-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "wechat-official-account-b2b-boundaries",
+      "to": "wechat-channels-b2b-video-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "wechat-official-account-b2b-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-wechat-official-account-induced-follow-diversion-reads-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-wechat-official-account-induced-follow-diversion-reads-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "zhihu-b2b-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "zhihu-b2b-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "zhihu-b2b-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "zhihu-b2b-boundaries",
+      "to": "wechat-official-account-b2b-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "zhihu-b2b-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-zhihu-diversion-soft-ad-votes-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-zhihu-diversion-soft-ad-votes-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "messenger-b2b-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "messenger-b2b-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "messenger-b2b-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "messenger-b2b-boundaries",
+      "to": "zhihu-b2b-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "messenger-b2b-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-messenger-window-outside-promotion-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-messenger-window-outside-promotion-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "slack-b2b-connect-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "slack-b2b-connect-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "slack-b2b-connect-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "slack-b2b-connect-boundaries",
+      "to": "messenger-b2b-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "slack-b2b-connect-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-slack-connect-invite-spam-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-slack-connect-invite-spam-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "third-party-review-platform-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "third-party-review-platform-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "third-party-review-platform-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "third-party-review-platform-boundaries",
+      "to": "search-console-review-snippet-rich-results-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "third-party-review-platform-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-review-cherry-picking-incentive-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-review-cherry-picking-incentive-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "journalist-source-platform-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "journalist-source-platform-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "journalist-source-platform-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "journalist-source-platform-boundaries",
+      "to": "guest-post-editorial-mention-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "journalist-source-platform-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-journalist-source-ai-pitch-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-journalist-source-ai-pitch-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "wikipedia-wikidata-entity-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "wikipedia-wikidata-entity-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "wikipedia-wikidata-entity-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "wikipedia-wikidata-entity-boundaries",
+      "to": "journalist-source-platform-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "wikipedia-wikidata-entity-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-wikipedia-wikidata-self-created-entity-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-wikipedia-wikidata-self-created-entity-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "openstreetmap-shop-tagging-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "openstreetmap-shop-tagging-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "openstreetmap-shop-tagging-boundaries",
+      "to": "layer-inquiries",
+      "relation": "supports"
+    },
+    {
+      "from": "openstreetmap-shop-tagging-boundaries",
+      "to": "map-listing-eligibility-verification-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "openstreetmap-shop-tagging-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-openstreetmap-keyword-name-future-address-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-openstreetmap-keyword-name-future-address-misread",
+      "to": "layer-clicks",
+      "relation": "blocks"
+    },
+    {
+      "from": "yandex-webmaster-indexing-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "yandex-webmaster-indexing-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "yandex-webmaster-indexing-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "yandex-webmaster-indexing-boundaries",
+      "to": "bing-indexnow-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "yandex-webmaster-indexing-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-yandex-webmaster-added-not-indexed-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-yandex-webmaster-added-not-indexed-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "brave-search-indexing-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "brave-search-indexing-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "brave-search-indexing-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "brave-search-indexing-boundaries",
+      "to": "robots-txt-writing",
+      "relation": "supports"
+    },
+    {
+      "from": "brave-search-indexing-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-brave-search-refetch-submit-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-brave-search-refetch-submit-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "duckduckgo-bing-source-bot-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "duckduckgo-bing-source-bot-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "duckduckgo-bing-source-bot-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "duckduckgo-bing-source-bot-boundaries",
+      "to": "robots-txt-writing",
+      "relation": "supports"
+    },
+    {
+      "from": "duckduckgo-bing-source-bot-boundaries",
+      "to": "bing-sitemaps-report-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "duckduckgo-bing-source-bot-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-duckduckgo-bing-source-and-bot-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-duckduckgo-bing-source-and-bot-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "mojeek-independent-index-crawler-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "mojeek-independent-index-crawler-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "mojeek-independent-index-crawler-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "mojeek-independent-index-crawler-boundaries",
+      "to": "robots-txt-writing",
+      "relation": "supports"
+    },
+    {
+      "from": "mojeek-independent-index-crawler-boundaries",
+      "to": "duckduckgo-bing-source-bot-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "mojeek-independent-index-crawler-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-mojeek-manual-submit-and-crawler-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-mojeek-manual-submit-and-crawler-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "ecosia-three-provider-results-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "ecosia-three-provider-results-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "ecosia-three-provider-results-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "ecosia-three-provider-results-boundaries",
+      "to": "duckduckgo-bing-source-bot-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "ecosia-three-provider-results-boundaries",
+      "to": "mojeek-independent-index-crawler-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "ecosia-three-provider-results-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-ecosia-bing-only-and-provider-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-ecosia-bing-only-and-provider-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "qwant-own-index-qwantbot-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "qwant-own-index-qwantbot-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "qwant-own-index-qwantbot-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "qwant-own-index-qwantbot-boundaries",
+      "to": "ecosia-three-provider-results-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "qwant-own-index-qwantbot-boundaries",
+      "to": "mojeek-independent-index-crawler-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "qwant-own-index-qwantbot-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-qwant-bing-only-submit-bot-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-qwant-bing-only-submit-bot-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "startpage-google-bing-intermediary-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "startpage-google-bing-intermediary-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "startpage-google-bing-intermediary-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "startpage-google-bing-intermediary-boundaries",
+      "to": "duckduckgo-bing-source-bot-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "startpage-google-bing-intermediary-boundaries",
+      "to": "ecosia-three-provider-results-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "startpage-google-bing-intermediary-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-startpage-google-only-submit-removal-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-startpage-google-only-submit-removal-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "yep-dual-crawler-indexnow-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "yep-dual-crawler-indexnow-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "yep-dual-crawler-indexnow-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "yep-dual-crawler-indexnow-boundaries",
+      "to": "bing-indexnow-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "yep-dual-crawler-indexnow-boundaries",
+      "to": "qwant-own-index-qwantbot-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "yep-dual-crawler-indexnow-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-yep-block-one-crawler-submit-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-yep-block-one-crawler-submit-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "seznam-webmaster-indexnow-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "seznam-webmaster-indexnow-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "seznam-webmaster-indexnow-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "seznam-webmaster-indexnow-boundaries",
+      "to": "bing-indexnow-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "seznam-webmaster-indexnow-boundaries",
+      "to": "yep-dual-crawler-indexnow-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "seznam-webmaster-indexnow-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-seznam-indexnow-webmaster-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-seznam-indexnow-webmaster-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "naver-no-registration-collection-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "naver-no-registration-collection-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "naver-no-registration-collection-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "naver-no-registration-collection-boundaries",
+      "to": "seznam-webmaster-indexnow-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "naver-no-registration-collection-boundaries",
+      "to": "yandex-webmaster-indexing-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "naver-no-registration-collection-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-naver-no-registration-collection-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-naver-no-registration-collection-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "yahoo-bing-submit-slurp-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "yahoo-bing-submit-slurp-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "yahoo-bing-submit-slurp-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "yahoo-bing-submit-slurp-boundaries",
+      "to": "bing-url-submission-indexnow-reading-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "yahoo-bing-submit-slurp-boundaries",
+      "to": "duckduckgo-bing-source-bot-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "yahoo-bing-submit-slurp-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-yahoo-bing-submit-slurp-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-yahoo-bing-submit-slurp-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "baidu-spider-submit-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "baidu-spider-submit-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "baidu-spider-submit-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "baidu-spider-submit-boundaries",
+      "to": "naver-no-registration-collection-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "baidu-spider-submit-boundaries",
+      "to": "seznam-webmaster-indexnow-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "baidu-spider-submit-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-baidu-spider-submit-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-baidu-spider-submit-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "360-search-submit-spider-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "360-search-submit-spider-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "360-search-submit-spider-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "360-search-submit-spider-boundaries",
+      "to": "baidu-spider-submit-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "360-search-submit-spider-boundaries",
+      "to": "seznam-webmaster-indexnow-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "360-search-submit-spider-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-360-search-submit-spider-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-360-search-submit-spider-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "sogou-spider-submit-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "sogou-spider-submit-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "sogou-spider-submit-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "sogou-spider-submit-boundaries",
+      "to": "360-search-submit-spider-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "sogou-spider-submit-boundaries",
+      "to": "baidu-spider-submit-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "sogou-spider-submit-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-sogou-spider-submit-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-sogou-spider-submit-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "shenma-webmaster-sitemap-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "shenma-webmaster-sitemap-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "shenma-webmaster-sitemap-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "shenma-webmaster-sitemap-boundaries",
+      "to": "sogou-spider-submit-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "shenma-webmaster-sitemap-boundaries",
+      "to": "360-search-submit-spider-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "shenma-webmaster-sitemap-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-shenma-webmaster-sitemap-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-shenma-webmaster-sitemap-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "toutiao-search-sitemap-bytespider-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "toutiao-search-sitemap-bytespider-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "toutiao-search-sitemap-bytespider-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "toutiao-search-sitemap-bytespider-boundaries",
+      "to": "shenma-webmaster-sitemap-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "toutiao-search-sitemap-bytespider-boundaries",
+      "to": "sogou-spider-submit-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "toutiao-search-sitemap-bytespider-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-toutiao-search-sitemap-bytespider-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-toutiao-search-sitemap-bytespider-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "quark-search-no-webmaster-entry-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "quark-search-no-webmaster-entry-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "quark-search-no-webmaster-entry-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "quark-search-no-webmaster-entry-boundaries",
+      "to": "shenma-webmaster-sitemap-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "quark-search-no-webmaster-entry-boundaries",
+      "to": "toutiao-search-sitemap-bytespider-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "quark-search-no-webmaster-entry-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-quark-search-no-webmaster-entry-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-quark-search-no-webmaster-entry-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "openai-crawlers-search-training-user-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "openai-crawlers-search-training-user-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "openai-crawlers-search-training-user-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "openai-crawlers-search-training-user-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "openai-crawlers-search-training-user-boundaries",
+      "to": "content-signal-origin-effect",
+      "relation": "supports"
+    },
+    {
+      "from": "openai-crawlers-search-training-user-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-openai-crawlers-search-training-user-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-openai-crawlers-search-training-user-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "perplexity-crawlers-search-user-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "perplexity-crawlers-search-user-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "perplexity-crawlers-search-user-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "perplexity-crawlers-search-user-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "perplexity-crawlers-search-user-boundaries",
+      "to": "openai-crawlers-search-training-user-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "perplexity-crawlers-search-user-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-perplexity-crawlers-search-user-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-perplexity-crawlers-search-user-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "anthropic-crawlers-search-training-user-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "anthropic-crawlers-search-training-user-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "anthropic-crawlers-search-training-user-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "anthropic-crawlers-search-training-user-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "anthropic-crawlers-search-training-user-boundaries",
+      "to": "openai-crawlers-search-training-user-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "anthropic-crawlers-search-training-user-boundaries",
+      "to": "perplexity-crawlers-search-user-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "anthropic-crawlers-search-training-user-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-anthropic-crawlers-search-training-user-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-anthropic-crawlers-search-training-user-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "applebot-extended-training-search-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "applebot-extended-training-search-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "applebot-extended-training-search-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "applebot-extended-training-search-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "applebot-extended-training-search-boundaries",
+      "to": "anthropic-crawlers-search-training-user-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "applebot-extended-training-search-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-applebot-extended-training-search-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-applebot-extended-training-search-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
+    },
+    {
+      "from": "meta-crawlers-preview-citation-training-boundaries",
+      "to": "layer-indexed",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-crawlers-preview-citation-training-boundaries",
+      "to": "layer-impressions",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-crawlers-preview-citation-training-boundaries",
+      "to": "layer-clicks",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-crawlers-preview-citation-training-boundaries",
+      "to": "geo-audit-p0-p1-p2-llms",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-crawlers-preview-citation-training-boundaries",
+      "to": "applebot-extended-training-search-boundaries",
+      "relation": "supports"
+    },
+    {
+      "from": "meta-crawlers-preview-citation-training-boundaries",
+      "to": "four-layer-outcome-standards-weekly-review-verdicts",
+      "relation": "supports"
+    },
+    {
+      "from": "problem-meta-crawlers-preview-citation-training-misread",
+      "to": "layer-indexed",
+      "relation": "blocks"
+    },
+    {
+      "from": "problem-meta-crawlers-preview-citation-training-misread",
+      "to": "layer-impressions",
+      "relation": "blocks"
     }
   ]
 }

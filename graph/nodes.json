@@ -1,5 +1,4 @@
 {
-  "generated_at": "2026-12-07T15:24:20Z",
   "nodes": [
     {
       "id": "goal-discovery",
@@ -2609,6 +2608,2428 @@
       "id": "site-open-graph-override-located-hy-seo-fix",
       "type": "knowledge",
       "title": "本站 8 页开放图谱覆盖代码定位与送达值重测：HY SEO Fix 保留方向",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ftcs-product-profile-readiness-gate",
+      "type": "knowledge",
+      "title": "产品画像就绪度门",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ftcs-keyword-expansion-five-dimensions",
+      "type": "knowledge",
+      "title": "关键词五维扩展",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ftcs-discovery-rounds-r1-r2-r3",
+      "type": "knowledge",
+      "title": "多轮发现 R1/R2/R3",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ftcs-lead-scoring-dedupe-six-dimensions",
+      "type": "knowledge",
+      "title": "线索六维评分与域名去重",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ftcs-outreach-draft-1n-review-chain",
+      "type": "knowledge",
+      "title": "开发信 1+N 草稿与逐收件人审核",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ftcs-hunter-enrichment-byok-gateway",
+      "type": "knowledge",
+      "title": "Hunter 联系人补全：BYOK 与网关代调之变",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ftcs-official-channel-cost-dataflow",
+      "type": "knowledge",
+      "title": "官方通道费用与数据流结论",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ftcs-not-adopted-list",
+      "type": "knowledge",
+      "title": "FTCS 不采纳清单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "one-sentence-lead-search-country-tactics",
+      "type": "knowledge",
+      "title": "一句话找客户与国家搜索战术",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "product-image-to-keywords-lead-search",
+      "type": "knowledge",
+      "title": "产品图片找客户：图片转关键词与置信度标签",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "lead-qualification-source-grades-contact-priority",
+      "type": "knowledge",
+      "title": "线索质检：来源等级四级与联系人优先级 P0–P3",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "strict-mode-and-weak-lead-table",
+      "type": "knowledge",
+      "title": "严格模式与弱线索表",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "batch-cold-email-drafts-greeting-rules",
+      "type": "knowledge",
+      "title": "批量个性化开发信草稿分批与问候规则",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "risky-scrape-refusal-script",
+      "type": "knowledge",
+      "title": "风险抓取拒绝话术与合规边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-one-sentence-search-no-strategy",
+      "type": "problem",
+      "title": "一句话找客户无解析字段、无国家战术",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-image-search-misread-as-reverse-image",
+      "type": "problem",
+      "title": "误把图片找客户当以图搜图",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-lead-score-60-line-too-low",
+      "type": "problem",
+      "title": "60 分线低于本站 80 分线，放行弱线索",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-strict-mode-blocks-single-channel-leads",
+      "type": "problem",
+      "title": "严格模式默认开，挡掉单渠道真线索",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-batch-email-read-as-bulk-send",
+      "type": "problem",
+      "title": "草稿分批被读成批量群发",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-risky-scrape-request-no-refusal",
+      "type": "problem",
+      "title": "高风险抓取请求无拒绝话术，踩平台红线",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-candidate-rule-scoring",
+      "type": "knowledge",
+      "title": "搜索候选机械预评分与搜索词组合公式",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "contact-status-grading",
+      "type": "knowledge",
+      "title": "联系方式状态分级",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "crm-status-machine",
+      "type": "knowledge",
+      "title": "CRM 状态机八态与入池映射",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "lead-development-acceptance-checks",
+      "type": "knowledge",
+      "title": "开发九步验收与人工确认节点",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "dev-letter-citation-rule",
+      "type": "knowledge",
+      "title": "开发信引用规则",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-search-candidates-unscored",
+      "type": "problem",
+      "title": "搜索候选没评分，凭感觉先联系谁",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-contact-status-not-graded",
+      "type": "problem",
+      "title": "联系方式不分状态，电话当 WhatsApp 发",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-crm-stages-coarse",
+      "type": "problem",
+      "title": "跟进阶段太粗，停滞不知道卡在哪一步",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-outreach-without-acceptance-criteria",
+      "type": "problem",
+      "title": "开发任务无验收标准，发完不知道算不算完成",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-dev-letter-asserts-buying-intent",
+      "type": "problem",
+      "title": "开发信断言客户正在采购，无证据",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "keyword-market-search-matrix-domain-exclusion",
+      "type": "knowledge",
+      "title": "关键词×市场搜索矩阵与域名排除清单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "rule-engine-prefilter-price-inquiry",
+      "type": "knowledge",
+      "title": "规则引擎预筛十条与价格询盘识别",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "distributor-not-low-intent-cap-buyer-roles",
+      "type": "knowledge",
+      "title": "经销商不等同低意向与帽子买家角色分类",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "recurrence-weighted-ranking-tiebreak",
+      "type": "knowledge",
+      "title": "重复出现加权与复合排序（只作并列决胜）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "lead-ledger-flags-follow-priority",
+      "type": "knowledge",
+      "title": "线索台账：特殊标记与跟进优先级",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "market-language-map-spanish-latam-question-cta",
+      "type": "knowledge",
+      "title": "市场决定开发信语言：拉美西语映射与问句 CTA",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "send-default-dry-run",
+      "type": "knowledge",
+      "title": "发送调用默认 dry-run",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "b2b-buyer-discovery-not-adopted",
+      "type": "knowledge",
+      "title": "封存与不采用清单（b2b-buyer-discovery）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "linkedin-boolean-search-generator",
+      "type": "knowledge",
+      "title": "LinkedIn 布尔搜索生成器",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "linkedin-profile-conversion-checklist",
+      "type": "knowledge",
+      "title": "LinkedIn 档案转化自查清单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "linkedin-outreach-spam-risk-check",
+      "type": "knowledge",
+      "title": "LinkedIn 私信格式与垃圾风险机械检查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "linkedin-visitor-footprint-manual-pacer",
+      "type": "knowledge",
+      "title": "LinkedIn 访客足迹手动节拍器——已评估、不采用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-linkedin-boolean-search-no-results",
+      "type": "problem",
+      "title": "LinkedIn 直搜结果太杂筛不到采购决策人",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-linkedin-profile-no-conversion",
+      "type": "problem",
+      "title": "LinkedIn 档案看了就走不转化",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-linkedin-outreach-spam-risk",
+      "type": "problem",
+      "title": "LinkedIn 私信像群发模板被忽略",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-linkedin-visitor-automation-risk",
+      "type": "problem",
+      "title": "把访客节拍器当成访客挖掘用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "three-layer-search-market-presets",
+      "type": "knowledge",
+      "title": "三层搜索公式与市场预设",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "rule-filter-zero-twelve-scoring",
+      "type": "knowledge",
+      "title": "规则过滤清单与 0–12 评分分层",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "blue-ocean-market-scan",
+      "type": "knowledge",
+      "title": "蓝海选国扫描",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "buyer-reply-twelve-categories",
+      "type": "knowledge",
+      "title": "买家回复十二类分类（规则先行）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "eight-stage-outreach-pipeline-approval-gate",
+      "type": "knowledge",
+      "title": "八阶段外联管线与审批门（人工版）",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "dossier-signals-domain-age-tech-stack-hiring",
+      "type": "knowledge",
+      "title": "背调信号：域名年龄、技术栈、招聘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "intent-monitor-signal-words",
+      "type": "knowledge",
+      "title": "意图监控信号词与官网变化盯防",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "deliverability-dkim-selectors-dmarc-path",
+      "type": "knowledge",
+      "title": "送达率体检：DKIM 选择器与 DMARC 收紧路径",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "dsh-waimao-not-adopted-red-lines",
+      "type": "knowledge",
+      "title": "dsh-waimao 不采用项与红线对照",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-search-formula",
+      "type": "problem",
+      "title": "找客没有可直接用的搜索公式",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-rule-filter-scoring",
+      "type": "problem",
+      "title": "候选没有统一筛子与评分",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-no-market-priority",
+      "type": "problem",
+      "title": "几个国家市场先做哪个没有排法",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-reply-unclassified",
+      "type": "problem",
+      "title": "买家回信来了不知道是哪种",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-pipeline-no-gate",
+      "type": "problem",
+      "title": "外联没有阶段概念，改版文案直接发",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-dossier-no-signals",
+      "type": "problem",
+      "title": "背调缺三类快信号：域名年龄、技术栈、招聘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-intent-unmonitored",
+      "type": "problem",
+      "title": "目标客户官网变了不知道",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-deliverability-unchecked",
+      "type": "problem",
+      "title": "发信前不知道发信域名健不健康",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-rejected-methods-readopted",
+      "type": "problem",
+      "title": "审过否掉的做法没有清单",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "sending-domain-launch-checklist",
+      "type": "knowledge",
+      "title": "发件域名上线检查表",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "cold-email-brief-six-fields",
+      "type": "knowledge",
+      "title": "冷邮件 Brief 六格",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "trade-map-market-selection",
+      "type": "knowledge",
+      "title": "Trade Map 选市场",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "landing-page-self-check-trio",
+      "type": "knowledge",
+      "title": "询盘页自查三件套",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "inquiry-ledger-next-action-failure-reason",
+      "type": "knowledge",
+      "title": "询盘台账补字段：下一步动作与失败原因",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "visitor-identification-deferred",
+      "type": "knowledge",
+      "title": "访客识别暂缓",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "three-budget-acquisition-stacks",
+      "type": "knowledge",
+      "title": "三种预算获客栈",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "outbound-acquisition-funnel",
+      "type": "knowledge",
+      "title": "主动获客漏斗",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "deliverability-redlines-verified",
+      "type": "knowledge",
+      "title": "送达率红线核实",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-sending-domain-not-ready",
+      "type": "problem",
+      "title": "副域名未过上线检查表就发信",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-cold-email-no-brief",
+      "type": "problem",
+      "title": "写信前不填 Brief，价值句随手写",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-market-selection-no-trade-map",
+      "type": "problem",
+      "title": "只看市场规模不看 Trade Map/Comtrade 就定市场",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-landing-page-leaks",
+      "type": "problem",
+      "title": "落地页漏水不修就灌流量",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-inquiry-no-next-action",
+      "type": "problem",
+      "title": "询盘台账无下一步动作、无失败原因",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-visitor-id-too-early",
+      "type": "problem",
+      "title": "无流量就上访客识别",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-buy-tools-before-playbook",
+      "type": "problem",
+      "title": "先买工具后想流程",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-funnel-no-stage-owner",
+      "type": "problem",
+      "title": "漏斗四段无人负责",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-deliverability-redlines-ignored",
+      "type": "problem",
+      "title": "送达率红线当建议不执行",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "content-signal-origin-effect",
+      "type": "knowledge",
+      "title": "Content-Signal 来源与效力",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-content-signal-no-effect-channel",
+      "type": "problem",
+      "title": "Content-Signal 写了却无生效通道",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "multilingual-hreflang-annotations",
+      "type": "knowledge",
+      "title": "多语言互指的完整规则与错误处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-hreflang-annotations-incomplete-or-conflicting",
+      "type": "problem",
+      "title": "多语言互指缺回指或代码错误导致语言版本对应被忽略",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-performance-report-filtering-comparison-row-limits",
+      "type": "knowledge",
+      "title": "搜索效果报告的筛选、比较与行数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-performance-report-totals-misread",
+      "type": "problem",
+      "title": "搜索效果报告合计被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-links-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台链接报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-links-report-sample-misread",
+      "type": "problem",
+      "title": "链接报告样本被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-core-web-vitals-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台核心网页指标报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-core-web-vitals-report-misread",
+      "type": "problem",
+      "title": "核心网页指标报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-video-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台视频报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-video-report-misread",
+      "type": "problem",
+      "title": "视频报告合计被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-video-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "视频富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-video-rich-results-report-misread",
+      "type": "problem",
+      "title": "视频富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-unparsable-structured-data-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "不可解析结构化数据报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-unparsable-structured-data-report-misread",
+      "type": "problem",
+      "title": "不可解析结构化数据报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-breadcrumb-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "面包屑富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-breadcrumb-rich-results-report-misread",
+      "type": "problem",
+      "title": "面包屑富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-faq-rich-results-retired",
+      "type": "knowledge",
+      "title": "常见问题富媒体结果报告已停用与标记处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-faq-rich-results-report-retired",
+      "type": "problem",
+      "title": "常见问题富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-merchant-listing-product-snippet-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "商家展示与产品摘要富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-merchant-listing-product-snippet-rich-results-report-misread",
+      "type": "problem",
+      "title": "商家展示与产品摘要富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-review-snippet-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "评价摘要富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-review-snippet-rich-results-report-misread",
+      "type": "problem",
+      "title": "评价摘要富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-event-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "事件富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-event-rich-results-report-misread",
+      "type": "problem",
+      "title": "事件富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-dataset-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "数据集富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-dataset-rich-results-report-misread",
+      "type": "problem",
+      "title": "数据集富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-manual-actions-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "手动处置报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-manual-actions-report-misread",
+      "type": "problem",
+      "title": "手动处置报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-security-issues-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "安全问题报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-security-issues-report-misread",
+      "type": "problem",
+      "title": "安全问题报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-discussion-forum-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "讨论论坛富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-discussion-forum-rich-results-report-misread",
+      "type": "problem",
+      "title": "讨论论坛富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-profile-page-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "个人资料页富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-profile-page-rich-results-report-misread",
+      "type": "problem",
+      "title": "个人资料页富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-qapage-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "问答富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-qapage-rich-results-report-misread",
+      "type": "problem",
+      "title": "问答富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-education-qa-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "教育问答富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-education-qa-rich-results-report-misread",
+      "type": "problem",
+      "title": "教育问答富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-hotel-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "酒店富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-hotel-rich-results-report-misread",
+      "type": "problem",
+      "title": "酒店富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-image-metadata-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "图片元数据富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-image-metadata-rich-results-report-misread",
+      "type": "problem",
+      "title": "图片元数据富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-job-posting-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "职位发布富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-job-posting-rich-results-report-misread",
+      "type": "problem",
+      "title": "职位发布富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-math-solver-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "数学求解富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-math-solver-rich-results-report-misread",
+      "type": "problem",
+      "title": "数学求解富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-practice-problems-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "练习题富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-practice-problems-rich-results-report-misread",
+      "type": "problem",
+      "title": "练习题富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-recipe-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "食谱富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-recipe-rich-results-report-misread",
+      "type": "problem",
+      "title": "食谱富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-subscribed-content-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "订阅内容富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-subscribed-content-rich-results-report-misread",
+      "type": "problem",
+      "title": "订阅内容富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-vacation-rental-rich-results-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "度假租赁富媒体结果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-vacation-rental-rich-results-report-misread",
+      "type": "problem",
+      "title": "度假租赁富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-keyword-market-matrix-vs-noise",
+      "type": "problem",
+      "title": "一个词一国翻几十页，翻到的多是黄页和同行广告",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-rule-engine-prefilter-price-inquiry",
+      "type": "problem",
+      "title": "搜索结果不预筛，供应商推广页混进候选",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-distributor-not-low-intent",
+      "type": "problem",
+      "title": "把分销商当“不是真正买家”筛掉",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-recurrence-weighted-ranking",
+      "type": "problem",
+      "title": "两家公司总分相同，先跟进哪家没依据",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-lead-ledger-flags-follow-priority",
+      "type": "problem",
+      "title": "台账看不出哪行是价格询盘、哪行该先跟进",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-market-language-map-spanish-latam",
+      "type": "problem",
+      "title": "给拉美客户写英语信，回复率吃亏；写了西语又机翻腔",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-send-default-dry-run",
+      "type": "problem",
+      "title": "发送默认值不安全，一次误操作草稿就真发出去了",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-b2b-buyer-discovery-not-adopted",
+      "type": "problem",
+      "title": "获客工具仓库里有用的方法与不能用的做法混在一起",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "github-b2b-site-research",
+      "type": "knowledge",
+      "title": "GitHub B2B 独立站资料分析",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "implementation-playbook",
+      "type": "knowledge",
+      "title": "拆分后如何实现",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "b2b-site-renovation-playbook",
+      "type": "knowledge",
+      "title": "B2B 独立站装修实操手册",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "seo-operations-sop",
+      "type": "knowledge",
+      "title": "搜索运营实操流程",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "acquisition-and-conversion-sop",
+      "type": "knowledge",
+      "title": "获客与转化实操流程",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "continuous-research-map",
+      "type": "knowledge",
+      "title": "持续研究地图",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-howto-rich-results-report-retired",
+      "type": "knowledge",
+      "title": "操作指南富媒体结果报告已停用与标记处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-howto-rich-results-report-misread",
+      "type": "problem",
+      "title": "操作指南富媒体结果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-retired-rich-result-history-retention-boundaries",
+      "type": "knowledge",
+      "title": "停用富媒体结果的历史数据保留边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-retired-rich-result-history-misread",
+      "type": "problem",
+      "title": "停用富媒体结果历史数据被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "google-search-faq-howto-presentation-live-test",
+      "type": "knowledge",
+      "title": "谷歌搜索结果页 FAQ 与操作指南呈现形态实测",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-google-faq-howto-presentation-misread",
+      "type": "problem",
+      "title": "谷歌搜索结果页 FAQ 与操作指南呈现形态被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bing-search-faq-presentation-live-test",
+      "type": "knowledge",
+      "title": "必应搜索结果页 FAQ 呈现形态实测",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bing-faq-presentation-misread",
+      "type": "problem",
+      "title": "必应搜索结果页 FAQ 呈现形态被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-removals-tool-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台移除工具的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-removals-tool-misread",
+      "type": "problem",
+      "title": "移除工具被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-message-center-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台消息中心与通知的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-message-center-notifications-misread",
+      "type": "problem",
+      "title": "消息中心与通知被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-sitemaps-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台站点地图报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-sitemaps-report-misread",
+      "type": "problem",
+      "title": "站点地图报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "mobile-first-indexing",
+      "type": "knowledge",
+      "title": "移动优先索引与移动版等同性",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-mobile-first-indexing-mismatch",
+      "type": "problem",
+      "title": "移动版内容或标记少于桌面版导致收录与排名按移动版判定",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "mobile-usability-report-retired",
+      "type": "knowledge",
+      "title": "移动端可用性报告已停用与替代检查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-mobile-usability-report-retired",
+      "type": "problem",
+      "title": "还在找已停用的移动端可用性报告",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bing-url-inspection-reading-boundaries",
+      "type": "knowledge",
+      "title": "必应站长工具 URL 检查的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bing-url-inspection-misread",
+      "type": "problem",
+      "title": "必应站长工具 URL 检查被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bing-search-performance-reading-boundaries",
+      "type": "knowledge",
+      "title": "必应站长工具搜索效果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bing-search-performance-misread",
+      "type": "problem",
+      "title": "必应站长工具搜索效果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bing-backlinks-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "必应站长工具反向链接报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bing-backlinks-report-misread",
+      "type": "problem",
+      "title": "必应站长工具反向链接报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bing-sitemaps-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "必应站长工具站点地图报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bing-sitemaps-report-misread",
+      "type": "problem",
+      "title": "必应站长工具站点地图报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bing-url-submission-indexnow-reading-boundaries",
+      "type": "knowledge",
+      "title": "必应站长工具 URL 提交与 IndexNow 的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bing-url-submission-misread",
+      "type": "problem",
+      "title": "必应站长工具 URL 提交被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bing-indexnow-reading-boundaries",
+      "type": "knowledge",
+      "title": "必应 IndexNow 接入与读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bing-indexnow-misread",
+      "type": "problem",
+      "title": "必应 IndexNow 被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "wordpress-indexnow-plugin-reading-boundaries",
+      "type": "knowledge",
+      "title": "WordPress IndexNow 插件的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-wordpress-indexnow-plugin-misread",
+      "type": "problem",
+      "title": "WordPress IndexNow 插件被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "seo-plugin-indexnow-submission-reading-boundaries",
+      "type": "knowledge",
+      "title": "SEO 插件 IndexNow 提交行为的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-seo-plugin-indexnow-submission-misread",
+      "type": "problem",
+      "title": "SEO 插件 IndexNow 提交行为被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "keyword-page-strengthening-internal-link-paths",
+      "type": "knowledge",
+      "title": "关键词页加固与内链路径",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-keyword-page-strengthening-no-link-path",
+      "type": "problem",
+      "title": "关键词页加固只改文字、不补内链路径",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "keyword-cannibalization-determination-handling",
+      "type": "knowledge",
+      "title": "关键词蚕食判定与处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-keyword-cannibalization-misread",
+      "type": "problem",
+      "title": "关键词蚕食只看页数、不看意图与实际展示",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "topic-cluster-internal-link-structure",
+      "type": "knowledge",
+      "title": "词簇内链结构",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-topic-cluster-no-link-structure",
+      "type": "problem",
+      "title": "词簇只有页面、没有链接结构",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "first-strengthening-target-link-graph-baseline",
+      "type": "knowledge",
+      "title": "第一批加固目标与链接图入站登记",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-strengthening-target-no-link-graph-baseline",
+      "type": "problem",
+      "title": "加固目标未定、链接图未登记",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-https-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台 HTTPS 报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-https-report-misread",
+      "type": "problem",
+      "title": "站长后台 HTTPS 报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "orphan-candidate-pages-verification",
+      "type": "knowledge",
+      "title": "孤立候选页逐页核查与变体地址跳转核查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-orphan-candidates-not-verified",
+      "type": "problem",
+      "title": "孤立候选未逐页核查",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-discover-performance-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台 Discover 效果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-discover-performance-report-misread",
+      "type": "problem",
+      "title": "站长后台 Discover 效果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-google-news-performance-report-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台谷歌新闻效果报告的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-google-news-performance-report-misread",
+      "type": "problem",
+      "title": "站长后台谷歌新闻效果报告被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-console-url-inspection-reading-boundaries",
+      "type": "knowledge",
+      "title": "站长后台单网址检查工具的读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-search-console-url-inspection-misread",
+      "type": "problem",
+      "title": "站长后台单网址检查工具被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-result-site-identity-favicon-site-name",
+      "type": "knowledge",
+      "title": "搜索结果站点身份：网站图标与站点名的资格与读数边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-search-result-site-identity-misread",
+      "type": "problem",
+      "title": "搜索结果站点身份被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "title-link-generation-sources-rewrite-triage",
+      "type": "knowledge",
+      "title": "搜索结果标题链接：生成来源、改写触发与分流处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-title-link-rewrite-misread",
+      "type": "problem",
+      "title": "搜索结果标题链接被改写后误判处置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "sitelinks-automated-generation-removal-boundaries",
+      "type": "knowledge",
+      "title": "搜索结果站点链接：自动生成、影响条件与移除边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-sitelinks-misread",
+      "type": "problem",
+      "title": "搜索结果站点链接被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "byline-date-estimate-update-boundaries",
+      "type": "knowledge",
+      "title": "搜索结果日期显示：多信号估计、可见日期与改日期边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-byline-date-misread",
+      "type": "problem",
+      "title": "搜索结果日期显示被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "snippet-generation-suppression-boundaries",
+      "type": "knowledge",
+      "title": "搜索结果摘要：正文自动生成、描述候选与抑制标记边界",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-snippet-generation-misread",
+      "type": "problem",
+      "title": "搜索结果摘要生成被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "outbound-link-qualification-boundaries",
+      "type": "knowledge",
+      "title": "出站链接关系标记：付费、用户生成与不背书的分工",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-outbound-link-qualification-misread",
+      "type": "problem",
+      "title": "出站链接关系标记被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "pinterest-b2b-organic-pin-boundaries",
+      "type": "knowledge",
+      "title": "Pinterest 的 B2B 用法：普通 Pin 与文章型富 Pin 可用，零售产品 Pin 不适用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-pinterest-b2b-retail-misread",
+      "type": "problem",
+      "title": "Pinterest 被当零售渠道或浏览量被当获客结果",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "youtube-b2b-longform-link-boundaries",
+      "type": "knowledge",
+      "title": "YouTube 的 B2B 用法：长视频与频道链接承接官网，Shorts 描述链接不可点，播放量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-youtube-b2b-views-misread",
+      "type": "problem",
+      "title": "YouTube 播放量被当获客结果或 Shorts 描述链接被当承接",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "tiktok-b2b-profile-link-boundaries",
+      "type": "knowledge",
+      "title": "TikTok 的 B2B 用法：主页链接有门槛，播放量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-tiktok-b2b-views-misread",
+      "type": "problem",
+      "title": "TikTok 播放量被当获客结果或主页链接门槛被误读",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "whatsapp-b2b-profile-catalog-shortlink-boundaries",
+      "type": "knowledge",
+      "title": "WhatsApp Business 的 B2B 用法：企业资料、目录与短链接承接询盘，群发不作获客",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-whatsapp-b2b-broadcast-misread",
+      "type": "problem",
+      "title": "WhatsApp 被当群发获客工具或对话量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "instagram-b2b-profile-link-boundaries",
+      "type": "knowledge",
+      "title": "Instagram 的 B2B 用法：主页五条链接承接官网，帖子链接付费才有，播放量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-instagram-b2b-views-misread",
+      "type": "problem",
+      "title": "Instagram 播放量被当获客结果或文案网址被当承接",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "facebook-b2b-page-link-boundaries",
+      "type": "knowledge",
+      "title": "Facebook 主页的 B2B 用法：主页资料与行动按钮承接官网，粉丝数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-facebook-b2b-followers-misread",
+      "type": "problem",
+      "title": "Facebook 粉丝数被当获客结果或主页承接未核对就发帖",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "x-b2b-profile-link-boundaries",
+      "type": "knowledge",
+      "title": "X 的 B2B 用法：主页一个网站链接加置顶帖承接官网，批量推广与买互动停用，浏览量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-x-b2b-views-misread",
+      "type": "problem",
+      "title": "X 浏览量被当获客结果或批量推广引流",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "threads-b2b-profile-link-boundaries",
+      "type": "knowledge",
+      "title": "Threads 的 B2B 用法：主页五条链接承接官网，回复做发现，浏览量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-threads-b2b-views-misread",
+      "type": "problem",
+      "title": "Threads 浏览量被当获客结果或主页链接未核对就发帖",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "reddit-b2b-community-rule-boundaries",
+      "type": "knowledge",
+      "title": "Reddit 的 B2B 用法：先过社区规则再谈发现，推广链接不是承接位，浏览量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-reddit-b2b-promotion-misread",
+      "type": "problem",
+      "title": "Reddit 推广比例被当全站规则或被处置后换号参与",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "quora-b2b-answer-disclosure-boundaries",
+      "type": "knowledge",
+      "title": "Quora 的 B2B 用法：回答先站得住，身份先说清，链接只是补充，浏览量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-quora-b2b-self-promotion-misread",
+      "type": "problem",
+      "title": "Quora 回答写成链接导读或同款落款批量推广",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "linkedin-b2b-page-invitation-boundaries",
+      "type": "knowledge",
+      "title": "LinkedIn 的 B2B 用法：企业主页承接官网，邀请不是广告位，连接数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-linkedin-b2b-invitation-promotion-misread",
+      "type": "problem",
+      "title": "LinkedIn 邀请被当广告位或主页承接未核对就加量",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "map-listing-eligibility-verification-boundaries",
+      "type": "knowledge",
+      "title": "地图与本地商家资料的 B2B 用法：先判资格与地区可用性，验证未完成不算承接，地图浏览不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-map-listing-eligibility-verification-misread",
+      "type": "problem",
+      "title": "地图资料资格或验证未过就当承接渠道",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "guest-post-editorial-mention-boundaries",
+      "type": "knowledge",
+      "title": "客座文章与伙伴提及的 B2B 用法：免费编辑型才做，链接不是购买标的，发表不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-guest-post-paid-link-misread",
+      "type": "problem",
+      "title": "客座文章被当付费链接渠道或发表当成果",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "podcast-b2b-show-notes-link-boundaries",
+      "type": "knowledge",
+      "title": "播客的 B2B 用法：节目简介与单集说明链接承接官网，收听量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-podcast-listens-misread",
+      "type": "problem",
+      "title": "播客收听量被当询盘或说明链接未验收",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "directory-association-exhibitor-listing-boundaries",
+      "type": "knowledge",
+      "title": "行业目录与协会展会名录的 B2B 用法：先筛真实受众与审核，低质目录链接不做，条目数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-directory-listing-count-misread",
+      "type": "problem",
+      "title": "行业目录条目数被当获客结果或低质目录批量提交",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "search-ads-remarketing-boundaries",
+      "type": "knowledge",
+      "title": "搜索广告与再营销的 B2B 用法：先有承接与转化测量，再谈投放，点击不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-search-ads-clicks-misread",
+      "type": "problem",
+      "title": "搜索广告点击被当询盘或未备承接测量就投放",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "newsletter-subscription-boundaries",
+      "type": "knowledge",
+      "title": "官网邮件订阅的 B2B 用法：先取得明确同意再发，订阅数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-newsletter-list-misread",
+      "type": "problem",
+      "title": "邮件订阅名单被当询盘或未经同意导入联系人",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "live-qa-boundaries",
+      "type": "knowledge",
+      "title": "线上直播答疑的 B2B 用法：先判平台资格与地区可用性，观看量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-live-qa-views-misread",
+      "type": "problem",
+      "title": "直播观看量被当询盘或平台资格未判就排期",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "free-product-listings-boundaries",
+      "type": "knowledge",
+      "title": "谷歌商家中心免费商品展示的 B2B 用法：先有单产品页与真实总价，展示数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-free-product-listings-misread",
+      "type": "problem",
+      "title": "免费商品展示拿分类页顶替或单件价冒充批量总价",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "apple-business-place-card-boundaries",
+      "type": "knowledge",
+      "title": "苹果商家地点卡的 B2B 用法：先判地区功能可用性，中国大陆无品牌与地点管理不硬建，地图浏览不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-apple-place-card-region-misread",
+      "type": "problem",
+      "title": "苹果地点卡地区功能未判就排期认领或把地图浏览当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "longform-medium-substack-boundaries",
+      "type": "knowledge",
+      "title": "Medium 与 Substack 长文的 B2B 用法：官网先发，Medium 设规范链接，Substack 先验源代码，阅读量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-longform-repost-canonical-misread",
+      "type": "problem",
+      "title": "长文平台转载压过官网原文或以引流为目的发文",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "discord-community-boundaries",
+      "type": "knowledge",
+      "title": "Discord 社区的 B2B 用法：未满一千人不进发现页，不群发私信拉人，成员数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-discord-discovery-spam-misread",
+      "type": "problem",
+      "title": "Discord 未满一千人就当发现渠道或群发私信拉人",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "telegram-channel-group-boundaries",
+      "type": "knowledge",
+      "title": "Telegram 频道与群组的 B2B 用法：公开频道可被搜到，不给陌生人发商业私信，订阅数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-telegram-stranger-spam-misread",
+      "type": "problem",
+      "title": "给陌生人发 Telegram 商业私信或把订阅浏览当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "line-official-account-boundaries",
+      "type": "knowledge",
+      "title": "LINE 官方账号的 B2B 用法：未认证不进应用内搜索，好友数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-line-unverified-search-misread",
+      "type": "problem",
+      "title": "LINE 未认证账号被当搜索发现渠道或好友数被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "kakaotalk-channel-boundaries",
+      "type": "knowledge",
+      "title": "KakaoTalk 频道的 B2B 用法：先过同意与认证两关，频道好友数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-kakao-channel-consent-certification-misread",
+      "type": "problem",
+      "title": "KakaoTalk 未经同意群发开发或频道好友数被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "zalo-official-account-boundaries",
+      "type": "knowledge",
+      "title": "Zalo 官方账号的 B2B 用法：先过越南号码与经营登记两关，关注数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-zalo-oa-eligibility-follower-misread",
+      "type": "problem",
+      "title": "Zalo 借号借主体建官方账号或关注数被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "viber-business-account-boundaries",
+      "type": "knowledge",
+      "title": "Viber 企业账号的 B2B 用法：先判国家可用与微小企业资格，只给已存本站号码的客户主动发，订阅数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-viber-bulk-outreach-subscriber-misread",
+      "type": "problem",
+      "title": "Viber 导入名单主动私信开发或订阅数被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "signal-b2b-username-boundaries",
+      "type": "knowledge",
+      "title": "Signal 的 B2B 用法：没有企业账号切换，用户名不是公开主页，群发自动消息禁止",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-signal-username-profile-bulk-misread",
+      "type": "problem",
+      "title": "Signal 用户名被当公开主页或导入名单群发开发",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "snapchat-public-profile-boundaries",
+      "type": "knowledge",
+      "title": "Snapchat 的 B2B 用法：公开主页免费可被搜到，未认证没有故事回复，订阅数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-snapchat-public-profile-subscriber-misread",
+      "type": "problem",
+      "title": "Snapchat 未认证主页被当完整承接或订阅数被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "apple-messages-for-business-boundaries",
+      "type": "knowledge",
+      "title": "苹果商家消息的 B2B 用法：先选批准服务商并过体验审核，客户先开口，未经同意不发推广",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-apple-messages-for-business-msp-unsolicited-misread",
+      "type": "problem",
+      "title": "苹果商家消息被当个人账号直发开发或对话量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "bilibili-b2b-video-boundaries",
+      "type": "knowledge",
+      "title": "哔哩哔哩的 B2B 用法：先判受众是否对口，商业使用须许可，播放量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-bilibili-commercial-mass-repost-misread",
+      "type": "problem",
+      "title": "哔哩哔哩批量搬运重复投稿或播放量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "douyin-b2b-video-boundaries",
+      "type": "knowledge",
+      "title": "抖音的 B2B 用法：先判受众是否对口，未经许可不散布商业广告，播放量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-douyin-unauthorized-marketing-diversion-misread",
+      "type": "problem",
+      "title": "抖音未经许可散布商业招揽、塞联系方式导流或播放量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "kuaishou-b2b-video-boundaries",
+      "type": "knowledge",
+      "title": "快手的 B2B 用法：先判受众是否对口，站外私下交易与资料页联系方式有明文边界，播放量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-kuaishou-offsite-diversion-contact-misread",
+      "type": "problem",
+      "title": "快手引导站外私下交易、资料页塞联系方式或播放量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "xiaohongshu-b2b-note-boundaries",
+      "type": "knowledge",
+      "title": "小红书的 B2B 用法：先判受众是否对口，导流与站外交易有明文边界，收藏量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-xiaohongshu-offsite-diversion-contact-misread",
+      "type": "problem",
+      "title": "小红书笔记塞联系方式导流、伪装素人种草或收藏量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "wechat-channels-b2b-video-boundaries",
+      "type": "knowledge",
+      "title": "微信视频号的 B2B 用法：先判受众是否对口，未经平台允许不引导线下或其他平台交易，播放量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-wechat-channels-offsite-transaction-views-misread",
+      "type": "problem",
+      "title": "微信视频号引导线下或其他平台交易、资料过度广告或播放量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "wechat-official-account-b2b-boundaries",
+      "type": "knowledge",
+      "title": "微信公众号的 B2B 用法：先判受众是否对口，诱导关注分享与不完整内容导流有明文边界，阅读量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-wechat-official-account-induced-follow-diversion-reads-misread",
+      "type": "problem",
+      "title": "微信公众号诱导关注分享、不完整内容导流或阅读量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "zhihu-b2b-boundaries",
+      "type": "knowledge",
+      "title": "知乎的 B2B 用法：先判受众是否对口，显著位置与变体引流有明文边界，赞同量不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-zhihu-diversion-soft-ad-votes-misread",
+      "type": "problem",
+      "title": "知乎显著位置引流、伪装软文或赞同量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "messenger-b2b-boundaries",
+      "type": "knowledge",
+      "title": "Messenger 的 B2B 用法：买家先开口才有 24 小时窗口，窗口外推广不走普通消息，对话量不算询盘",
+      "status": "active",
+      "version": 2
+    },
+    {
+      "id": "problem-messenger-window-outside-promotion-misread",
+      "type": "problem",
+      "title": "Messenger 窗口外发推广、标签套名义或对话量被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "slack-b2b-connect-boundaries",
+      "type": "knowledge",
+      "title": "Slack 的 B2B 用法：先有关系再邀请连接，频道协作要双方付费计划，连接数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-slack-connect-invite-spam-misread",
+      "type": "problem",
+      "title": "Slack 批量邀请陌生买家、频道当货架或连接数被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "third-party-review-platform-boundaries",
+      "type": "knowledge",
+      "title": "第三方评价平台的 B2B 用法：只能中立邀请真实客户，不挑好评、不给好处，星级不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-review-cherry-picking-incentive-misread",
+      "type": "problem",
+      "title": "只请满意客户写评价、给好处换好评或星级被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "journalist-source-platform-boundaries",
+      "type": "knowledge",
+      "title": "记者征稿平台的 B2B 用法：真人亲写才可投，人工智能代写与站外私联是明文红线，被引用不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-journalist-source-ai-pitch-misread",
+      "type": "problem",
+      "title": "人工智能代写投稿、解锁私联记者或被引用被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "wikipedia-wikidata-entity-boundaries",
+      "type": "knowledge",
+      "title": "维基百科与维基数据的 B2B 用法：先有独立显著报道才有条目，自己建条目不换知识面板与人工智能引用",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-wikipedia-wikidata-self-created-entity-misread",
+      "type": "problem",
+      "title": "自己建维基条目换知识面板、付费代建不披露或条目被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "openstreetmap-shop-tagging-boundaries",
+      "type": "knowledge",
+      "title": "OpenStreetMap 的 B2B 用法：只标实地可核实的店铺事实，名称不塞关键词，标注不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-openstreetmap-keyword-name-future-address-misread",
+      "type": "problem",
+      "title": "开放地图名称塞关键词、搬店前标未来地址或标注被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "yandex-webmaster-indexing-boundaries",
+      "type": "knowledge",
+      "title": "Yandex 站长工具的 B2B 用法：先验确切域名再交站点地图，加入后台不保证进搜索，提交数不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-yandex-webmaster-added-not-indexed-misread",
+      "type": "problem",
+      "title": "Yandex 加入后台被当已收录、版本凑数重复催交或提交数被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "brave-search-indexing-boundaries",
+      "type": "knowledge",
+      "title": "Brave 搜索的 B2B 用法：独立索引靠可抓取与真实访问发现，重新抓取提交不保证收录，出现不算询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-brave-search-refetch-submit-misread",
+      "type": "problem",
+      "title": "Brave 重新抓取提交被当收录保证、自访凑发现信号或出现被当询盘",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "duckduckgo-bing-source-bot-boundaries",
+      "type": "knowledge",
+      "title": "DuckDuckGo 的 B2B 用法：传统链接先看必应收录，两个爬虫分工不同，挡人工智能爬虫不挡搜索出现",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-duckduckgo-bing-source-and-bot-misread",
+      "type": "problem",
+      "title": "DuckDuckGo 找提交入口、混挡两个爬虫或挡人工智能爬虫被当退出搜索",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "mojeek-independent-index-crawler-boundaries",
+      "type": "knowledge",
+      "title": "Mojeek 的 B2B 用法：没有手动提交入口，靠真实显著链接被发现，抓取规则第一条匹配记录说了算",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-mojeek-manual-submit-and-crawler-misread",
+      "type": "problem",
+      "title": "Mojeek 找手动提交入口、买链接凑发现或抓取规则记录顺序误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "ecosia-three-provider-results-boundaries",
+      "type": "knowledge",
+      "title": "Ecosia 的 B2B 用法：结果来自必应、谷歌与欧洲索引三方，先看提供方再判出现",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-ecosia-bing-only-and-provider-misread",
+      "type": "problem",
+      "title": "Ecosia 只当必应镜像、找提交入口或广告买自然排名误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "qwant-own-index-qwantbot-boundaries",
+      "type": "knowledge",
+      "title": "Qwant 的 B2B 用法：官方维护自有索引、靠 QwantBot 抓取，必应代报不成立",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-qwant-bing-only-submit-bot-misread",
+      "type": "problem",
+      "title": "Qwant 只当必应镜像、找提交入口或挡错爬虫误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "startpage-google-bing-intermediary-boundaries",
+      "type": "knowledge",
+      "title": "Startpage 的 B2B 用法：结果源自谷歌与必应、只做匿名中间层，先修源头索引再判出现",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-startpage-google-only-submit-removal-misread",
+      "type": "problem",
+      "title": "Startpage 只当谷歌镜像、找提交入口或向 Startpage 申请移除误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "yep-dual-crawler-indexnow-boundaries",
+      "type": "knowledge",
+      "title": "Yep 的 B2B 用法：双爬虫建自有索引、参与 IndexNow，挡任一爬虫都伤出现",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-yep-block-one-crawler-submit-misread",
+      "type": "problem",
+      "title": "Yep 只放行一个爬虫、找提交入口或拿评级当排名误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "seznam-webmaster-indexnow-boundaries",
+      "type": "knowledge",
+      "title": "Seznam 的 B2B 用法：自有爬虫与站长后台，添加页与 IndexNow 分工不同，提交不保证收录",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-seznam-indexnow-webmaster-misread",
+      "type": "problem",
+      "title": "Seznam 把 IndexNow 通知当收录、后台掉数当删索引或找代提交误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "naver-no-registration-collection-boundaries",
+      "type": "knowledge",
+      "title": "Naver 的 B2B 用法：没有搜索登记程序，站长工具只是权限，收集请求不保证曝光",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-naver-no-registration-collection-misread",
+      "type": "problem",
+      "title": "Naver 找登记入口、把站长工具当进搜索或收集请求当曝光误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "yahoo-bing-submit-slurp-boundaries",
+      "type": "knowledge",
+      "title": "Yahoo 的 B2B 用法：提交走必应站长工具，自然列表部分来自必应，Slurp 仍要放行",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-yahoo-bing-submit-slurp-misread",
+      "type": "problem",
+      "title": "Yahoo 找自有提交入口、把必应收录当 Yahoo 出现或挡 Slurp 无所谓误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "baidu-spider-submit-boundaries",
+      "type": "knowledge",
+      "title": "百度的 B2B 用法：爬虫放行与提交分开，普通收录只加快发现不保证收录",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-baidu-spider-submit-misread",
+      "type": "problem",
+      "title": "百度把提交当收录、只挡产品爬虫或拿广告爬虫访问当抓取误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "360-search-submit-spider-boundaries",
+      "type": "knowledge",
+      "title": "360 搜索的 B2B 用法：站长平台与站点地图只助抓取，身份靠官方地址段核对",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-360-search-submit-spider-misread",
+      "type": "problem",
+      "title": "360 搜索把提交当收录、拿域名反查判蜘蛛真伪或误挡蜘蛛误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "sogou-spider-submit-boundaries",
+      "type": "knowledge",
+      "title": "搜狗的 B2B 用法：先验证再管资源，抓取规则改动几周才见效，提交不保证收录",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-sogou-spider-submit-misread",
+      "type": "problem",
+      "title": "搜狗把填反馈表当收录、改规则几天无变化就断定不遵守或误挡蜘蛛误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "shenma-webmaster-sitemap-boundaries",
+      "type": "knowledge",
+      "title": "神马的 B2B 用法：先验证再用站长工具，站点地图不保证抓取索引也不影响排名",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-shenma-webmaster-sitemap-misread",
+      "type": "problem",
+      "title": "神马把提交站点地图当收录排名、响应式站交移动适配或按蜘蛛标识开白名单误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "toutiao-search-sitemap-bytespider-boundaries",
+      "type": "knowledge",
+      "title": "头条搜索的 B2B 用法：先文件验证再交 XML 站点地图，提交不决定索引与排名，蜘蛛身份靠反向域名核对",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-toutiao-search-sitemap-bytespider-misread",
+      "type": "problem",
+      "title": "头条搜索把交站点地图当收录排名、按标识字符串认蜘蛛或拿索引量当出现误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "quark-search-no-webmaster-entry-boundaries",
+      "type": "knowledge",
+      "title": "夸克搜索的 B2B 用法：未找到官方站长提交入口，可核实的阿里侧路径是神马站长平台，同步不等于夸克收录",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-quark-search-no-webmaster-entry-misread",
+      "type": "problem",
+      "title": "夸克搜索找提交入口、把买搜索服务当交网址或把神马同步当夸克收录误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "openai-crawlers-search-training-user-boundaries",
+      "type": "knowledge",
+      "title": "OpenAI 三个爬虫的 B2B 用法：搜索引用看 OAI-SearchBot，训练看 GPTBot，用户触发看 ChatGPT-User，三者独立设置",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-openai-crawlers-search-training-user-misread",
+      "type": "problem",
+      "title": "把挡 GPTBot 当退出 ChatGPT 搜索、拿 ChatGPT-User 当收录开关或用内容信号代替官方标签误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "perplexity-crawlers-search-user-boundaries",
+      "type": "knowledge",
+      "title": "Perplexity 两个代理的 B2B 用法：搜索出现看 PerplexityBot，用户触发看 Perplexity-User，两者都不训练",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-perplexity-crawlers-search-user-misread",
+      "type": "problem",
+      "title": "把挡 PerplexityBot 当拒绝训练、拿 Perplexity-User 当收录开关或指望抓取规则挡住用户触发访问误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "anthropic-crawlers-search-training-user-boundaries",
+      "type": "knowledge",
+      "title": "Anthropic 三个爬虫的 B2B 用法：搜索看 Claude-SearchBot，训练看 ClaudeBot，用户触发看 Claude-User 且抓取规则能管它",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-anthropic-crawlers-search-training-user-misread",
+      "type": "problem",
+      "title": "把挡 ClaudeBot 当退出 Claude 搜索、拿内容信号当不训练信号或靠封地址退出误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "applebot-extended-training-search-boundaries",
+      "type": "knowledge",
+      "title": "苹果爬虫的 B2B 用法：搜索出现看 Applebot，训练看 Applebot-Extended 标签，人工智能回答上下文看 nosnippet",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-applebot-extended-training-search-misread",
+      "type": "problem",
+      "title": "把 Applebot-Extended 当训练爬虫、挡它当退出苹果搜索或拿训练标签管回答上下文误判",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "meta-crawlers-preview-citation-training-boundaries",
+      "type": "knowledge",
+      "title": "Meta 五个爬虫的 B2B 用法：分享卡片看 FacebookExternalHit，Meta AI 引用看 Meta-WebIndexer，训练看 Meta-ExternalAgent，用户触发与安全检查可能绕过抓取规则",
+      "status": "active",
+      "version": 1
+    },
+    {
+      "id": "problem-meta-crawlers-preview-citation-training-misread",
+      "type": "problem",
+      "title": "把 Meta 五个爬虫当一个开关、为拒训练连带挡分享卡片与引用或靠抓取规则挡用户触发误判",
       "status": "active",
       "version": 1
     }
