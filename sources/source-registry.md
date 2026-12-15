@@ -9029,3 +9029,6 @@
 
 ## 应用对账来源（2026-12-15 21:09 轮）
 - 本站博客第 3 页不在文章地图内文章只读实测（21:10–21:16 CST，真实浏览器，未登录、未填表、未提交、未点击报价/提交按钮、未改站、未清缓存）：post-sitemap.xml 13 条，/blog/page/3/ 正文 9 篇中 1 篇在地图内、8 篇不在；8 篇中 knitted-beanie-wholesale-moq 跳转地图内 knitted-beanies 指南文、2026-headwear-design-trends 跳转 /customization/，其余 6 篇（bucket-hat-fabric-gsm、baseball-cap-bill-curl、knitted-beanie-manufacturing-process、straw-hat-manufacturing-process、baseball-cap-stitching-seam、straw-hat-color-fastness-uv）落点不变、显示未找到页面提示、无正文内嵌报价链。候选锚链接合计 /contact-us/ 0 处、/request-a-quote/ 35 处、/contact/ 6 处；/blog/page/3/ 正文顶部 GET FREE QUOTE 仍为 /contact-us/。非候选链接未全量枚举，状态码与跳转类型未核实。未引入外部来源，见内部 keyword-landing-reconciliation-20261210.md 2026-12-15 21:09 节。公开安全：无客户邮箱、价格、银行信息、原始聊天截图、账号凭据或未公开订单细节。
+
+## 2026-12-15 YouTube 近三个月复核
+- docs/972-youtube-recent-three-months-b2b-seo-geo-acquisition.md 列全部视频链接、日期核实口径和证据等级；发布日期未核实者不以抓取日冒充，厂商自报数字不采用。

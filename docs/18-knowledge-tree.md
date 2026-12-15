@@ -1229,3 +1229,4 @@
 - LinkedIn 档案转化自查清单：`docs/302-linkedin-profile-conversion-checklist.md`（分支四：获客渠道）
 - LinkedIn 私信格式与垃圾风险机械检查：`docs/303-linkedin-outreach-spam-risk-check.md`（分支四：获客渠道）
 - LinkedIn 访客足迹手动节拍器——已评估、不采用：`docs/304-linkedin-visitor-footprint-manual-pacer.md`（分支四：获客渠道）
+- 近三个月 YouTube 教学复核：独立站先过收录门，获客先挑对名单：`docs/972-youtube-recent-three-months-b2b-seo-geo-acquisition.md`（分支四获客渠道主挂，分支二收录展示、分支六数据复盘承接；问题卡 `cards/problem-solution/youtube-shortcut-marketing-vs-indexing-gate.md`）
