@@ -36,3 +36,6 @@
 - 本站承接页未收录、内容薄弱或询盘链路未验收时先追求外链数量。
 
 来源依据：链接垃圾政策把为操纵排名而创建链接列为违规方向，广告和赞助链接需用关系标记说明：https://developers.google.cn/search/docs/essentials/spam-policies?hl=en&authuser=3 ；出站链接关系标记规则见：https://developers.google.cn/search/docs/crawling-indexing/qualify-outbound-links?hl=en&authuser=6
+
+## 实现记录
+- 应用对账（2026-12-10）：此前无应用对账行、无统一承接清单；已有承接任务或运营动作但未按本组边界逐项复核，挂每日搜索运营轮转与周日四层复盘；本轮已落入发现承接、收录技术与获客系统核对单第 1 节（内部文件 discovery-measurement-acquisition-checklist-20261210.md，触发时逐项填写，不直接改站、不提交收录、不发信、不花钱）。首个真实触发情形填写并回写实测记录后才记已实测，未填完不宣称已验收；收录数、展示与点击不算询盘，只认真实询盘进入报价。

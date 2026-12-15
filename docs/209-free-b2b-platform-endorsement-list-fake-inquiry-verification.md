@@ -10,9 +10,9 @@
 - 采用等级：已采用（并入技能 `directory-submissions` 与 `hs-customer-background-check`）。来源为公开项目 tony-apan/maozhishi-skills（MIT 许可）B2B 背书技能的 54 家平台清单，只读分析，未安装该仓库、未运行其代码、未注册任何平台；来源登记见 `sources/source-registry.md`。
 
 ## 核心判断
-- 先铺 15 家（免费额度多为“官方口径，未核实”，以注册后后台实际显示为准）：TradeKey（免费 10 个产品）、Global Sources（免费档存在，数量未公布）、Europages（已核查过，欧洲覆盖广）、WLW / wer liefert was（德语区，与 Europages 同属 Visable 公司，账号可能共用）、Flagma（独联体，54 国）、TradeFord（免费 ≤10 个产品）、B2BMAP（免费长期，72 小时内人工审核）、Freshdi（免费注册、展示与联系已验证公司）、B2BCO（邮箱 + 密码即可）、IbaadU（中东 13 国，注册后审贸易执照）、Abraa（免费无限上架、每年 1 条免费线索，首步要手机号，+86 可用）、Ambesa（全非洲，免费 25 个产品 + 微店，管理员批准）、TendersGo（免费 1 个虚拟店 ≤10 个产品；注册页推 7 天高级试用——不点进付费）、中国制造网（免费 20 个产品，发产品前须传营业执照；短信验证区号含中国大陆）、SupplierGo（免费 100 个产品；有群友实际传了 99 个）。
+- 先铺 15 家（免费额度多为“官方口径，未核实”，以注册后后台实际显示为准）：TradeKey（免费 10 个产品）、Global Sources（免费档存在，数量未公布）、Europages（2026-12-07 官网可达已核查：首页正常打开，自称约 260 万家公司、主要为欧洲公司，欧洲覆盖广；核查只解决官网能不能打开，注册与否由 Kaneko 逐家决定）、WLW / wer liefert was（德语区，与 Europages 同属 Visable 公司，账号可能共用）、Flagma（独联体，54 国）、TradeFord（免费 ≤10 个产品）、B2BMAP（免费长期，72 小时内人工审核）、Freshdi（免费注册、展示与联系已验证公司）、B2BCO（邮箱 + 密码即可）、IbaadU（中东 13 国，注册后审贸易执照）、Abraa（免费无限上架、每年 1 条免费线索，首步要手机号，+86 可用）、Ambesa（全非洲，免费 25 个产品 + 微店，管理员批准）、TendersGo（免费 1 个虚拟店 ≤10 个产品；注册页推 7 天高级试用——不点进付费）、中国制造网（免费 20 个产品，发产品前须传营业执照；短信验证区号含中国大陆）、SupplierGo（免费 100 个产品；有群友实际传了 99 个）。
 - 纺织相关顺手铺 1 家：Fibre2Fashion（全球纺织服装面料，基础免费档可发买卖信息）。
-- 观望 17 家暂不注册：Faire（北美独立零售批发，免费无限上架但收 15% 佣金 + 新客 10 美元费，电话 + 人工审核，中国公司能否通过未确认——这是渠道不是外链，另作候选）、BizVibe（第二步要付款信息，免费性质未确认）、Exporters.sg（只有 30 天试用）、TradeWheel（电话栏无区号选择）、Supl.biz、OptList、Foreign Trade Online（免费与付费说法矛盾）、themarket.africa（尚未上线）、Parceria Positiva、Africa Business Pages、Forie、Indonetwork、MyDeal Saathi、Naayatrade（GST 税号挡住外国公司）、IndiaMART（强制印度手机号）、Impexly（安全证书过期，打不开）、Market Link Africa（TLS 坏了，打不开）。
+- 观望 17 家暂不注册：Faire（北美独立零售批发，免费无限上架但收 15% 佣金 + 新客 某金额（公开版不写金额）费，电话 + 人工审核，中国公司能否通过未确认——这是渠道不是外链，另作候选）、BizVibe（第二步要付款信息，免费性质未确认）、Exporters.sg（只有 30 天试用）、TradeWheel（电话栏无区号选择）、Supl.biz、OptList、Foreign Trade Online（免费与付费说法矛盾）、themarket.africa（尚未上线）、Parceria Positiva、Africa Business Pages、Forie、Indonetwork、MyDeal Saathi、Naayatrade（GST 税号挡住外国公司）、IndiaMART（强制印度手机号）、Impexly（安全证书过期，打不开）、Market Link Africa（TLS 坏了，打不开）。
 - 先别碰 43 家：阿里国际站（付费）、DHgate（付费）、EC21（免费会员不能发产品）、ThomasNet（只收北美公司——与本站 2026-12-07 放弃结论一致）、eWorldTrade（域名被查封）、SoloStocks / BDTDC（已关闭）、Kompass（官方说法自相矛盾，免费账号能否发产品说不清——已移入负面清单，不铺）、其余付费、本地、纯黄页类。
 - 注册纪律：密码、验证码、证件由 Kaneko 自己经手，AI 不经手；资料只填真的，不编；免费额度以注册后后台实际显示为准，不写进对外材料。
 - 假询盘验真四问：入驻后头一个月冒出来的询盘，先问规格、数量、目的港与交期、公司全名与官网；四问答不上来的不报价、不当成果、不记入四层询盘数；验真通过的正常回复跟进。
@@ -22,7 +22,7 @@
 - 免费额度照抄：把“官方口径，未核实”的免费数量写进对外材料或当成已确认，注册后后台显示不同就穿帮。
 - 试用变付费：注册页推 7 天高级试用，点了就进了付费流程；只走免费档，不点试用。
 - 平台询盘不验真：入驻头一个月冒出来的询盘直接当成果报，可能是平台钓你升级套餐的饵。
-- 与已核查结论冲突：本站已核查的 Europages、Brownbook、Kompass、Hotfrog 与 FactoryBase、ThomasNet 结论不变；本清单只补“能自助发产品”的平台，不推翻已有结论。
+- 与已核查结论冲突：本站已核查的 Europages、Brownbook、Kompass、Hotfrog 与 FactoryBase、ThomasNet 结论不变；本清单只补“能自助发产品”的平台，不推翻已有结论。2026-12-07 三家官网可达核查（Thomasnet、Europages、Kompass 首页均可打开，见 251 篇核查记录）只解决“找买家时检索渠道能不能打开”，不改变本篇的入驻清单：ThomasNet 仍先别碰（只收北美公司），Kompass 仍在负面清单（免费账号能否发产品说不清），Europages 仍在先铺 15 家内；Kompass 匿名搜索已于 2026-12-08 00:00–00:02 实测可用（见 251 篇实测记录），只解决检索侧，不改变入驻侧结论。
 
 ## 复查顺序
 1. 注册前：以页面当时显示为准核对免费额度、手机号、执照要求；Kaneko 逐家决定是否注册。
@@ -60,3 +60,6 @@
 - 输入材料：15 家先铺清单、注册页当时显示、档案页回读记录、平台询盘原文。
 - 验收证据：注册决定记录、档案回读记录、验真四问记录。
 - 下一步：Kaneko 逐家决定注册顺序；注册后回读核对；平台询盘验真后才进跟进。
+
+## 实现记录
+- 应用对账（2026-12-10）：此前无应用对账行、无统一承接清单；已有承接技能或任务但未按本组边界逐项复核；本轮已落入分享呈现、外联判定、海关数据与研究方法核对单第 1 节（内部文件 share-outreach-customs-research-checklist-20261210.md，触发时逐项填写，不改站、不发信、不开号、不花钱）。首个真实触发情形填写并回写实测记录后才记已实测，未填完不宣称已验收；扩池数、评分数与报告数不算询盘，只认真实询盘进入报价。
